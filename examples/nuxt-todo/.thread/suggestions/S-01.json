@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "id": "S-01",
+  "nodeId": 12,
+  "claim": "给 RLS 策略补一组自动化测试，免得改完策略自己串数据",
+  "status": "待表态",
+  "proposedAt": 0
+}

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480" role="img" aria-label="Todo AI 功能地图">
+  <rect width="720" height="480" fill="#f6f2e9"/>
+  <text x="360" y="40" text-anchor="middle" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#2b261e">Todo AI · 功能地图</text>
+  <text x="360" y="66" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#6b6254">10 个功能，按用途分成四组</text>
+
+  <!-- 账户与安全 -->
+  <rect x="36" y="96" width="310" height="170" rx="14" fill="#f2eee4" stroke="#d6ccb8"/>
+  <text x="56" y="122" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#a94f34">账户与安全</text>
+  <g font-family="system-ui,sans-serif" font-size="13">
+    <rect x="52" y="138" width="132" height="52" rx="8" fill="#fff" stroke="#d6ccb8"/>
+    <text x="118" y="160" text-anchor="middle" fill="#2b261e">Google 登录</text>
+    <text x="118" y="178" text-anchor="middle" font-size="11" fill="#6b6254">D-02 已定</text>
+    <rect x="196" y="138" width="132" height="52" rx="8" fill="#fff" stroke="#d6ccb8"/>
+    <text x="262" y="160" text-anchor="middle" fill="#2b261e">数据按用户隔离</text>
+    <text x="262" y="178" text-anchor="middle" font-size="11" fill="#b8622a">核对中 · 焦点</text>
+    <rect x="52" y="202" width="276" height="48" rx="8" fill="#f7eae4" stroke="#a94f34"/>
+    <text x="190" y="222" text-anchor="middle" fill="#a94f34">实时同步 · 多端即时更新</text>
+    <text x="190" y="240" text-anchor="middle" font-size="11" fill="#6b6254">建议补测试：RLS 自动化</text>
+  </g>
+
+  <!-- 待办核心 -->
+  <rect x="366" y="96" width="318" height="170" rx="14" fill="#f2eee4" stroke="#d6ccb8"/>
+  <text x="386" y="122" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#3f7a4a">待办核心</text>
+  <g font-family="system-ui,sans-serif" font-size="13">
+    <rect x="382" y="138" width="136" height="52" rx="8" fill="#fff" stroke="#d6ccb8"/>
+    <text x="450" y="160" text-anchor="middle" fill="#2b261e">新增待办</text>
+    <text x="450" y="178" text-anchor="middle" font-size="11" fill="#6b6254">登录后记一条</text>
+    <rect x="530" y="138" width="136" height="52" rx="8" fill="#fff" stroke="#d6ccb8"/>
+    <text x="598" y="160" text-anchor="middle" fill="#2b261e">勾选完成</text>
+    <text x="598" y="178" text-anchor="middle" font-size="11" fill="#6b6254">变更即时推送</text>
+    <rect x="382" y="202" width="136" height="48" rx="8" fill="#fff" stroke="#d6ccb8"/>
+    <text x="450" y="224" text-anchor="middle" fill="#2b261e">删除待办</text>
+    <rect x="530" y="202" width="136" height="48" rx="8" fill="#fff" stroke="#d6ccb8"/>
+    <text x="598" y="224" text-anchor="middle" fill="#2b261e">到期时间</text>
+  </g>
+
+  <!-- 体验 -->
+  <rect x="36" y="286" width="310" height="120" rx="14" fill="#f2eee4" stroke="#d6ccb8"/>
+  <text x="56" y="312" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#b8622a">体验</text>
+  <g font-family="system-ui,sans-serif" font-size="13">
+    <rect x="52" y="328" width="132" height="56" rx="8" fill="#fff" stroke="#d6ccb8"/>
+    <text x="118" y="350" text-anchor="middle" fill="#2b261e">即时编辑</text>
+    <text x="118" y="368" text-anchor="middle" font-size="11" fill="#6b6254">点击直接改标题</text>
+    <rect x="196" y="328" width="132" height="56" rx="8" fill="#fff" stroke="#d6ccb8"/>
+    <text x="262" y="350" text-anchor="middle" fill="#2b261e">深色模式</text>
+    <text x="262" y="368" text-anchor="middle" font-size="11" fill="#6b6254">D-03 跟随系统</text>
+  </g>
+
+  <!-- 工程 -->
+  <rect x="366" y="286" width="318" height="120" rx="14" fill="#f2eee4" stroke="#d6ccb8"/>
+  <text x="386" y="312" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#6b6254">工程</text>
+  <g font-family="system-ui,sans-serif" font-size="13">
+    <rect x="382" y="328" width="284" height="56" rx="8" fill="#fff" stroke="#d6ccb8"/>
+    <text x="524" y="350" text-anchor="middle" fill="#2b261e">部署配置</text>
+    <text x="524" y="368" text-anchor="middle" font-size="11" fill="#6b6254">OAuth 回调改动态地址 · 见节点 #10</text>
+  </g>
+
+  <text x="360" y="446" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#6b6254">流程示例：登录后记一条待办 · 设到期时间 · 点击直接改标题（全部标「能走通」）</text>
+</svg>

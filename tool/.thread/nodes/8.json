@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": 8,
+  "title": "暂停拍照识别小票",
+  "type": "决定",
+  "granularity": "事项",
+  "status": "放弃",
+  "restartCondition": "换用准确率稳定在 80% 以上的识别服务，且当月有可用预算",
+  "time": "2026-11-11T23:40:00+08:00",
+  "provenance": {
+    "files": ["ocr.js"],
+    "sessionExcerpt": {
+      "text": "用户觉得每次都要改错的识别结果，比手打还慢。",
+      "aiParaphrased": true
+    }
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [],
+    "flows": []
+  }
+}

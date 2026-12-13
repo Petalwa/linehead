@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "F-02",
+  "name": "导出一个月的账单",
+  "featureId": "FT-04",
+  "steps": [
+    {
+      "id": 1,
+      "text": "打开月度汇总页",
+      "status": "能走通",
+      "asOfNode": 9
+    },
+    {
+      "id": 2,
+      "text": "点「导出 CSV」并下载文件",
+      "status": "半成品",
+      "asOfNode": 10
+    },
+    {
+      "id": 3,
+      "text": "用表格软件打开，中文不乱码",
+      "status": "未验证",
+      "asOfNode": 10
+    }
+  ]
+}

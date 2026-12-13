@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "S-04",
+  "nodeId": 9,
+  "claim": "汇总页加「今年 vs 去年」对比",
+  "status": "搁置",
+  "fourQuestions": {
+    "relevance": "和当前「先看清这个月」的焦点无关",
+    "maintenanceCost": "要额外维护年度数据",
+    "smallerTest": "先手动算一次给用户看要不要"
+  }
+}

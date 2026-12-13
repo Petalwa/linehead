@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://thread.local/schema/config.schema.json",
+  "title": "账本配置",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "sceneMap"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "sceneMap": { "enum": ["off", "text"] },
+    "pitch": {
+      "description": "一句话说明这个项目是什么，显示在首屏顶部",
+      "type": "string",
+      "minLength": 1
+    },
+    "history": {
+      "description": "git：账本有自己的 git 历史；none：机器上没有 git，账本无历史",
+      "enum": ["git", "none"]
+    },
+    "focusNode": {
+      "anyOf": [
+        { "type": "integer", "minimum": 1 },
+        { "type": "null" }
+      ]
+    },
+    "checkpoints": {
+      "description": "已经做过多少次检查点；建议卡用它判断是否过了至少一次检查点",
+      "type": "integer",
+      "minimum": 0
+    }
+  }
+}

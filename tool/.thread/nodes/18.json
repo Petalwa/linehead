@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": 18,
+  "title": "上线前修掉导入重复记账",
+  "type": "发现",
+  "granularity": "事项",
+  "status": "进行中",
+  "lane": "main",
+  "parentId": 16,
+  "time": "2026-11-21T09:30:00+08:00",
+  "featureIds": ["FT-05"],
+  "provenance": {
+    "files": ["import-wechat.js"],
+    "sessionExcerpt": {
+      "text": "同一份账单导两次，记录会翻倍。",
+      "aiParaphrased": true
+    }
+  },
+  "links": { "decisions": [], "suggestions": [], "flows": [] }
+}

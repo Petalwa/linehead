@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "F-03",
+  "name": "点击直接改标题",
+  "steps": [
+    {
+      "id": 1,
+      "text": "点待办标题进入编辑",
+      "status": "能走通",
+      "asOfNode": 7
+    },
+    {
+      "id": 2,
+      "text": "改完按回车保存",
+      "status": "能走通",
+      "asOfNode": 7
+    },
+    {
+      "id": 3,
+      "text": "刷新页面后还是新标题",
+      "status": "能走通",
+      "asOfNode": 7
+    }
+  ],
+  "featureId": "FT-07"
+}

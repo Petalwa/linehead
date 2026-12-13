@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 720" width="1000" height="720" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <title>记账网页项目全景图</title>
+  <desc>一张图看懂这个单机记账网页：为谁做、由哪些功能组成、两条核心流程走到哪、什么还没定。</desc>
+  <defs>
+    <style>
+      .ttl { font-size: 21px; font-weight: 700; fill: #2b261e; }
+      .sub { font-size: 12.5px; fill: #6b6254; }
+      .grp { font-size: 13px; font-weight: 700; fill: #a94f34; letter-spacing: 1px; }
+      .hd  { font-size: 14px; font-weight: 700; fill: #2b261e; }
+      .nm  { font-size: 13px; fill: #2b261e; }
+      .sm  { font-size: 11.5px; fill: #6b6254; }
+      .concl { font-size: 13px; font-weight: 700; fill: #b23b34; }
+      .ok { font-size: 11.5px; fill: #3f7a4a; }
+      .bad { font-size: 11.5px; fill: #b23b34; }
+      .half { font-size: 11.5px; fill: #b8622a; }
+      .gray { font-size: 11.5px; fill: #9a9289; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1000" height="720" rx="16" fill="#fffdf9" stroke="#e6dfd1"/>
+
+  <!-- 标题 + 意图 -->
+  <text x="36" y="46" class="ttl">随手记 · 单机记账网页</text>
+  <text x="36" y="70" class="sub">一个只给自己用的单机记账网页：随手记一笔，月底看汇总、导账单。</text>
+  <line x1="36" y1="84" x2="964" y2="84" stroke="#e6dfd1"/>
+
+  <!-- 组成 -->
+  <text x="36" y="112" class="grp">组成 · 5 个功能</text>
+  <rect x="36" y="124" width="150" height="46" rx="9" fill="#f7eae4" stroke="#a94f34" stroke-width="1.5"/>
+  <text x="111" y="145" class="hd" text-anchor="middle">记账</text>
+  <text x="111" y="162" class="sm" text-anchor="middle">父功能 · 主干</text>
+
+  <path d="M111 170 V196 H210 M111 196 H430" fill="none" stroke="#9a6b22" stroke-width="1.5"/>
+  <path d="M210 196 V214 M430 196 V214" fill="none" stroke="#9a6b22" stroke-width="1.5"/>
+
+  <rect x="150" y="214" width="120" height="44" rx="8" fill="#ffffff" stroke="#d6ccb8"/>
+  <text x="210" y="241" class="nm" text-anchor="middle">记一笔</text>
+  <rect x="370" y="214" width="120" height="44" rx="8" fill="#ffffff" stroke="#d6ccb8"/>
+  <text x="430" y="241" class="nm" text-anchor="middle">看合计</text>
+
+  <rect x="560" y="124" width="130" height="46" rx="9" fill="#ffffff" stroke="#d6ccb8"/>
+  <text x="625" y="145" class="hd" text-anchor="middle">导出账单</text>
+  <text x="625" y="162" class="sm" text-anchor="middle">半成品</text>
+  <rect x="560" y="186" width="160" height="46" rx="9" fill="#f6f2e9" stroke="#d6ccb8" stroke-dasharray="5 4"/>
+  <text x="640" y="207" class="hd" text-anchor="middle">导入微信账单</text>
+  <text x="640" y="224" class="sm" text-anchor="middle">试过 · 已收回主线</text>
+
+  <!-- 运转 -->
+  <text x="36" y="300" class="grp">运转 · 两条核心流程走到哪</text>
+
+  <rect x="36" y="312" width="928" height="118" rx="10" fill="#f6f2e9" stroke="#e6dfd1"/>
+  <text x="52" y="336" class="hd">F-01　记一笔并看到汇总</text>
+  <text x="948" y="336" class="concl" text-anchor="end">断在第 4 步：编辑后汇总不更新</text>
+
+  <circle cx="70" cy="378" r="10" fill="#3f7a4a"/>
+  <circle cx="230" cy="378" r="10" fill="#3f7a4a"/>
+  <circle cx="390" cy="378" r="10" fill="#3f7a4a"/>
+  <circle cx="550" cy="378" r="10" fill="#b23b34"/>
+  <path d="M80 378 H220 M240 378 H380 M400 378 H540" stroke="#d6ccb8" stroke-width="2"/>
+  <text x="70" y="410" class="ok" text-anchor="middle">① 打开页面</text>
+  <text x="230" y="410" class="ok" text-anchor="middle">② 填金额保存</text>
+  <text x="390" y="410" class="ok" text-anchor="middle">③ 列表看到</text>
+  <text x="550" y="410" class="bad" text-anchor="middle">④ 编辑后汇总更新</text>
+
+  <rect x="36" y="444" width="928" height="96" rx="10" fill="#f6f2e9" stroke="#e6dfd1"/>
+  <text x="52" y="468" class="hd">F-02　导出一个月的账单</text>
+  <text x="948" y="468" class="half" text-anchor="end" font-weight="700">半成品 · 中文乱码未验证</text>
+
+  <circle cx="70" cy="506" r="10" fill="#3f7a4a"/>
+  <circle cx="250" cy="506" r="10" fill="#b8622a"/>
+  <circle cx="430" cy="506" r="10" fill="#9a9289"/>
+  <path d="M80 506 H240 M260 506 H420" stroke="#d6ccb8" stroke-width="2"/>
+  <text x="70" y="532" class="ok" text-anchor="middle">① 打开汇总页</text>
+  <text x="250" y="532" class="half" text-anchor="middle">② 导出 CSV 下载</text>
+  <text x="430" y="532" class="gray" text-anchor="middle">③ 打开不乱码</text>
+
+  <!-- 状态 -->
+  <text x="36" y="582" class="grp">状态 · 什么还没定</text>
+  <rect x="36" y="594" width="450" height="96" rx="10" fill="#ffffff" stroke="#d6ccb8"/>
+  <text x="52" y="618" class="hd">决定</text>
+  <text x="52" y="640" class="sm">5 条：4 条已定 · 1 条待定</text>
+  <text x="52" y="662" class="sm">D-04 微信账单导入：暂不做，先观察一周</text>
+  <text x="52" y="680" class="gray">已定：网页+本地存储 / 只做单机 / 三类分类 / 导入接回主线</text>
+
+  <rect x="502" y="594" width="462" height="96" rx="10" fill="#ffffff" stroke="#d6ccb8"/>
+  <text x="518" y="618" class="hd">建议 · 6 条</text>
+  <text x="518" y="640" class="ok">已采纳 1　默认采用 1（BOM 修乱码）</text>
+  <text x="518" y="662" class="half">待表态 2　搁置 1　已拒绝 1</text>
+  <text x="518" y="680" class="gray">默认采用＝用户未明确同意，别当成拍板</text>
+
+  <text x="36" y="712" class="sm">来源：项目账本现算 · 节点 18 · 焦点 #18 修重复记账 · 图由 AI 读项目资料现场画</text>
+</svg>

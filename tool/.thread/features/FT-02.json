@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "id": "FT-02",
+  "name": "记一笔",
+  "parentId": "FT-01",
+  "sinceNode": 5
+}

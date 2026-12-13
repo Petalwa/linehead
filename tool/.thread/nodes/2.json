@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": 2,
+  "title": "用浏览器本地存储跑通第一版录入",
+  "type": "实验",
+  "granularity": "事项",
+  "status": "完成",
+  "time": "2026-11-02T22:30:00+08:00",
+  "featureIds": ["FT-02"],
+  "provenance": {
+    "files": ["app.js", "storage.js"]
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [],
+    "flows": []
+  }
+}

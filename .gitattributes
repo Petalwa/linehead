@@ -1,0 +1,14 @@
+# Normalise line endings to LF on checkin and checkout.
+# Without this, Windows checkouts turn LF into CRLF, which breaks the skill
+# frontmatter check in tests (it expects "---\n") and produces noisy diffs.
+* text=auto eol=lf
+
+# Binary files must never be normalised.
+*.png binary
+*.jpg binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary

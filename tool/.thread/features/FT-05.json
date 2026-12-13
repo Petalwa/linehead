@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "id": "FT-05",
+  "name": "导入微信账单",
+  "sinceNode": 16
+}

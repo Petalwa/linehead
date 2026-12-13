@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": 8,
+  "title": "深色模式和响应式适配",
+  "type": "实验",
+  "granularity": "事项",
+  "status": "完成",
+  "time": "2025-11-21T18:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [
+      "D-03"
+    ],
+    "suggestions": [],
+    "flows": []
+  }
+}

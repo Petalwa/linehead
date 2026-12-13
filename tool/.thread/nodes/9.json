@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": 9,
+  "title": "加月度汇总页",
+  "type": "发布",
+  "granularity": "事项",
+  "status": "完成",
+  "time": "2026-11-12T21:10:00+08:00",
+  "featureIds": ["FT-03", "FT-04"],
+  "provenance": {
+    "files": ["summary.js", "index.html"]
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": ["S-04"],
+    "flows": ["F-02"]
+  }
+}

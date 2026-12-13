@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": 4,
+  "title": "接 Google OAuth 登录和路由守卫",
+  "type": "实验",
+  "granularity": "事项",
+  "status": "完成",
+  "time": "2025-11-21T13:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [
+      "D-02"
+    ],
+    "suggestions": [],
+    "flows": []
+  }
+}

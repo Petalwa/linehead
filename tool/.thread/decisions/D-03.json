@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "D-03",
+  "nodeId": 11,
+  "want": "分类够用就好，不想每次选半天",
+  "chose": "只留「餐饮 / 日用 / 其他」三类",
+  "rejected": "十几种细分分类",
+  "restartCondition": "连续两周有超过三成支出只能归到「其他」",
+  "status": "已定"
+}

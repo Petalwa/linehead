@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "D-04",
+  "nodeId": 14,
+  "want": "月底能知道有没有超支",
+  "chose": "暂不做，先观察一周",
+  "rejected": "每花一笔就弹窗提醒",
+  "restartCondition": "试用一周后，用户觉得提醒有用且不打扰",
+  "status": "待定"
+}

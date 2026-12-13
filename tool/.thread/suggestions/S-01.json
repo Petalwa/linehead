@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "S-01",
+  "nodeId": 3,
+  "claim": "给输入框加固定底栏，键盘弹出时不被遮挡",
+  "status": "已采纳",
+  "fourQuestions": {
+    "relevance": "直接挡住记账这一步",
+    "maintenanceCost": "只改样式，不新增要维护的东西",
+    "smallerTest": "先在手机上手动改样式看效果"
+  }
+}

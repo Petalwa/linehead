@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": 7,
+  "title": "点击标题或日期直接改的即时编辑",
+  "type": "实验",
+  "granularity": "事项",
+  "status": "完成",
+  "time": "2025-11-21T17:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [],
+    "flows": []
+  },
+  "featureIds": [
+    "FT-07"
+  ]
+}

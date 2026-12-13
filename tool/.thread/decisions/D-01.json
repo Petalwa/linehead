@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "D-01",
+  "nodeId": 1,
+  "want": "随时记一笔，不必打开电脑",
+  "chose": "一个网页 + 浏览器本地存储",
+  "rejected": "原生 App、云同步",
+  "restartCondition": "需要在没有浏览器的设备上记账，或要跨设备同步",
+  "status": "已定"
+}

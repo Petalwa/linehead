@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": 5,
+  "title": "第一版能登录、新增、勾选、删除待办",
+  "type": "发布",
+  "granularity": "里程碑",
+  "status": "完成",
+  "time": "2025-11-21T15:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [],
+    "flows": []
+  },
+  "featureIds": [
+    "FT-03",
+    "FT-04",
+    "FT-05"
+  ]
+}

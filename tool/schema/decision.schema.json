@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://thread.local/schema/decision.schema.json",
+  "title": "决定卡",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "id",
+    "nodeId",
+    "want",
+    "chose",
+    "status"
+  ],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "id": { "type": "string", "pattern": "^D-\\d{2,}$" },
+    "nodeId": { "type": "integer", "minimum": 1 },
+    "want": { "type": "string", "minLength": 1 },
+    "chose": { "type": "string", "minLength": 1 },
+    "rejected": { "type": "string" },
+    "restartCondition": { "type": "string" },
+    "status": { "enum": ["待定", "已定", "已被取代"] },
+    "supersededBy": { "type": "string", "pattern": "^D-\\d{2,}$" }
+  },
+  "allOf": [
+    {
+      "if": {
+        "required": ["status"],
+        "properties": { "status": { "const": "已被取代" } }
+      },
+      "then": { "required": ["supersededBy"] }
+    },
+    {
+      "if": {
+        "required": ["status"],
+        "properties": { "status": { "enum": ["已定", "已被取代"] } }
+      },
+      "then": {
+        "required": ["rejected", "restartCondition"],
+        "properties": {
+          "rejected": { "minLength": 1 },
+          "restartCondition": { "minLength": 1 }
+        }
+      }
+    }
+  ]
+}

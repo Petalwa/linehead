@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": 11,
+  "title": "补 README，把项目做成 vibe coding 练习样板",
+  "type": "发布",
+  "granularity": "里程碑",
+  "status": "完成",
+  "time": "2025-11-21T21:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [],
+    "flows": []
+  }
+}

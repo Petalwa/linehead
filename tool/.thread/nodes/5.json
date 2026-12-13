@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": 5,
+  "title": "第一版给家人试用",
+  "type": "发布",
+  "granularity": "里程碑",
+  "status": "完成",
+  "time": "2026-11-06T21:00:00+08:00",
+  "featureIds": ["FT-01", "FT-02"],
+  "provenance": {
+    "files": ["index.html"],
+    "sessionExcerpt": {
+      "text": "家人第一次用，能完整记下三笔支出。",
+      "aiParaphrased": true
+    }
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [],
+    "flows": ["F-01"]
+  }
+}

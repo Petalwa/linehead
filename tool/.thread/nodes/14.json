@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": 14,
+  "title": "试做「本月超支提醒」",
+  "type": "实验",
+  "granularity": "事项",
+  "status": "完成",
+  "lane": "main",
+  "parentId": 13,
+  "time": "2026-11-18T21:30:00+08:00",
+  "provenance": {
+    "files": ["reminder.js"],
+    "sessionExcerpt": {
+      "text": "用户想看月底还剩多少，但不想每花一笔就被提醒。",
+      "aiParaphrased": true
+    }
+  },
+  "links": {
+    "decisions": ["D-04"],
+    "suggestions": ["S-06"],
+    "flows": []
+  }
+}

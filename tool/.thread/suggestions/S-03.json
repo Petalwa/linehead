@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "id": "S-03",
+  "nodeId": 10,
+  "claim": "导出 CSV 时加 UTF-8 BOM，解决 Excel 中文乱码",
+  "status": "默认采用"
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://thread.local/schema/feature.schema.json",
+  "title": "功能",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "id", "name", "sinceNode"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "id": { "type": "string", "pattern": "^FT-\\d{2,}$" },
+    "name": { "type": "string", "minLength": 1 },
+    "parentId": {
+      "description": "挂在哪个功能下面；没有就是顶层功能，最多三层",
+      "type": "string",
+      "pattern": "^FT-\\d{2,}$"
+    },
+    "sinceNode": {
+      "description": "从哪个发布/里程碑事件开始有这个功能",
+      "type": "integer",
+      "minimum": 1
+    },
+    "note": { "type": "string", "minLength": 1 }
+  }
+}

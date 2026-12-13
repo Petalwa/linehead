@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "id": "FT-06",
+  "name": "到期时间",
+  "sinceNode": 6,
+  "parentId": "FT-01"
+}

@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "sceneMap": "text",
+  "focusNode": 12,
+  "checkpoints": 3,
+  "history": "git",
+  "pitch": "Todo AI：Nuxt + Supabase 的全端待办应用，带 Google 登录和实时同步"
+}

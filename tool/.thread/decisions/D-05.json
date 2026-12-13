@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "D-05",
+  "nodeId": 16,
+  "want": "少手动记账",
+  "chose": "微信账单导入接回主线",
+  "rejected": "纯手动补录、第三方聚合服务",
+  "restartCondition": "微信导出格式变了，或导入重复问题修不掉",
+  "status": "已定"
+}

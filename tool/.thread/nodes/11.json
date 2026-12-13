@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": 11,
+  "title": "定下只保留三个分类",
+  "type": "决定",
+  "granularity": "里程碑",
+  "status": "完成",
+  "time": "2026-11-15T20:30:00+08:00",
+  "provenance": {
+    "files": [
+      "app.js"
+    ]
+  },
+  "links": {
+    "decisions": [
+      "D-03"
+    ],
+    "suggestions": [],
+    "flows": []
+  },
+  "featureIds": [
+    "FT-02"
+  ]
+}

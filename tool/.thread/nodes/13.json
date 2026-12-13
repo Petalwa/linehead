@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": 13,
+  "title": "编辑一笔之后汇总数字没变",
+  "type": "发现",
+  "granularity": "细节",
+  "status": "完成",
+  "time": "2026-11-17T22:00:00+08:00",
+  "featureIds": ["FT-03"],
+  "provenance": {
+    "files": ["summary.js"]
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [],
+    "flows": ["F-01"]
+  }
+}

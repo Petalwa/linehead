@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": 7,
+  "title": "试做拍照识别小票，十张里错三张",
+  "type": "实验",
+  "granularity": "事项",
+  "status": "完成",
+  "time": "2026-11-10T23:15:00+08:00",
+  "provenance": {
+    "files": ["ocr.js"]
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [],
+    "flows": []
+  }
+}

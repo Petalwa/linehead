@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": 3,
+  "title": "建 todos 表并写 RLS 策略隔离用户数据",
+  "type": "决定",
+  "granularity": "事项",
+  "status": "完成",
+  "time": "2025-11-21T11:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [
+      "D-01"
+    ],
+    "suggestions": [],
+    "flows": []
+  }
+}

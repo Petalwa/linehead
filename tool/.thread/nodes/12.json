@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": 12,
+  "title": "补上「编辑一笔」入口",
+  "type": "发布",
+  "granularity": "事项",
+  "status": "完成",
+  "time": "2026-11-16T19:50:00+08:00",
+  "provenance": {
+    "files": [
+      "app.js",
+      "summary.js"
+    ]
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [
+      "S-05"
+    ],
+    "flows": []
+  },
+  "featureIds": [
+    "FT-02"
+  ]
+}

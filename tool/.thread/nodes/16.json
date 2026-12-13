@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": 16,
+  "title": "采纳微信账单导入，收回分支",
+  "type": "决定",
+  "granularity": "事项",
+  "status": "完成",
+  "lane": "main",
+  "parentId": 14,
+  "mergedFrom": [15],
+  "time": "2026-11-20T10:00:00+08:00",
+  "featureIds": ["FT-05"],
+  "provenance": {
+    "files": ["import-wechat.js", "app.js"],
+    "sessionExcerpt": {
+      "text": "导入跑通了，决定接回主线。",
+      "aiParaphrased": true
+    }
+  },
+  "links": { "decisions": ["D-05"], "suggestions": [], "flows": [] }
+}

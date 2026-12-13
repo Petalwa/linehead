@@ -1,0 +1,15 @@
+# Dependencies and build output (generated locally)
+node_modules/
+dist/
+.nuxt/
+.output/
+
+# Local editor / OS files
+.DS_Store
+Thumbs.db
+*.log
+
+# Local run state (the sample ledgers under tool/.thread and examples/*/.thread
+# are intentionally tracked so a fresh clone works out of the box)
+.hook-state.json
+*.tsbuildinfo

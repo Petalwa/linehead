@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://thread.local/schema/suggestion.schema.json",
+  "title": "建议卡",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "id", "nodeId", "claim", "status"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "id": { "type": "string", "pattern": "^S-\\d{2,}$" },
+    "nodeId": { "type": "integer", "minimum": 1 },
+    "claim": { "type": "string", "minLength": 1 },
+    "status": {
+      "enum": ["待表态", "已采纳", "默认采用", "搁置", "已拒绝"]
+    },
+    "rejectionReason": { "type": "string", "minLength": 1 },
+    "proposedAt": {
+      "description": "提出时已经做过多少次检查点；标「默认采用」必须比这个数大",
+      "type": "integer",
+      "minimum": 0
+    },
+    "fourQuestions": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "relevance": { "type": "string", "minLength": 1 },
+        "maintenanceCost": { "type": "string", "minLength": 1 },
+        "smallerTest": { "type": "string", "minLength": 1 },
+        "previouslyRejected": { "type": "string", "minLength": 1 }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "required": ["status"],
+        "properties": { "status": { "const": "已拒绝" } }
+      },
+      "then": { "required": ["rejectionReason"] }
+    }
+  ]
+}

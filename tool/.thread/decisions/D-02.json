@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "D-02",
+  "nodeId": 4,
+  "want": "家人也能各记各的",
+  "chose": "只做单机，共用一台设备",
+  "rejected": "账号体系、多人协作",
+  "restartCondition": "家人明确提出各用各的手机记账",
+  "status": "已定"
+}

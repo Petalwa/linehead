@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "D-03",
+  "nodeId": 8,
+  "want": "深色模式怎么切",
+  "chose": "自动跟随系统主题",
+  "rejected": "页面里放手动开关",
+  "restartCondition": "用户明确要求手动切换时重议",
+  "status": "已定"
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": 17,
+  "title": "试做语音记账",
+  "type": "实验",
+  "granularity": "事项",
+  "status": "放弃",
+  "lane": "branch",
+  "parentId": 14,
+  "restartCondition": "等离线语音识别能稳定识别金额和分类再重启",
+  "time": "2026-11-20T21:00:00+08:00",
+  "provenance": {
+    "files": ["voice.js"],
+    "sessionExcerpt": {
+      "text": "试了一版语音记一笔，金额识别老出错。",
+      "aiParaphrased": true
+    }
+  },
+  "links": { "decisions": [], "suggestions": [], "flows": [] }
+}

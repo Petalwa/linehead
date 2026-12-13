@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": 10,
+  "title": "导出 CSV 时中文乱码",
+  "type": "实验",
+  "granularity": "细节",
+  "status": "进行中",
+  "time": "2026-11-14T22:25:00+08:00",
+  "provenance": {
+    "files": [
+      "export.js"
+    ]
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [
+      "S-03"
+    ],
+    "flows": [
+      "F-02"
+    ]
+  },
+  "featureIds": [
+    "FT-04"
+  ]
+}

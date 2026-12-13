@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": 4,
+  "title": "放弃账号体系，只做单机",
+  "type": "决定",
+  "granularity": "事项",
+  "status": "完成",
+  "time": "2026-11-04T19:40:00+08:00",
+  "provenance": {
+    "files": ["app.js"]
+  },
+  "links": {
+    "decisions": ["D-02"],
+    "suggestions": [],
+    "flows": []
+  }
+}

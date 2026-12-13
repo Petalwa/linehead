@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": 15,
+  "title": "试做微信账单导入",
+  "type": "实验",
+  "granularity": "事项",
+  "status": "完成",
+  "lane": "branch",
+  "parentId": 14,
+  "time": "2026-11-19T20:10:00+08:00",
+  "provenance": {
+    "files": [
+      "import-wechat.js"
+    ],
+    "sessionExcerpt": {
+      "text": "用户想把微信账单直接导进来，少手动记。",
+      "aiParaphrased": true
+    }
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [],
+    "flows": []
+  },
+  "featureIds": [
+    "FT-05"
+  ]
+}

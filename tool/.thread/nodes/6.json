@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": 6,
+  "title": "家人把「转账」记成了支出",
+  "type": "发现",
+  "granularity": "细节",
+  "status": "完成",
+  "time": "2026-11-08T09:20:00+08:00",
+  "provenance": {
+    "files": [
+      "app.js"
+    ]
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [
+      "S-02"
+    ],
+    "flows": []
+  },
+  "featureIds": [
+    "FT-02"
+  ]
+}

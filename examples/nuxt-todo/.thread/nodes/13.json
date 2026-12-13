@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": 13,
+  "title": "试做关掉 RLS 快速联调",
+  "type": "实验",
+  "granularity": "细节",
+  "status": "放弃",
+  "time": "2025-11-21T22:20:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [],
+    "flows": []
+  },
+  "lane": "branch",
+  "parentId": 12,
+  "restartCondition": "只在本地单人调试时临时放开，联调结束立刻恢复 RLS"
+}

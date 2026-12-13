@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": 1,
+  "title": "定下做「随手记」：只给自己用的单机记账网页",
+  "type": "决定",
+  "granularity": "里程碑",
+  "status": "完成",
+  "time": "2026-11-01T21:10:00+08:00",
+  "provenance": {
+    "files": ["index.html"],
+    "sessionExcerpt": {
+      "text": "用户想随时在手机上记一笔，不想装 App，也不想注册账号。",
+      "aiParaphrased": true
+    }
+  },
+  "links": {
+    "decisions": ["D-01"],
+    "suggestions": [],
+    "flows": []
+  }
+}

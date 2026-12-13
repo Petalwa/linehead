@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "id": "S-05",
+  "nodeId": 12,
+  "claim": "删除后给 10 秒撤销，防止手滑",
+  "status": "待表态"
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": 3,
+  "title": "手机上输入时键盘把输入框顶出屏幕",
+  "type": "发现",
+  "granularity": "细节",
+  "status": "完成",
+  "time": "2026-11-03T20:05:00+08:00",
+  "provenance": {
+    "files": [
+      "styles.css"
+    ]
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [
+      "S-01"
+    ],
+    "flows": []
+  },
+  "featureIds": [
+    "FT-02"
+  ]
+}

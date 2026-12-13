@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "config": {
+    "pitch": "A local-only expense tracker just for myself: jot down an expense on the fly, check the monthly summary, and export bills."
+  },
+  "nodes": {
+    "1": {
+      "title": "Decided to build \"Jot Down\": a local-only expense tracker just for myself",
+      "sessionExcerpt": "I want to log an expense on my phone anytime — no app install, no sign-up."
+    },
+    "2": {
+      "title": "Got the first version of manual entry working with browser local storage"
+    },
+    "3": {
+      "title": "On mobile, the keyboard pushes the input field off screen"
+    },
+    "4": {
+      "title": "Dropped the account system — local only"
+    },
+    "5": {
+      "title": "First version handed to family for a try",
+      "sessionExcerpt": "Family tried it for the first time and logged three expenses end to end."
+    },
+    "6": {
+      "title": "Family logged a \"transfer\" as an expense"
+    },
+    "7": {
+      "title": "Tried receipt OCR from photos — 3 out of 10 came out wrong"
+    },
+    "8": {
+      "title": "Paused photo receipt recognition",
+      "sessionExcerpt": "Fixing the OCR mistakes each time was slower than typing the amount in.",
+      "restartCondition": "Switch to a recognition service that stays above 80% accuracy, and only if there is budget this month"
+    },
+    "9": {
+      "title": "Added a monthly summary page"
+    },
+    "10": {
+      "title": "Chinese characters garbled in exported CSV"
+    },
+    "11": {
+      "title": "Decided to keep only three categories"
+    },
+    "12": {
+      "title": "Added an \"edit an entry\" control"
+    },
+    "13": {
+      "title": "Summary numbers didn't change after editing an entry"
+    },
+    "14": {
+      "title": "Tried a \"monthly overspend reminder\"",
+      "sessionExcerpt": "I want to know how much budget is left at month end, but not get pinged on every single expense."
+    },
+    "15": {
+      "title": "Tried importing WeChat bills",
+      "sessionExcerpt": "I want to import WeChat bills directly so I don't have to type them in."
+    },
+    "16": {
+      "title": "Adopted WeChat bill import, merged the branch back",
+      "sessionExcerpt": "The import worked end to end, so we merged it back into the main line."
+    },
+    "17": {
+      "title": "Tried voice-based expense logging",
+      "sessionExcerpt": "Tried a voice entry build, but the amount was recognized wrong every time.",
+      "restartCondition": "Restart when offline speech recognition can reliably parse both amount and category"
+    },
+    "18": {
+      "title": "Fix duplicate entries on import before release",
+      "sessionExcerpt": "Importing the same statement twice doubles the records."
+    }
+  },
+  "decisions": {
+    "D-01": {
+      "want": "Log an expense anytime without opening a laptop",
+      "chose": "A single web page + browser local storage",
+      "rejected": "Native app, cloud sync",
+      "restartCondition": "Need to log on a device with no browser, or need cross-device sync"
+    },
+    "D-02": {
+      "want": "Family members each log their own",
+      "chose": "Local only, sharing one device",
+      "rejected": "Account system, multi-user collaboration",
+      "restartCondition": "Family explicitly asks to use their own phones to log expenses"
+    },
+    "D-03": {
+      "want": "Categories should be good enough without picking for ages",
+      "chose": "Keep just three: Food / Daily / Other",
+      "rejected": "A dozen fine-grained categories",
+      "restartCondition": "For two weeks straight, more than 30% of expenses only fit \"Other\""
+    },
+    "D-04": {
+      "want": "Know at month end whether I overspent",
+      "chose": "Not yet — watch for a week first",
+      "rejected": "A popup on every expense",
+      "restartCondition": "After a week of trial, the reminder proves useful and not annoying"
+    },
+    "D-05": {
+      "want": "Less manual typing",
+      "chose": "Merge WeChat bill import back into the main line",
+      "rejected": "Pure manual entry, third-party aggregation services",
+      "restartCondition": "WeChat changes its export format, or the duplicate-import bug can't be fixed"
+    }
+  },
+  "suggestions": {
+    "S-01": {
+      "claim": "Pin the input field above the keyboard so it isn't covered",
+      "fourQuestions": {
+        "relevance": "It blocks the very act of logging an expense",
+        "maintenanceCost": "Style-only change, nothing new to maintain",
+        "smallerTest": "Hand-tweak the styles on a phone first to see the effect"
+      }
+    },
+    "S-02": {
+      "claim": "Split \"transfers\" out of expenses and log them separately",
+      "rejectionReason": "Family finds the extra choice more troublesome — keep it as is for now"
+    },
+    "S-03": {
+      "claim": "Add a UTF-8 BOM to CSV export so Chinese opens correctly in Excel"
+    },
+    "S-04": {
+      "claim": "Add a \"this year vs last year\" comparison to the summary page",
+      "fourQuestions": {
+        "relevance": "Unrelated to the current focus on \"seeing this month clearly\"",
+        "maintenanceCost": "Would need another year of data to maintain",
+        "smallerTest": "Calculate it once by hand and show the user before building it"
+      }
+    },
+    "S-05": {
+      "claim": "Allow 10 seconds to undo after a deletion to prevent fat-finger mistakes"
+    },
+    "S-06": {
+      "claim": "Send the overspend reminder weekly instead of on every expense"
+    }
+  },
+  "flows": {
+    "F-01": {
+      "name": "Log an expense and see the summary",
+      "steps": {
+        "1": "Open the page and tap \"Log an expense\"",
+        "2": "Enter the amount, pick a category, save",
+        "3": "See the new entry in the list",
+        "4": "After editing an entry, the monthly summary updates right away"
+      }
+    },
+    "F-02": {
+      "name": "Export one month of bills",
+      "steps": {
+        "1": "Open the monthly summary page",
+        "2": "Tap \"Export CSV\" and download the file",
+        "3": "Open it in Excel — Chinese text isn't garbled"
+      }
+    }
+  },
+  "features": {
+    "FT-01": {
+      "name": "Expense tracking"
+    },
+    "FT-02": {
+      "name": "Log an expense"
+    },
+    "FT-03": {
+      "name": "See the total"
+    },
+    "FT-04": {
+      "name": "Export bills"
+    },
+    "FT-05": {
+      "name": "Import WeChat bills"
+    }
+  },
+  "figures": {
+    "项目全景": "Project overview"
+  },
+  "figuresSvg": {
+    "项目全景.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 720\" width=\"1000\" height=\"720\" font-family=\"-apple-system, 'Segoe UI', sans-serif\">\n  <title>Expense tracker project overview</title>\n  <desc>An at-a-glance view of this local-only expense tracker: who it is for, what it does, how far the two core flows go, and what is still open.</desc>\n  <defs>\n    <style>\n      .ttl { font-size: 21px; font-weight: 700; fill: #2b261e; }\n      .sub { font-size: 12.5px; fill: #6b6254; }\n      .grp { font-size: 13px; font-weight: 700; fill: #a94f34; letter-spacing: 1px; }\n      .hd  { font-size: 14px; font-weight: 700; fill: #2b261e; }\n      .nm  { font-size: 13px; fill: #2b261e; }\n      .sm  { font-size: 11.5px; fill: #6b6254; }\n      .concl { font-size: 13px; font-weight: 700; fill: #b23b34; }\n      .ok { font-size: 11.5px; fill: #3f7a4a; }\n      .bad { font-size: 11.5px; fill: #b23b34; }\n      .half { font-size: 11.5px; fill: #b8622a; }\n      .gray { font-size: 11.5px; fill: #9a9289; }\n    </style>\n  </defs>\n\n  <rect x=\"0\" y=\"0\" width=\"1000\" height=\"720\" rx=\"16\" fill=\"#fffdf9\" stroke=\"#e6dfd1\"/>\n\n  <text x=\"36\" y=\"46\" class=\"ttl\">Jot Down · local-only expense tracker</text>\n  <text x=\"36\" y=\"70\" class=\"sub\">A personal, single-device expense tracker: log on the fly, review the monthly total, export bills.</text>\n  <line x1=\"36\" y1=\"84\" x2=\"964\" y2=\"84\" stroke=\"#e6dfd1\"/>\n\n  <text x=\"36\" y=\"112\" class=\"grp\">Features · 5</text>\n  <rect x=\"36\" y=\"124\" width=\"150\" height=\"46\" rx=\"9\" fill=\"#f7eae4\" stroke=\"#a94f34\" stroke-width=\"1.5\"/>\n  <text x=\"111\" y=\"145\" class=\"hd\" text-anchor=\"middle\">Expense tracking</text>\n  <text x=\"111\" y=\"162\" class=\"sm\" text-anchor=\"middle\">parent feature · main line</text>\n\n  <path d=\"M111 170 V196 H210 M111 196 H430\" fill=\"none\" stroke=\"#9a6b22\" stroke-width=\"1.5\"/>\n  <path d=\"M210 196 V214 M430 196 V214\" fill=\"none\" stroke=\"#9a6b22\" stroke-width=\"1.5\"/>\n\n  <rect x=\"150\" y=\"214\" width=\"120\" height=\"44\" rx=\"8\" fill=\"#ffffff\" stroke=\"#d6ccb8\"/>\n  <text x=\"210\" y=\"241\" class=\"nm\" text-anchor=\"middle\">Log an expense</text>\n  <rect x=\"370\" y=\"214\" width=\"120\" height=\"44\" rx=\"8\" fill=\"#ffffff\" stroke=\"#d6ccb8\"/>\n  <text x=\"430\" y=\"241\" class=\"nm\" text-anchor=\"middle\">See the total</text>\n\n  <rect x=\"560\" y=\"124\" width=\"130\" height=\"46\" rx=\"9\" fill=\"#ffffff\" stroke=\"#d6ccb8\"/>\n  <text x=\"625\" y=\"145\" class=\"hd\" text-anchor=\"middle\">Export bills</text>\n  <text x=\"625\" y=\"162\" class=\"sm\" text-anchor=\"middle\">partial</text>\n  <rect x=\"560\" y=\"186\" width=\"160\" height=\"46\" rx=\"9\" fill=\"#f6f2e9\" stroke=\"#d6ccb8\" stroke-dasharray=\"5 4\"/>\n  <text x=\"640\" y=\"207\" class=\"hd\" text-anchor=\"middle\">Import WeChat bills</text>\n  <text x=\"640\" y=\"224\" class=\"sm\" text-anchor=\"middle\">tried · merged back</text>\n\n  <text x=\"36\" y=\"300\" class=\"grp\">How it runs · two core flows</text>\n\n  <rect x=\"36\" y=\"312\" width=\"928\" height=\"118\" rx=\"10\" fill=\"#f6f2e9\" stroke=\"#e6dfd1\"/>\n  <text x=\"52\" y=\"336\" class=\"hd\">F-01　Log an expense and see the summary</text>\n  <text x=\"948\" y=\"336\" class=\"concl\" text-anchor=\"end\">Broken at step 4: total doesn't refresh after edit</text>\n\n  <circle cx=\"70\" cy=\"378\" r=\"10\" fill=\"#3f7a4a\"/>\n  <circle cx=\"230\" cy=\"378\" r=\"10\" fill=\"#3f7a4a\"/>\n  <circle cx=\"390\" cy=\"378\" r=\"10\" fill=\"#3f7a4a\"/>\n  <circle cx=\"550\" cy=\"378\" r=\"10\" fill=\"#b23b34\"/>\n  <path d=\"M80 378 H220 M240 378 H380 M400 378 H540\" stroke=\"#d6ccb8\" stroke-width=\"2\"/>\n  <text x=\"70\" y=\"410\" class=\"ok\" text-anchor=\"middle\">1 Open page</text>\n  <text x=\"230\" y=\"410\" class=\"ok\" text-anchor=\"middle\">2 Enter amount, save</text>\n  <text x=\"390\" y=\"410\" class=\"ok\" text-anchor=\"middle\">3 See it in the list</text>\n  <text x=\"550\" y=\"410\" class=\"bad\" text-anchor=\"middle\">4 Total updates after edit</text>\n\n  <rect x=\"36\" y=\"444\" width=\"928\" height=\"96\" rx=\"10\" fill=\"#f6f2e9\" stroke=\"#e6dfd1\"/>\n  <text x=\"52\" y=\"468\" class=\"hd\">F-02　Export one month of bills</text>\n  <text x=\"948\" y=\"468\" class=\"half\" text-anchor=\"end\" font-weight=\"700\">Partial · garbled text unverified</text>\n\n  <circle cx=\"70\" cy=\"506\" r=\"10\" fill=\"#3f7a4a\"/>\n  <circle cx=\"250\" cy=\"506\" r=\"10\" fill=\"#b8622a\"/>\n  <circle cx=\"430\" cy=\"506\" r=\"10\" fill=\"#9a9289\"/>\n  <path d=\"M80 506 H240 M260 506 H420\" stroke=\"#d6ccb8\" stroke-width=\"2\"/>\n  <text x=\"70\" y=\"532\" class=\"ok\" text-anchor=\"middle\">1 Open summary</text>\n  <text x=\"250\" y=\"532\" class=\"half\" text-anchor=\"middle\">2 Export CSV, download</text>\n  <text x=\"430\" y=\"532\" class=\"gray\" text-anchor=\"middle\">3 Opens without garbling</text>\n\n  <text x=\"36\" y=\"582\" class=\"grp\">Status · what's still open</text>\n  <rect x=\"36\" y=\"594\" width=\"450\" height=\"96\" rx=\"10\" fill=\"#ffffff\" stroke=\"#d6ccb8\"/>\n  <text x=\"52\" y=\"618\" class=\"hd\">Decisions</text>\n  <text x=\"52\" y=\"640\" class=\"sm\">5 total: 4 decided · 1 undecided</text>\n  <text x=\"52\" y=\"662\" class=\"sm\">D-04 WeChat import: hold off, watch for a week</text>\n  <text x=\"52\" y=\"680\" class=\"gray\">Decided: web + local storage / local only / three categories / import merged back</text>\n\n  <rect x=\"502\" y=\"594\" width=\"462\" height=\"96\" rx=\"10\" fill=\"#ffffff\" stroke=\"#d6ccb8\"/>\n  <text x=\"518\" y=\"618\" class=\"hd\">Suggestions · 6</text>\n  <text x=\"518\" y=\"640\" class=\"ok\">Accepted 1　Auto-adopted 1 (BOM fix)</text>\n  <text x=\"518\" y=\"662\" class=\"half\">Awaiting 2　Parked 1　Rejected 1</text>\n  <text x=\"518\" y=\"680\" class=\"gray\">Auto-adopted = no explicit user consent; don't treat as decided</text>\n\n  <text x=\"36\" y=\"712\" class=\"sm\">Source: computed from the ledger · 18 nodes · focus #18 fix duplicate import · figure drawn by AI from project materials</text>\n</svg>\n"
+  }
+}

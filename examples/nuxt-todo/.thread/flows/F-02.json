@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "F-02",
+  "name": "给待办设到期时间",
+  "steps": [
+    {
+      "id": 1,
+      "text": "点开日期选择器",
+      "status": "能走通",
+      "asOfNode": 6
+    },
+    {
+      "id": 2,
+      "text": "选日期和时间后保存",
+      "status": "能走通",
+      "asOfNode": 6
+    },
+    {
+      "id": 3,
+      "text": "列表里按剩余时长显示不同颜色",
+      "status": "能走通",
+      "asOfNode": 6
+    }
+  ],
+  "featureId": "FT-06"
+}
