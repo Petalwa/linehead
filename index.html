@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Linehead · One ledger, two readers</title>
+<meta name="description" content="A local, read-only project ledger for humans and AI. One ledger, two readers.">
+<style>
+  :root{
+    --bg:#f2eee4; --surface:#fbf8f1; --paper:#fffdf8;
+    --line:#e6dfd1; --line-strong:#d6ccb8;
+    --ink:#2b261e; --ink-soft:#4d463a; --muted:#6b6254;
+    --accent:#a94f34; --accent-soft:#f7eae4;
+    --done:#3f7a4a;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    --serif:Georgia,"Times New Roman",serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.7;font-size:16px}
+  a{color:inherit}
+  .wrap{max-width:920px;margin:0 auto;padding:0 22px}
+
+  /* 顶栏：左边留白，右边语言切换按钮 */
+  .topbar{display:flex;justify-content:flex-end;align-items:center;padding:22px 0 0}
+  .lang{display:inline-flex;border:1px solid var(--line-strong);border-radius:999px;overflow:hidden;background:var(--surface)}
+  .lang button{font:inherit;font-size:14px;font-weight:600;color:var(--ink-soft);background:none;border:0;
+    padding:7px 16px;cursor:pointer}
+  .lang button.on{background:var(--accent);color:#fff}
+
+  /* Hero */
+  .hero{text-align:center;padding:34px 0 10px}
+  .mark{color:var(--accent);display:block;margin:0 auto 6px}
+  .wordmark{font-family:var(--serif);font-style:italic;font-weight:700;font-size:52px;line-height:1.1;margin:0}
+  .tagline{font-family:var(--serif);font-size:23px;color:var(--accent);margin:8px 0 0;font-style:italic}
+  .lede{max-width:620px;margin:20px auto 0;color:var(--ink-soft);font-size:18px}
+
+  /* 两个主入口卡片 —— 落地页的重点 */
+  .entries{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:36px 0 8px}
+  .entry{display:block;text-decoration:none;background:var(--paper);border:1px solid var(--line);
+    border-radius:18px;padding:26px 26px 24px;box-shadow:0 4px 18px rgba(43,38,30,.05);
+    transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease}
+  .entry:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 10px 26px rgba(43,38,30,.10)}
+  .entry .ic{width:44px;height:44px;border-radius:12px;background:var(--accent-soft);color:var(--accent);
+    display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+  .entry h2{margin:0 0 6px;font-size:21px}
+  .entry p{margin:0;color:var(--muted);font-size:15px}
+  .entry .go{display:inline-block;margin-top:16px;color:var(--accent);font-weight:700;font-size:14.5px}
+  .badge{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--done);
+    background:#eef5ef;border-radius:999px;padding:3px 10px;margin-left:8px;vertical-align:2px}
+
+  /* 预览图 */
+  .shot{margin:34px 0 10px;text-align:center}
+  .shot img{max-width:100%;border:1px solid var(--line-strong);border-radius:14px;
+    box-shadow:0 8px 30px rgba(43,38,30,.10)}
+  .shot figcaption{color:var(--muted);font-size:13.5px;margin-top:10px}
+
+  /* 通用区块 */
+  section{padding-top:26px}
+  h2.sec{font-size:26px;margin:0 0 4px}
+  .lead{color:var(--muted);margin:0 0 18px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:16px 0}
+  .tile{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+  .tile h3{margin:0 0 6px;font-size:16px;color:var(--accent)}
+  .tile p{margin:0;color:var(--ink-soft);font-size:14.5px}
+  .note{background:var(--accent-soft);border:1px solid #ecd7b4;border-radius:14px;padding:18px 22px;margin:18px 0}
+  .note b{color:var(--accent)}
+  code{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:2px 7px;font-size:13.5px;
+    font-family:Consolas,Menlo,monospace;color:var(--ink-soft)}
+  .say{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:0 10px 10px 0;
+    padding:12px 18px;margin:10px 0;font-size:15.5px}
+  .say .tag{display:block;font-size:12px;color:var(--accent);font-weight:700;margin-bottom:3px;letter-spacing:.04em}
+  .links{display:flex;flex-wrap:wrap;gap:12px 22px;margin-top:14px;font-size:15px}
+  .links a{color:var(--accent);font-weight:600;text-decoration:none;border-bottom:1px solid transparent}
+  .links a:hover{border-color:var(--accent)}
+
+  footer{margin:56px 0 0;padding:24px 0 60px;border-top:1px solid var(--line-strong);
+    color:var(--muted);font-size:13.5px;text-align:center}
+
+  /* 语言显隐：body 上挂 .lang-en / .lang-zh */
+  body.lang-en .zh,body.lang-zh .en{display:none}
+
+  @media(max-width:640px){
+    .wordmark{font-size:42px}.tagline{font-size:19px}.lede{font-size:16.5px}
+    .entries{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body class="lang-en">
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="lang">
+      <button id="btn-en" class="on" type="button">EN</button>
+      <button id="btn-zh" type="button">中文</button>
+    </div>
+  </div>
+
+  <header class="hero">
+    <svg class="mark" width="58" height="58" viewBox="0 0 40 40" role="img" aria-label="Linehead mark">
+      <g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M19 10 C10 10 6 17 8 25 C10 33 19 36 26 32 C33 28 34 18 28 13 C25 10 21 10 19 10 Z" />
+        <path d="M9 19 C15 12 25 12 31 19" />
+        <path d="M8 26 C14 19 25 19 31 26" />
+        <path d="M18 11 C12 18 13 28 20 33" />
+        <path d="M25 12 C20 19 21 28 27 31" />
+        <path d="M29 15 C35 12 36 6 33 4" />
+      </g>
+      <circle cx="33" cy="4" r="2.4" fill="currentColor" />
+    </svg>
+    <h1 class="wordmark">Linehead</h1>
+    <p class="tagline"><span class="en">One ledger, two readers.</span><span class="zh">一份账本，两面消费。</span></p>
+    <p class="lede">
+      <span class="en">A small tool that helps you and your AI remember a project — so when you come back days later, one page lets you pick up where you left off. Everything stays on your own computer.</span>
+      <span class="zh">一个小工具，帮你和 AI 记住项目——隔几天回来，打开一个页面就能接上。所有东西都留在你自己电脑上。</span>
+    </p>
+  </header>
+
+  <!-- 本次新加：两个在线入口 -->
+  <div class="entries">
+    <a class="entry" id="demo-link" href="examples/nuxt-todo/thread-snapshot-en.html">
+      <div class="ic">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>
+      </div>
+      <h2><span class="en">Live demo</span><span class="zh">在线体验</span><span class="badge"><span class="en">INTERACTIVE</span><span class="zh">可交互</span></span></h2>
+      <p><span class="en">Open a real project's ledger in your browser — click through all nine views. No download, no install.</span><span class="zh">在浏览器里打开一个真实项目的账本，九个视图随便点。不用下载、不用安装。</span></p>
+      <span class="go"><span class="en">Try it now →</span><span class="zh">现在就试试 →</span></span>
+    </a>
+    <a class="entry" id="guide-link" href="GUIDE.html">
+      <div class="ic">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      </div>
+      <h2><span class="en">User guide</span><span class="zh">使用手册</span></h2>
+      <p><span class="en">The readable, step-by-step manual written for people who don't code. Also a single page you can download and double-click.</span><span class="zh">写给不写代码的人看的说明书，一步步讲清楚。也能下载下来双击打开。</span></p>
+      <span class="go"><span class="en">Read the guide →</span><span class="zh">打开手册 →</span></span>
+    </a>
+  </div>
+
+  <figure class="shot">
+    <img id="preview" src="examples/nuxt-todo/preview-en.png" alt="Linehead viewer preview">
+    <figcaption><span class="en">The viewer — one ledger, seen from different angles.</span><span class="zh">查看器——同一份账本，从不同角度看。</span></figcaption>
+  </figure>
+
+  <section>
+    <h2 class="sec"><span class="en">Why it exists</span><span class="zh">为什么需要它</span></h2>
+    <p class="lead"><span class="en">Vibe coding makes it easy to build things and hard to remember them. Linehead keeps the trail as you go.</span><span class="zh">Vibe 编程「做出来」很快，「记得住」很难。线头边做边帮你把痕迹记下来。</span></p>
+    <div class="grid">
+      <div class="tile"><h3><span class="en">For you</span><span class="zh">给你</span></h3><p><span class="en">A read-only page showing what the project looks like right now — at a glance.</span><span class="zh">一个只读页面，一眼看清项目现在什么样。</span></p></div>
+      <div class="tile"><h3><span class="en">For the AI</span><span class="zh">给 AI</span></h3><p><span class="en">A backup it reads only when its own memory runs out — starting from a short briefing, never rereading everything.</span><span class="zh">一份备用记录，它自己想不起来才来读——先看简报，不必通读全文。</span></p></div>
+      <div class="tile"><h3><span class="en">All on your machine</span><span class="zh">全在本机</span></h3><p><span class="en">The ledger is just a <code>.thread</code> folder in your project. Nothing is uploaded.</span><span class="zh">账本就是项目里的一个 <code>.thread</code> 文件夹，什么都不上传。</span></p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec"><span class="en">What it records</span><span class="zh">它记什么</span></h2>
+    <p class="lead"><span class="en">Five small kinds of notes, tied together around one timeline.</span><span class="zh">五类小记录，围着一条时间线串起来。</span></p>
+    <div class="grid">
+      <div class="tile"><h3><span class="en">Events</span><span class="zh">事件</span></h3><p><span class="en">What happened, in order, with branches and merges.</span><span class="zh">按顺序发生了什么，支持分叉与合并。</span></p></div>
+      <div class="tile"><h3><span class="en">Decisions</span><span class="zh">决定卡</span></h3><p><span class="en">What you wanted, chose, rejected — and when you'd revisit it.</span><span class="zh">想要什么、选了什么、否了什么、什么条件下重开。</span></p></div>
+      <div class="tile"><h3><span class="en">Suggestions</span><span class="zh">建议卡</span></h3><p><span class="en">Ideas still waiting for a response.</span><span class="zh">还没表态的点子。</span></p></div>
+      <div class="tile"><h3><span class="en">Flows</span><span class="zh">流程</span></h3><p><span class="en">Step-by-step paths, with working / broken / unverified steps.</span><span class="zh">一步步的路径，每步标着能走通 / 断了 / 未验证。</span></p></div>
+      <div class="tile"><h3><span class="en">Features</span><span class="zh">功能树</span></h3><p><span class="en">A small tree tying events and flows together.</span><span class="zh">一棵小树，把事件和流程串起来。</span></p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec"><span class="en">Three steps to start</span><span class="zh">三步开始</span></h2>
+    <p class="lead"><span class="en">No commands to memorise — just say it to the AI in plain words.</span><span class="zh">不用背命令，用大白话跟 AI 说就行。</span></p>
+    <div class="say"><span class="tag"><span class="en">STEP 1 · INSTALL</span><span class="zh">第 1 步 · 安装</span></span><span class="en">"Please install Linehead in this project."</span><span class="zh">「请在这个项目里安装线头。」</span></div>
+    <div class="say"><span class="tag"><span class="en">STEP 2 · TRACK</span><span class="zh">第 2 步 · 记录</span></span><span class="en">"Use Linehead to track this project."</span><span class="zh">「用线头记录这个项目。」</span></div>
+    <div class="say"><span class="tag"><span class="en">STEP 3 · LOOK</span><span class="zh">第 3 步 · 查看</span></span><span class="en">Double-click <code>thread-snapshot.html</code> in your project — no server needed.</span><span class="zh">双击项目里的 <code>thread-snapshot.html</code>——不用起服务。</span></div>
+    <p style="color:var(--muted);font-size:14.5px"><span class="en">Want the full story, including what to watch out for?</span><span class="zh">想看完整说明，包括要注意什么？</span>
+      <a id="guide-inline" href="GUIDE.html" style="color:var(--accent);font-weight:600"><span class="en">Open the user guide →</span><span class="zh">打开使用手册 →</span></a>
+    </p>
+  </section>
+
+  <section>
+    <h2 class="sec"><span class="en">Ready to try it on your own project?</span><span class="zh">想用在自己的项目上？</span></h2>
+    <div class="note">
+      <span class="en"><b>Linehead is a local tool.</b> The pages linked above are only a guide and a sample — your own ledger is never uploaded. Install it from the source on GitHub; Node.js 18+ is the only requirement.</span>
+      <span class="zh"><b>线头是个本地工具。</b>上面链接只是手册和示例——你自己的账本不会上传。到 GitHub 取源码安装，只需要 Node.js 18+。</span>
+      <div class="links">
+        <a href="https://github.com/Petalwa/linehead" target="_blank" rel="noopener">GitHub · Petalwa/linehead ↗</a>
+        <a href="README.md"><span class="en">README →</span><span class="zh">项目说明 →</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span class="en">Linehead · One ledger, two readers: people view the page, AIs read the record. MIT licensed. Everything stays on your own computer.</span>
+    <span class="zh">线头 · 一份账本，两面消费：人看页面，AI 读记录。MIT 许可。一切都在你自己电脑上。</span>
+  </footer>
+
+</div>
+<script>
+  function setLang(lang){
+    document.body.className = lang === 'zh' ? 'lang-zh' : 'lang-en';
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    document.getElementById('btn-en').classList.toggle('on', lang !== 'zh');
+    document.getElementById('btn-zh').classList.toggle('on', lang === 'zh');
+    // 演示、手册、预览图按语言切到对应版本
+    document.getElementById('demo-link').href = lang === 'zh'
+      ? 'examples/nuxt-todo/thread-snapshot.html' : 'examples/nuxt-todo/thread-snapshot-en.html';
+    document.getElementById('guide-link').href = lang === 'zh' ? 'GUIDE.zh-CN.html' : 'GUIDE.html';
+    document.getElementById('guide-inline').href = lang === 'zh' ? 'GUIDE.zh-CN.html' : 'GUIDE.html';
+    document.getElementById('preview').src = lang === 'zh'
+      ? 'examples/nuxt-todo/preview.png' : 'examples/nuxt-todo/preview-en.png';
+  }
+  document.getElementById('btn-en').addEventListener('click', function(){ setLang('en'); });
+  document.getElementById('btn-zh').addEventListener('click', function(){ setLang('zh'); });
+</script>
+</body>
+</html>

@@ -9,7 +9,9 @@
 ![Zero dependencies](https://img.shields.io/badge/dependencies-zero-blue.svg)
 ![Local only](https://img.shields.io/badge/runtime-local%20only-orange.svg)
 
-[English](README.md) · [中文](README.zh-CN.md) · [User Guide](GUIDE.html) · [使用手册](GUIDE.zh-CN.html)
+[English](README.md) · [中文](README.zh-CN.md)
+
+**Read online:** [User Guide](https://petalwa.github.io/linehead/GUIDE.html) · [使用手册](https://petalwa.github.io/linehead/GUIDE.zh-CN.html) · [Live demo](https://petalwa.github.io/linehead/examples/nuxt-todo/thread-snapshot-en.html) · [在线演示](https://petalwa.github.io/linehead/examples/nuxt-todo/thread-snapshot.html)
 
 </div>
 
@@ -24,7 +26,7 @@ The ledger lives in `<your project>/.thread/`, on your machine. Nothing is uploa
 
 > The viewer's interface switches between English and Chinese with the button at the top right (default English). The language switch affects the **interface only** — content you or the AI wrote into the ledger is shown exactly as written and is never translated.
 
-**New to Linehead?** Open the [User Guide](GUIDE.html) — a single page you can double-click, written for people who don't code. ([中文版](GUIDE.zh-CN.html))
+**New to Linehead?** Open the [User Guide online](https://petalwa.github.io/linehead/GUIDE.html) — written for people who don't code. ([中文版](https://petalwa.github.io/linehead/GUIDE.zh-CN.html)) You can also download `GUIDE.html` / `GUIDE.zh-CN.html` and double-click to read offline.
 
 ---
 
@@ -74,6 +76,8 @@ node scripts/thread.mjs brief
 
 `tool/.thread` is a fictional ledger used only as a test fixture, not a showcase. The one showcase example is [`examples/nuxt-todo/`](examples/nuxt-todo) — a real project's ledger, shipped as two language-locked snapshots: the Chinese file has a fully Chinese UI and content, the English file a fully English UI and content (events, decisions and briefing included). Double-click the one you want; no server or build needed. English text comes from the ledger's `.thread/i18n.en.json`.
 
+Try it before installing: open the [live demo (English)](https://petalwa.github.io/linehead/examples/nuxt-todo/thread-snapshot-en.html) or [在线演示（中文）](https://petalwa.github.io/linehead/examples/nuxt-todo/thread-snapshot.html) right in your browser — all nine views, no download. These online pages are only the guide and a sample; your own ledger is never uploaded.
+
 ## Use it on your project
 
 All commands take `--root <project dir>` and work from any directory. Write always goes through the CLI — it handles numbering, timestamps, links, validation and rollback.
@@ -100,7 +104,7 @@ See [`tool/README.md`](tool/README.md) for the full command reference, including
 
 ## The viewer
 
-The viewer is **read-only** and binds to `127.0.0.1` with a random port. The normal path is the snapshot, which needs no server at all — every `checkpoint` refreshes it, so double-clicking always shows the latest state.
+The viewer is **read-only** and binds to `127.0.0.1` with a random port. The normal path is the snapshot, which needs no server at all — every `checkpoint` refreshes it, so double-clicking always shows the latest state. Want a feel for it first? The [live demo](https://petalwa.github.io/linehead/examples/nuxt-todo/thread-snapshot-en.html) runs the same viewer in your browser, no install.
 
 To run the live viewer instead:
 

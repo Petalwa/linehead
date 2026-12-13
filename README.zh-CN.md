@@ -9,7 +9,9 @@
 ![零依赖](https://img.shields.io/badge/依赖-零-blue.svg)
 ![本地运行](https://img.shields.io/badge/运行-纯本地-orange.svg)
 
-[English](README.md) · [中文](README.zh-CN.md) · [使用手册](GUIDE.zh-CN.html) · [User Guide](GUIDE.html)
+[English](README.md) · [中文](README.zh-CN.md)
+
+**在线阅读：** [使用手册](https://petalwa.github.io/linehead/GUIDE.zh-CN.html) · [User Guide](https://petalwa.github.io/linehead/GUIDE.html) · [在线演示](https://petalwa.github.io/linehead/examples/nuxt-todo/thread-snapshot.html) · [Live demo](https://petalwa.github.io/linehead/examples/nuxt-todo/thread-snapshot-en.html)
 
 </div>
 
@@ -24,7 +26,7 @@ Linehead 把项目里真正发生过的事记在本地的一小份账本里。�
 
 > 查看器界面可以中英切换（右上角按钮，默认英文）。切换**只影响界面**——你和 AI 写进账本的内容保持原样显示，绝不翻译。
 
-**第一次用线头？** 打开[使用手册](GUIDE.zh-CN.html)——一份能双击打开的网页，写给不写代码的人看（[English](GUIDE.html)）。
+**第一次用线头？** 打开[在线使用手册](https://petalwa.github.io/linehead/GUIDE.zh-CN.html)——写给不写代码的人看（[English](https://petalwa.github.io/linehead/GUIDE.html)）。也可以下载 `GUIDE.zh-CN.html` / `GUIDE.html` 双击离线看。
 
 ---
 
@@ -74,6 +76,8 @@ node scripts/thread.mjs brief
 
 `tool/.thread` 是虚构账本，只作自动化测试的夹具，不对外展示。唯一的展示样例是 [`examples/nuxt-todo/`](examples/nuxt-todo)——一个真实项目的账本，提供中英两版快照：中文版界面和内容全中文，英文版界面和内容（含节点、决定、简报）全英文，各自锁死语言、双击即用。英文翻译来自账本里的 `.thread/i18n.en.json`。在浏览器里看不用起服务、不用构建，双击对应语言的快照即可。
 
+安装前先试试：在浏览器直接打开[在线演示（中文）](https://petalwa.github.io/linehead/examples/nuxt-todo/thread-snapshot.html)或 [live demo（英文）](https://petalwa.github.io/linehead/examples/nuxt-todo/thread-snapshot-en.html)——九个视图都能点，不用下载。这些在线页面只是手册和示例，你自己的账本永远不会上传。
+
 ## 用在自己的项目上
 
 所有命令都支持 `--root <项目目录>`，可在任意目录执行。写入统一走命令行——编号、时间、链接、校验、回滚都由脚本兜住。
@@ -100,7 +104,7 @@ node "$TOOL/scripts/thread.mjs" export --root "$PROJECT" --out thread-snapshot.h
 
 ## 查看器
 
-查看器**只读**，只绑 `127.0.0.1`、随机端口。常规用法是快照——根本不用起服务：每次 `checkpoint` 都会刷新它，双击永远是最新状态。
+查看器**只读**，只绑 `127.0.0.1`、随机端口。常规用法是快照——根本不用起服务：每次 `checkpoint` 都会刷新它，双击永远是最新状态。想先感受一下？[在线演示](https://petalwa.github.io/linehead/examples/nuxt-todo/thread-snapshot.html)在浏览器里跑的就是同一个查看器，不用安装。
 
 确实要看磁盘实时内容时才起服务：
 
