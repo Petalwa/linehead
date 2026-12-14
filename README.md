@@ -62,17 +62,15 @@ Guardrails are built in: rejecting a suggestion requires a reason, abandoning an
 
 ## Quick start (3 minutes)
 
-Requires Node.js 18+. No global install.
+**You don't run commands — you hand the tool to your AI.**
 
-```bash
-cd tool
+1. **Download it.** On this GitHub page, click the green **Code** button → **Download ZIP** → unzip it. You'll get a `linehead` folder.
+2. **Hand it to your AI.** Give the whole folder to your AI and say: *"Read the README in this folder and install Linehead in my project."* The AI finds the tool and installs the writing rules. You don't lift a finger.
+3. **Just work.** Tell the AI: *"Use Linehead to track this project."* It records as it goes. To see the result, double-click `thread-snapshot.html` in your project — no server, no URL.
 
-# 1. Validate the bundled sample ledger
-node scripts/thread.mjs validate
+Your AI needs Node.js 18+ (very common). Nothing is uploaded — your ledger stays in your project as `.thread/`.
 
-# 2. Print a ≤30-line briefing of the current state
-node scripts/thread.mjs brief
-```
+> Prefer to install by hand? See [`tool/README.md`](tool/README.md) for the commands (`init`, `install`, `brief`, …).
 
 `tool/.thread` is a fictional ledger used only as a test fixture, not a showcase. The one showcase example is [`examples/nuxt-todo/`](examples/nuxt-todo) — a real project's ledger, shipped as two language-locked snapshots: the Chinese file has a fully Chinese UI and content, the English file a fully English UI and content (events, decisions and briefing included). Double-click the one you want; no server or build needed. English text comes from the ledger's `.thread/i18n.en.json`.
 

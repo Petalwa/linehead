@@ -62,17 +62,15 @@ Vibe 编程让「做出来」很快，让「记得住」很难。决定会被推
 
 ## 三分钟上手
 
-需要 Node.js 18+，无需全局安装。
+**不用你自己敲命令——把工具交给 AI 就行。**
 
-```bash
-cd tool
+1. **下载。** 在这个 GitHub 页面点绿色 **Code** 按钮 → **Download ZIP** → 解压，得到一个 `linehead` 文件夹。
+2. **交给 AI。** 把整个文件夹交给你的 AI，说一句：「读一下这个文件夹里的说明，把线头装到我的项目里。」AI 会自己找到工具、装好写卡规则，你不用动手。
+3. **照常干活。** 跟 AI 说：「用线头记着这个项目。」它会边做边记。想看结果，双击项目里的 `thread-snapshot.html`——不用装服务、不用复制网址。
 
-# 1. 校验自带的样例账本
-node scripts/thread.mjs validate
+你的 AI 需要 Node.js 18+（很常见）。什么都不上传——账本只作为 `.thread/` 留在你的项目里。
 
-# 2. 打印当前状态的简报（≤30 行）
-node scripts/thread.mjs brief
-```
+> 想手动装？命令（`init`、`install`、`brief` 等）见 [`tool/README.md`](tool/README.md)。
 
 `tool/.thread` 是虚构账本，只作自动化测试的夹具，不对外展示。唯一的展示样例是 [`examples/nuxt-todo/`](examples/nuxt-todo)——一个真实项目的账本，提供中英两版快照：中文版界面和内容全中文，英文版界面和内容（含节点、决定、简报）全英文，各自锁死语言、双击即用。英文翻译来自账本里的 `.thread/i18n.en.json`。在浏览器里看不用起服务、不用构建，双击对应语言的快照即可。
 
