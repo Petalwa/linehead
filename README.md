@@ -2,7 +2,7 @@
 
 # Linehead
 
-**One ledger, two readers.**
+**A project viewer for vibe coding — open it anytime, see the whole picture.**
 
 ![MIT License](https://img.shields.io/badge/license-MIT-green.svg)
 ![Node.js 18+](https://img.shields.io/badge/node-%3E%3D18-brightgreen.svg)
@@ -15,7 +15,7 @@
 
 </div>
 
-Linehead keeps a small, local record of what is actually happening in a project, so that when you come back days later — or open a new AI conversation — you can pick up where you left off instead of rereading the whole project.
+Vibe coding moves fast, but your head can't hold it all — what you did, why you changed course, which path worked, what's still unverified. Linehead records it as you go into a viewer you can open anytime, turning your project into a clear visual map. One ledger, two readers: you view the page, your AI reads the record.
 
 - **You** open a read-only viewer (or a double-clickable HTML snapshot) to see the current state.
 - **The AI** treats this as a backup: it checks its own memory first, and only comes back to this ledger when it cannot find the answer. It starts from a short (≤30 line) briefing, then a single card if needed.
