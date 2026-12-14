@@ -50,9 +50,12 @@
 
   /* 预览图 */
   .shot{margin:34px 0 10px;text-align:center}
-  .shot img{max-width:100%;border:1px solid var(--line-strong);border-radius:14px;
-    box-shadow:0 8px 30px rgba(43,38,30,.10)}
-  .shot figcaption{color:var(--muted);font-size:13.5px;margin-top:10px}
+  .gallery{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0}
+  .gallery figure{margin:0;background:var(--paper);border:1px solid var(--line);
+    border-radius:14px;padding:10px 10px 12px;box-shadow:0 4px 16px rgba(43,38,30,.06)}
+  .gallery img{width:100%;display:block;border:1px solid var(--line);border-radius:8px}
+  .gallery figcaption{color:var(--ink-soft);font-size:13.5px;font-weight:600;margin-top:9px;text-align:left}
+  .gallery figcaption span.dim{color:var(--muted);font-weight:400}
 
   /* 通用区块 */
   section{padding-top:26px}
@@ -135,10 +138,18 @@
     </a>
   </div>
 
-  <figure class="shot">
-    <img id="preview" src="examples/nuxt-todo/preview-en.png" alt="Linehead viewer preview">
-    <figcaption><span class="en">The viewer — one ledger, seen from different angles.</span><span class="zh">查看器——同一份账本，从不同角度看。</span></figcaption>
-  </figure>
+  <div class="shot">
+    <div class="gallery">
+      <figure><img class="pv" data-view="overview" src="examples/nuxt-todo/preview-en.png" alt="Overview view">
+        <figcaption><span class="en">Overview</span><span class="zh">首屏</span> <span class="dim">— <span class="en">the whole project at a glance</span><span class="zh">一眼看清现状</span></span></figcaption></figure>
+      <figure><img class="pv" data-view="map" src="examples/nuxt-todo/preview-map-en.png" alt="Map view">
+        <figcaption><span class="en">Map</span><span class="zh">地图</span> <span class="dim">— <span class="en">events and features as a map</span><span class="zh">事件与功能画成关系图</span></span></figcaption></figure>
+      <figure><img class="pv" data-view="features" src="examples/nuxt-todo/preview-features-en.png" alt="Features view">
+        <figcaption><span class="en">Features</span><span class="zh">功能树</span> <span class="dim">— <span class="en">what works, what doesn't</span><span class="zh">哪些走通、哪些没通</span></span></figcaption></figure>
+      <figure><img class="pv" data-view="flows" src="examples/nuxt-todo/preview-flows-en.png" alt="Flows view">
+        <figcaption><span class="en">Flows</span><span class="zh">流程</span> <span class="dim">— <span class="en">each path, step by step</span><span class="zh">每条路径，一步步看</span></span></figcaption></figure>
+    </div>
+  </div>
 
   <section>
     <h2 class="sec"><span class="en">Why it exists</span><span class="zh">为什么需要它</span></h2>
@@ -202,8 +213,13 @@
       ? 'examples/nuxt-todo/thread-snapshot.html' : 'examples/nuxt-todo/thread-snapshot-en.html';
     document.getElementById('guide-link').href = lang === 'zh' ? 'GUIDE.zh-CN.html' : 'GUIDE.html';
     document.getElementById('guide-inline').href = lang === 'zh' ? 'GUIDE.zh-CN.html' : 'GUIDE.html';
-    document.getElementById('preview').src = lang === 'zh'
-      ? 'examples/nuxt-todo/preview.png' : 'examples/nuxt-todo/preview-en.png';
+    // 画廊四张图按语言整组切换
+    var suffix = lang === 'zh' ? '' : '-en';
+    document.querySelectorAll('img.pv').forEach(function(img){
+      var view = img.getAttribute('data-view');
+      var name = view === 'overview' ? 'preview' : 'preview-' + view;
+      img.src = 'examples/nuxt-todo/' + name + suffix + '.png';
+    });
   }
   document.getElementById('btn-en').addEventListener('click', function(){ setLang('en'); });
   document.getElementById('btn-zh').addEventListener('click', function(){ setLang('zh'); });

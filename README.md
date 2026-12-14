@@ -22,7 +22,11 @@ Vibe coding moves fast, but your head can't hold it all — what you did, why yo
 
 The ledger lives in `<your project>/.thread/`, on your machine. Nothing is uploaded. The viewer binds to `127.0.0.1` only, and has no write endpoints.
 
-![Linehead viewer](examples/nuxt-todo/preview-en.png)
+| **Overview** — the whole project at a glance | **Map** — events and features as a map |
+|---|---|
+| ![Overview](examples/nuxt-todo/preview-en.png) | ![Map](examples/nuxt-todo/preview-map-en.png) |
+| **Features** — what works, what doesn't | **Flows** — each path, step by step |
+| ![Features](examples/nuxt-todo/preview-features-en.png) | ![Flows](examples/nuxt-todo/preview-flows-en.png) |
 
 > The viewer's interface switches between English and Chinese with the button at the top right (default English). The language switch affects the **interface only** — content you or the AI wrote into the ledger is shown exactly as written and is never translated.
 
@@ -152,7 +156,7 @@ The skill references the tool directory through a `<THREAD_HOME>` placeholder th
     └── nuxt-todo/         a real vibe-coding project with its Linehead ledger
         ├── app/, openspec/, config files  original project source
         ├── .thread/       the ledger Linehead kept for this project
-        ├── preview-en.png / preview.png   viewer preview images
+        ├── preview*.png         viewer screenshots (overview/map/features/flows, ×2 languages)
         ├── thread-snapshot.html     interactive snapshot · Chinese
         └── thread-snapshot-en.html  interactive snapshot · English
 ```

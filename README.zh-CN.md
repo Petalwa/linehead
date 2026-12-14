@@ -22,7 +22,11 @@ Vibe 编程做得快，脑子却记不住——做过什么、为什么改、哪
 
 账本放在 `<你的项目>/.thread/`，只在你本机。不上传任何东西。查看器只绑 `127.0.0.1`，没有写接口。
 
-![Linehead 查看器](examples/nuxt-todo/preview.png)
+| **首屏** — 一眼看清现状 | **地图** — 事件与功能画成关系图 |
+|---|---|
+| ![首屏](examples/nuxt-todo/preview.png) | ![地图](examples/nuxt-todo/preview-map.png) |
+| **功能树** — 哪些走通、哪些没通 | **流程** — 每条路径，一步步看 |
+| ![功能树](examples/nuxt-todo/preview-features.png) | ![流程](examples/nuxt-todo/preview-flows.png) |
 
 > 查看器界面可以中英切换（右上角按钮，默认英文）。切换**只影响界面**——你和 AI 写进账本的内容保持原样显示，绝不翻译。
 
