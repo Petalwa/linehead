@@ -1,8 +1,0 @@
-{
-  "schemaVersion": 1,
-  "id": "S-03",
-  "nodeId": 6,
-  "claim": "到期时间统一显示本地时间，别混 UTC",
-  "status": "已采纳",
-  "proposedAt": 0
-}

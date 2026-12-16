@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "id": "FT-13",
+  "name": "堂食与自提（不做外卖）",
+  "sinceNode": 9,
+  "parentId": "FT-08"
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": 9,
+  "title": "决定只做堂食和自提，不上外卖平台",
+  "type": "决定",
+  "granularity": "事项",
+  "status": "完成",
+  "time": "2025-05-02T13:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [
+      "D-05"
+    ],
+    "suggestions": [],
+    "flows": []
+  }
+}

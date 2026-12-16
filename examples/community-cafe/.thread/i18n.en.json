@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 1,
+  "config": {
+    "pitch": "A community cafe: from \"walking two kilometers for a decent coffee\" to opening day and steady repeat customers — every decision and iteration."
+  },
+  "nodes": {
+    "1": {
+      "title": "Decided to open a neighborhood cafe"
+    },
+    "2": {
+      "title": "Positioned as an everyday cafe for locals, not an Instagram spot"
+    },
+    "3": {
+      "title": "Rented a 40 m² shop by the neighborhood gate, 8k/month"
+    },
+    "4": {
+      "title": "Tried a pour-over specialty route, dropped it after two weeks"
+    },
+    "5": {
+      "title": "Switched to fast and affordable, focusing on americano and latte"
+    },
+    "6": {
+      "title": "Designed the interior myself, saved half the budget with a friend contractor"
+    },
+    "7": {
+      "title": "Found the 7-9am office crowd is the core, stay-at-home moms in the afternoon"
+    },
+    "8": {
+      "title": "Got the business and food permits — stuck for three weeks"
+    },
+    "9": {
+      "title": "Decided on dine-in and pickup only, no delivery platforms"
+    },
+    "10": {
+      "title": "Bought a used espresso machine and grinder to keep startup costs low"
+    },
+    "11": {
+      "title": "Tried roasting my own beans, dropped it — inconsistent and time-consuming"
+    },
+    "12": {
+      "title": "Hired a part-time barista for the morning shift"
+    },
+    "13": {
+      "title": "Soft opening for a week, free tasting and collected feedback"
+    },
+    "14": {
+      "title": "Added a 9.9 yuan coffee-and-bread breakfast set from feedback"
+    },
+    "15": {
+      "title": "Grand opening, launched a buy-10-get-1 loyalty card"
+    },
+    "16": {
+      "title": "Trialing weekend pour-over workshops on a small scale"
+    },
+    "17": {
+      "title": "Found regulars keep coming back but new customers barely grow"
+    },
+    "18": {
+      "title": "Tried an anonymous message wall, closed it after abusive posts"
+    },
+    "19": {
+      "title": "Started a regulars group with a daily special"
+    },
+    "20": {
+      "title": "Found empty seats in the afternoon, launched an afternoon-tea combo"
+    },
+    "21": {
+      "title": "Leaning toward hot drinks and oden for winter, plan not settled"
+    },
+    "22": {
+      "title": "Considering a pet-friendly theme day to attract new customers, undecided"
+    }
+  },
+  "decisions": {
+    "D-01": {
+      "want": "Whether to open a shop, and what kind",
+      "chose": "A community cafe by the neighborhood gate",
+      "rejected": "Keep commuting for coffee / open in a business district",
+      "restartCondition": "Revisit if two or more similar shops open nearby"
+    },
+    "D-02": {
+      "want": "The shop's main style",
+      "chose": "Everyday cafe for locals: fast and cheap",
+      "rejected": "Instagram-style or pour-over-focused",
+      "restartCondition": "Revisit if the crowd becomes coffee enthusiasts"
+    },
+    "D-03": {
+      "want": "How to pick the shop space",
+      "chose": "40 m² by the neighborhood gate, 8k/month",
+      "rejected": "Mall space (20k+/month)",
+      "restartCondition": "Revisit if rent doubles or foot traffic drops"
+    },
+    "D-04": {
+      "want": "How to adjust after the pour-over route failed",
+      "chose": "Fast and affordable, americano and latte",
+      "rejected": "Stick to pour-over specialty (see #4 dropped)",
+      "restartCondition": "See the workshop trial in #16"
+    },
+    "D-05": {
+      "want": "Whether to join delivery platforms",
+      "chose": "Dine-in and pickup only",
+      "rejected": "Delivery platforms (20% commission)",
+      "restartCondition": "Revisit if dine-in stalls and commissions fall"
+    },
+    "D-06": {
+      "want": "The most common request in tasting feedback",
+      "chose": "Add a 9.9 yuan breakfast set",
+      "rejected": "Build a membership system first (deferred to #15)",
+      "restartCondition": "Revisit if the set's margin is too low"
+    },
+    "D-07": {
+      "want": "What to launch for winter",
+      "chose": "Leaning toward hot drinks and oden",
+      "rejected": "Hold off (plan undecided)",
+      "restartCondition": "Settle before winter arrives"
+    }
+  },
+  "suggestions": {
+    "S-01": {
+      "claim": "Feedback centered on breakfast — add an affordable breakfast set"
+    },
+    "S-02": {
+      "claim": "Host a pet-friendly theme day to attract new customers, no discounts"
+    },
+    "S-03": {
+      "claim": "Give regulars a referral reward for bringing new customers"
+    },
+    "S-04": {
+      "claim": "Make the daily special in the group a regular column with photos"
+    },
+    "S-05": {
+      "claim": "Keep trying self-roasting to build a signature",
+      "reason": "Inconsistent quality, too time-consuming, not enough staff"
+    },
+    "S-06": {
+      "claim": "Join a delivery platform to boost order volume",
+      "reason": "20% commission eats profit and conflicts with the dine-in positioning"
+    },
+    "S-07": {
+      "claim": "Keep the anonymous message wall to liven things up",
+      "reason": "Abusive posts appeared, it was closed"
+    },
+    "S-08": {
+      "claim": "Trial a small batch of winter items before committing",
+      "reason": ""
+    },
+    "S-09": {
+      "claim": "Add a snack to the afternoon-tea combo to raise the average ticket",
+      "reason": "Watch two weeks of afternoon sales first"
+    }
+  },
+  "flows": {
+    "F-01": {
+      "name": "Buy a coffee in the morning rush",
+      "steps": {
+        "1": "Walk in, check today's menu",
+        "2": "Order and pay",
+        "3": "Wait 2 minutes for the cup",
+        "4": "Pick up or dine in"
+      }
+    },
+    "F-02": {
+      "name": "A new customer signs up for the loyalty card",
+      "steps": {
+        "1": "Barista mentions buy-10-get-1 at checkout",
+        "2": "Leave a phone number",
+        "3": "Quote the number to count cups next time"
+      }
+    },
+    "F-03": {
+      "name": "The 9.9 breakfast set",
+      "steps": {
+        "1": "Arrive between 7 and 9am",
+        "2": "Order the set: coffee and bread",
+        "3": "Switch to coffee only if bread sells out"
+      }
+    },
+    "F-04": {
+      "name": "Weekend pour-over workshop",
+      "steps": {
+        "1": "See the signup post in the group",
+        "2": "Attend and learn pour-over",
+        "3": "Collect feedback after"
+      }
+    },
+    "F-05": {
+      "name": "See the daily special in the group",
+      "steps": {
+        "1": "Daily special photo posted in the group",
+        "2": "Show the group post at the counter to order"
+      }
+    },
+    "F-06": {
+      "name": "Pet-friendly theme day (idea)",
+      "steps": {
+        "1": "Bring a pet in",
+        "2": "Pet-area activities"
+      }
+    },
+    "F-07": {
+      "name": "Get business and food permits",
+      "steps": {
+        "1": "Name check and submit documents",
+        "2": "On-site inspection",
+        "3": "Wait three weeks for the permit"
+      }
+    }
+  },
+  "features": {
+    "FT-01": {
+      "name": "Community cafe (the project)"
+    },
+    "FT-02": {
+      "name": "Everyday positioning for locals"
+    },
+    "FT-03": {
+      "name": "Affordable fast coffee (americano/latte)"
+    },
+    "FT-04": {
+      "name": "DIY interior and space"
+    },
+    "FT-05": {
+      "name": "Morning part-time shift"
+    },
+    "FT-06": {
+      "name": "Tasting and feedback collection"
+    },
+    "FT-07": {
+      "name": "9.9 breakfast set"
+    },
+    "FT-08": {
+      "name": "Grand opening"
+    },
+    "FT-09": {
+      "name": "Buy-10-get-1 loyalty card"
+    },
+    "FT-10": {
+      "name": "Regulars group and daily special"
+    },
+    "FT-11": {
+      "name": "Afternoon-tea combo"
+    },
+    "FT-12": {
+      "name": "Weekend pour-over workshop (trial)"
+    },
+    "FT-13": {
+      "name": "Dine-in and pickup (no delivery)"
+    },
+    "FT-14": {
+      "name": "Winter drinks and oden (planning)"
+    }
+  },
+  "figures": {},
+  "figuresSvg": {}
+}

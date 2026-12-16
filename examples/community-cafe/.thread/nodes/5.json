@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": 5,
+  "title": "改成快出品平价路线，主推美式拿铁",
+  "type": "决定",
+  "granularity": "事项",
+  "status": "完成",
+  "time": "2025-03-28T16:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [
+      "D-04"
+    ],
+    "suggestions": [],
+    "flows": []
+  },
+  "featureIds": [
+    "FT-03"
+  ]
+}

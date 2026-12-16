@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": 19,
+  "title": "给常客建微信群，每天发当日特调",
+  "type": "实验",
+  "granularity": "事项",
+  "status": "完成",
+  "time": "2025-06-20T11:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [
+      "S-04"
+    ],
+    "flows": []
+  },
+  "featureIds": [
+    "FT-10"
+  ]
+}

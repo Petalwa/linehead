@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": 18,
+  "title": "试过开放匿名留言墙，出现恶意留言后关闭",
+  "type": "实验",
+  "granularity": "细节",
+  "status": "放弃",
+  "time": "2025-06-18T21:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [],
+    "flows": []
+  },
+  "lane": "branch",
+  "parentId": 15,
+  "restartCondition": "接入实名或审核后再考虑恢复"
+}

@@ -1,8 +1,0 @@
-{
-  "schemaVersion": 1,
-  "id": "S-02",
-  "nodeId": 9,
-  "claim": "页面卸载时退订 Realtime 订阅，避免重复连接",
-  "status": "默认采用",
-  "proposedAt": 0
-}

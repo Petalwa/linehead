@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "id": "FT-09",
+  "name": "买十送一会员卡",
+  "sinceNode": 15,
+  "parentId": "FT-08"
+}

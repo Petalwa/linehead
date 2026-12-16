@@ -11,7 +11,7 @@
 
 [English](README.md) · [中文](README.zh-CN.md)
 
-**Read online:** [User Guide](https://petalwa.github.io/linehead/GUIDE.html) · [使用手册](https://petalwa.github.io/linehead/GUIDE.zh-CN.html) · [Live demo](https://petalwa.github.io/linehead/examples/nuxt-todo/thread-snapshot-en.html) · [在线演示](https://petalwa.github.io/linehead/examples/nuxt-todo/thread-snapshot.html)
+**Read online:** [User Guide](https://petalwa.github.io/linehead/GUIDE.html) · [使用手册](https://petalwa.github.io/linehead/GUIDE.zh-CN.html) · [Live demo](https://petalwa.github.io/linehead/examples/community-cafe/thread-snapshot-en.html) · [在线演示](https://petalwa.github.io/linehead/examples/community-cafe/thread-snapshot.html)
 
 </div>
 
@@ -24,9 +24,9 @@ The ledger lives in `<your project>/.thread/`, on your machine. Nothing is uploa
 
 | **Overview** — the whole project at a glance | **Map** — events and features as a map |
 |---|---|
-| ![Overview](examples/nuxt-todo/preview-en.png) | ![Map](examples/nuxt-todo/preview-map-en.png) |
+| ![Overview](examples/community-cafe/preview-en.png) | ![Map](examples/community-cafe/preview-map-en.png) |
 | **Features** — what works, what doesn't | **Flows** — each path, step by step |
-| ![Features](examples/nuxt-todo/preview-features-en.png) | ![Flows](examples/nuxt-todo/preview-flows-en.png) |
+| ![Features](examples/community-cafe/preview-features-en.png) | ![Flows](examples/community-cafe/preview-flows-en.png) |
 
 > The viewer's interface switches between English and Chinese with the button at the top right (default English). The language switch affects the **interface only** — content you or the AI wrote into the ledger is shown exactly as written and is never translated.
 
@@ -76,9 +76,9 @@ Your AI needs Node.js 18+ (very common). Nothing is uploaded — your ledger sta
 
 > Prefer to install by hand? See [`tool/README.md`](tool/README.md) for the commands (`init`, `install`, `brief`, …).
 
-`tool/.thread` is a fictional ledger used only as a test fixture, not a showcase. The one showcase example is [`examples/nuxt-todo/`](examples/nuxt-todo) — a real project's ledger, shipped as two language-locked snapshots: the Chinese file has a fully Chinese UI and content, the English file a fully English UI and content (events, decisions and briefing included). Double-click the one you want; no server or build needed. English text comes from the ledger's `.thread/i18n.en.json`.
+`tool/.thread` is a fictional ledger used only as a test fixture, not a showcase. The one showcase example is [`examples/community-cafe/`](examples/community-cafe) — an easy-to-follow example ledger (opening a neighborhood cafe), shipped as two language-locked snapshots: the Chinese file has a fully Chinese UI and content, the English file a fully English UI and content (events, decisions and briefing included). Double-click the one you want; no server or build needed. English text comes from the ledger's `.thread/i18n.en.json`.
 
-Try it before installing: open the [live demo (English)](https://petalwa.github.io/linehead/examples/nuxt-todo/thread-snapshot-en.html) or [在线演示（中文）](https://petalwa.github.io/linehead/examples/nuxt-todo/thread-snapshot.html) right in your browser — all nine views, no download. These online pages are only the guide and a sample; your own ledger is never uploaded.
+Try it before installing: open the [live demo (English)](https://petalwa.github.io/linehead/examples/community-cafe/thread-snapshot-en.html) or [在线演示（中文）](https://petalwa.github.io/linehead/examples/community-cafe/thread-snapshot.html) right in your browser — all nine views, no download. These online pages are only the guide and a sample; your own ledger is never uploaded.
 
 ## Use it on your project
 
@@ -106,7 +106,7 @@ See [`tool/README.md`](tool/README.md) for the full command reference, including
 
 ## The viewer
 
-The viewer is **read-only** and binds to `127.0.0.1` with a random port. The normal path is the snapshot, which needs no server at all — every `checkpoint` refreshes it, so double-clicking always shows the latest state. Want a feel for it first? The [live demo](https://petalwa.github.io/linehead/examples/nuxt-todo/thread-snapshot-en.html) runs the same viewer in your browser, no install.
+The viewer is **read-only** and binds to `127.0.0.1` with a random port. The normal path is the snapshot, which needs no server at all — every `checkpoint` refreshes it, so double-clicking always shows the latest state. Want a feel for it first? The [live demo](https://petalwa.github.io/linehead/examples/community-cafe/thread-snapshot-en.html) runs the same viewer in your browser, no install.
 
 To run the live viewer instead:
 
@@ -153,7 +153,7 @@ The skill references the tool directory through a `<THREAD_HOME>` placeholder th
 │   ├── .thread/           fictional ledger used only as a test fixture (not a showcase)
 │   └── README.md          full tool manual (Chinese)
 └── examples/
-    └── nuxt-todo/         a real vibe-coding project with its Linehead ledger
+    └── community-cafe/    an easy-to-follow example: opening a neighborhood cafe, with its Linehead ledger
         ├── app/, openspec/, config files  original project source
         ├── .thread/       the ledger Linehead kept for this project
         ├── preview*.png         viewer screenshots (overview/map/features/flows, ×2 languages)
@@ -163,9 +163,9 @@ The skill references the tool directory through a `<THREAD_HOME>` placeholder th
 
 ## Example project
 
-[`examples/nuxt-todo`](examples/nuxt-todo) is a real Vibe Coding practice project (Nuxt 3 + Supabase), included with the ledger Linehead kept while it was built. Its ledger has 14 events, 3 decisions, 10 features, 5 flows and 4 suggestions — including an abandoned branch, an OAuth callback bug, a rejected suggestion and several unverified flows. That is the kind of mess the tool is meant to hold.
+[`examples/community-cafe`](examples/community-cafe) is an example everyone can follow: opening a neighborhood cafe. No technical background needed — the story of choosing a location, abandoning bad ideas and finding repeat customers is familiar to anyone. Its ledger has 22 events, 7 decisions, 14 features, 7 flows and 9 suggestions — including three abandoned branches (pour-over too slow, self-roasting too messy, delivery commission too high), a rejected suggestion, and flows left half-done or unverified. That is the kind of mess the tool is meant to hold, told in plain language.
 
-> The example project is © newesp, used under MIT. See `examples/nuxt-todo/LICENSE`. Linehead is not affiliated with its author.
+> This example ledger and demo page are original to Linehead, used under MIT.
 
 ## Tests
 

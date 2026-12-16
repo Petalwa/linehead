@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "D-07",
+  "nodeId": 21,
+  "want": "冬天做什么新品",
+  "chose": "倾向热饮加关东煮",
+  "rejected": "暂不做（方案未定）",
+  "restartCondition": "入冬前定案",
+  "status": "待定"
+}

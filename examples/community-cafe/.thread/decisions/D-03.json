@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "D-03",
+  "nodeId": 3,
+  "want": "铺面怎么选",
+  "chose": "小区门口 40 平、月租 8000",
+  "rejected": "商场铺位（月租 2 万+）",
+  "restartCondition": "租金翻倍或人流下降时重议",
+  "status": "已定"
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": 20,
+  "title": "发现下午时段空座多，推出下午茶组合",
+  "type": "发现",
+  "granularity": "事项",
+  "status": "完成",
+  "time": "2025-06-25T15:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [],
+    "flows": []
+  },
+  "featureIds": [
+    "FT-11"
+  ]
+}

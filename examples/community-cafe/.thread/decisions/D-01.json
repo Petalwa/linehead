@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "D-01",
+  "nodeId": 1,
+  "want": "要不要开店、开什么样的店",
+  "chose": "在老小区门口开社区咖啡店",
+  "rejected": "继续通勤买咖啡 / 开在写字楼商圈",
+  "restartCondition": "周边已有两家以上同类店时重议",
+  "status": "已定"
+}

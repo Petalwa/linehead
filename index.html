@@ -120,12 +120,12 @@
 
   <!-- 本次新加：两个在线入口 -->
   <div class="entries">
-    <a class="entry" id="demo-link" href="examples/nuxt-todo/thread-snapshot-en.html">
+    <a class="entry" id="demo-link" href="examples/community-cafe/thread-snapshot-en.html">
       <div class="ic">
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>
       </div>
       <h2><span class="en">Live demo</span><span class="zh">在线体验</span><span class="badge"><span class="en">INTERACTIVE</span><span class="zh">可交互</span></span></h2>
-      <p><span class="en">Open a real project's ledger in your browser — click through all nine views. No download, no install.</span><span class="zh">在浏览器里打开一个真实项目的账本，九个视图随便点。不用下载、不用安装。</span></p>
+      <p><span class="en">Open an example ledger in your browser — follow a cafe from opening day to steady regulars, nine views. No download, no install.</span><span class="zh">在浏览器里打开一份示例账本，看一家咖啡店从开业到稳定复购，九个视图随便点。不用下载、不用安装。</span></p>
       <span class="go"><span class="en">Try it now →</span><span class="zh">现在就试试 →</span></span>
     </a>
     <a class="entry" id="guide-link" href="GUIDE.html">
@@ -140,13 +140,13 @@
 
   <div class="shot">
     <div class="gallery">
-      <figure><img class="pv" data-view="overview" src="examples/nuxt-todo/preview-en.png" alt="Overview view">
+      <figure><img class="pv" data-view="overview" src="examples/community-cafe/preview-en.png" alt="Overview view">
         <figcaption><span class="en">Overview</span><span class="zh">首屏</span> <span class="dim">— <span class="en">the whole project at a glance</span><span class="zh">一眼看清现状</span></span></figcaption></figure>
-      <figure><img class="pv" data-view="map" src="examples/nuxt-todo/preview-map-en.png" alt="Map view">
+      <figure><img class="pv" data-view="map" src="examples/community-cafe/preview-map-en.png" alt="Map view">
         <figcaption><span class="en">Map</span><span class="zh">地图</span> <span class="dim">— <span class="en">events and features as a map</span><span class="zh">事件与功能画成关系图</span></span></figcaption></figure>
-      <figure><img class="pv" data-view="features" src="examples/nuxt-todo/preview-features-en.png" alt="Features view">
+      <figure><img class="pv" data-view="features" src="examples/community-cafe/preview-features-en.png" alt="Features view">
         <figcaption><span class="en">Features</span><span class="zh">功能树</span> <span class="dim">— <span class="en">what works, what doesn't</span><span class="zh">哪些走通、哪些没通</span></span></figcaption></figure>
-      <figure><img class="pv" data-view="flows" src="examples/nuxt-todo/preview-flows-en.png" alt="Flows view">
+      <figure><img class="pv" data-view="flows" src="examples/community-cafe/preview-flows-en.png" alt="Flows view">
         <figcaption><span class="en">Flows</span><span class="zh">流程</span> <span class="dim">— <span class="en">each path, step by step</span><span class="zh">每条路径，一步步看</span></span></figcaption></figure>
     </div>
   </div>
@@ -210,7 +210,7 @@
     document.getElementById('btn-zh').classList.toggle('on', lang === 'zh');
     // 演示、手册、预览图按语言切到对应版本
     document.getElementById('demo-link').href = lang === 'zh'
-      ? 'examples/nuxt-todo/thread-snapshot.html' : 'examples/nuxt-todo/thread-snapshot-en.html';
+      ? 'examples/community-cafe/thread-snapshot.html' : 'examples/community-cafe/thread-snapshot-en.html';
     document.getElementById('guide-link').href = lang === 'zh' ? 'GUIDE.zh-CN.html' : 'GUIDE.html';
     document.getElementById('guide-inline').href = lang === 'zh' ? 'GUIDE.zh-CN.html' : 'GUIDE.html';
     // 画廊四张图按语言整组切换
@@ -218,7 +218,7 @@
     document.querySelectorAll('img.pv').forEach(function(img){
       var view = img.getAttribute('data-view');
       var name = view === 'overview' ? 'preview' : 'preview-' + view;
-      img.src = 'examples/nuxt-todo/' + name + suffix + '.png';
+      img.src = 'examples/community-cafe/' + name + suffix + '.png';
     });
   }
   document.getElementById('btn-en').addEventListener('click', function(){ setLang('en'); });

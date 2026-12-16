@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": 6,
+  "title": "自己设计装修、找熟人施工，省下一半预算",
+  "type": "实验",
+  "granularity": "事项",
+  "status": "完成",
+  "time": "2025-04-06T14:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [],
+    "flows": []
+  },
+  "featureIds": [
+    "FT-04"
+  ]
+}

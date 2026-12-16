@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": 2,
+  "title": "定位做「街坊日常咖啡」，不做网红打卡店",
+  "type": "决定",
+  "granularity": "事项",
+  "status": "完成",
+  "time": "2025-03-05T15:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [
+      "D-02"
+    ],
+    "suggestions": [],
+    "flows": []
+  },
+  "featureIds": [
+    "FT-02"
+  ]
+}

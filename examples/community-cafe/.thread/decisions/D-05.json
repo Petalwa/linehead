@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "D-05",
+  "nodeId": 9,
+  "want": "上不上外卖平台",
+  "chose": "只做堂食和自提",
+  "rejected": "外卖平台（抽成 20%）",
+  "restartCondition": "堂食增长停滞、平台抽成下降时重议",
+  "status": "已定"
+}

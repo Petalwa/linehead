@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": 13,
+  "title": "试营业一周，请街坊免费试喝收反馈",
+  "type": "发布",
+  "granularity": "事项",
+  "status": "完成",
+  "time": "2025-05-22T18:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [
+      "S-01"
+    ],
+    "flows": []
+  },
+  "featureIds": [
+    "FT-06"
+  ]
+}

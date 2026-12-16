@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "F-06",
+  "name": "宠物主题日（设想）",
+  "steps": [
+    {
+      "id": 1,
+      "text": "带宠物进店",
+      "status": "未验证",
+      "asOfNode": 22
+    },
+    {
+      "id": 2,
+      "text": "宠物区活动",
+      "status": "未验证",
+      "asOfNode": 22
+    }
+  ]
+}

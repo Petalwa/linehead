@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": 10,
+  "title": "采购二手咖啡机和磨豆机，控制启动成本",
+  "type": "实验",
+  "granularity": "事项",
+  "status": "完成",
+  "time": "2025-05-06T15:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [],
+    "flows": []
+  }
+}

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>街角 · 社区咖啡店</title>
+<style>
+  :root{--ink:#2b261e;--muted:#6b6254;--line:#d6ccb8;--paper:#f6f2e9;--card:#fff;--accent:#a94f34;--green:#3f7a4a}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.6}
+  .wrap{max-width:920px;margin:0 auto;padding:32px 22px 60px}
+  header{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:16px}
+  h1{font-size:24px;margin:0}
+  .tagline{color:var(--muted);font-size:14px;margin-top:6px}
+  .badge{font-size:12px;color:var(--accent);border:1px solid var(--accent);border-radius:20px;padding:4px 12px}
+  h2{font-size:17px;margin:32px 0 14px;color:var(--accent)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+  .card b{font-size:15px}
+  .price{color:#a94f34;font-weight:700}
+  .note{font-size:12.5px;color:var(--muted);margin-top:4px}
+  .sold{opacity:.55;text-decoration:line-through}
+  .foot{margin-top:36px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;line-height:1.8}
+  .tag{display:inline-block;background:#f7eae4;color:#a94f34;border-radius:20px;padding:4px 12px;font-size:12px;margin:2px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:12px">
+    <div>
+      <h1 style="font-size:30px;margin:0 0 6px">街角咖啡 · Corner Cafe</h1>
+      <p style="margin:0;color:#6b6254;font-size:14px">小区门口的社区咖啡店 · 早上 7 点开门 · 自提与堂食</p>
+    </div>
+    <span class="tag">示例项目 · 配套线头账本</span>
+  </div>
+
+  <h2>今日菜单</h2>
+  <div class="grid">
+    <div class="card"><b>美式</b><div class="note">12 元 · 出杯快</div></div>
+    <div class="card"><b>拿铁</b><div class="note">15 元 · 招牌</div></div>
+    <div class="card"><b>早餐套餐</b><div class="note">9.9 元 · 咖啡 + 面包（7-9 点）</div></div>
+    <div class="card"><b>下午茶组合</b><div class="note">咖啡 + 小食 · 下午 2 点后</div></div>
+    <div class="card"><b>每日特调</b><div class="note">见常客微信群 · 每天更新</div></div>
+    <div class="card"><b>周末手冲体验课</b><div class="note">小范围试水中 · 报名见群</div></div>
+  </div>
+
+  <h2>门店信息</h2>
+  <p style="font-size:14px;line-height:1.9;margin:0">
+    地址：老小区东门旁 40 平小铺<br>
+    营业时间：工作日 7:00-19:00 · 周末 8:00-18:00<br>
+    会员：买十送一，报手机号累计<br>
+    提示：本店只做堂食和自提，暂不上外卖平台
+  </p>
+
+  <div class="foot">
+    这是一个演示项目——它真正的看点是旁边的 <code>.thread/</code> 账本：从「买杯咖啡要跑两公里」到开业、试错、稳定复购，22 个节点记录了每个决定和放弃。<br>
+    双击 <code>thread-snapshot.html</code> 可以看到线头把这份账本整理成的九个视图。
+  </div>
+</div>
+</body>
+</html>

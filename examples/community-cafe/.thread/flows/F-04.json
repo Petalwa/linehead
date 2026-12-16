@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "F-04",
+  "name": "周末手冲体验课",
+  "steps": [
+    {
+      "id": 1,
+      "text": "群里看到报名通知",
+      "status": "能走通",
+      "asOfNode": 16
+    },
+    {
+      "id": 2,
+      "text": "报名到场，学手冲（小范围试水，流程未定型）",
+      "status": "未验证",
+      "asOfNode": 16
+    },
+    {
+      "id": 3,
+      "text": "课后反馈收集",
+      "status": "未验证",
+      "asOfNode": 16
+    }
+  ]
+}

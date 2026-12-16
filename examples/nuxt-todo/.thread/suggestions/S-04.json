@@ -1,9 +1,0 @@
-{
-  "schemaVersion": 1,
-  "id": "S-04",
-  "nodeId": 14,
-  "claim": "引入全量浏览器自动化测试",
-  "status": "已拒绝",
-  "proposedAt": 0,
-  "rejectionReason": "个人项目里全量浏览器测试维护成本太高"
-}

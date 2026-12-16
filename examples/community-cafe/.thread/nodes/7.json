@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": 7,
+  "title": "发现早高峰 7-9 点上班族是主力，下午是遛弯宝妈",
+  "type": "发现",
+  "granularity": "事项",
+  "status": "完成",
+  "time": "2025-04-10T08:30:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [],
+    "flows": []
+  }
+}

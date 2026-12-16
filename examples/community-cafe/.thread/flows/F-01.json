@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "F-01",
+  "name": "早高峰买一杯咖啡",
+  "steps": [
+    {
+      "id": 1,
+      "text": "进店，看今日菜单",
+      "status": "能走通",
+      "asOfNode": 15
+    },
+    {
+      "id": 2,
+      "text": "点单付款",
+      "status": "能走通",
+      "asOfNode": 15
+    },
+    {
+      "id": 3,
+      "text": "等 2 分钟出杯",
+      "status": "能走通",
+      "asOfNode": 15
+    },
+    {
+      "id": 4,
+      "text": "自提或堂食",
+      "status": "能走通",
+      "asOfNode": 15
+    }
+  ]
+}

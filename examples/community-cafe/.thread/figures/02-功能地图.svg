@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520" role="img" aria-label="社区咖啡店 · 功能地图">
+<rect width="720" height="520" fill="#f6f2e9"/>
+<text x="360" y="40" text-anchor="middle" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#2b261e">社区咖啡店 · 功能地图</text>
+<text x="360" y="66" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#6b6254">14 项能力，从开业到复购，按四个阶段铺开</text>
+<g font-family="system-ui,sans-serif">
+  <rect x="36" y="92" width="310" height="180" rx="14" fill="#f2eee4" stroke="#d6ccb8"/>
+  <text x="56" y="118" font-size="15" font-weight="700" fill="#a94f34">定位与空间</text>
+  <g font-size="13">
+    <rect x="52" y="132" width="132" height="52" rx="8" fill="#fff" stroke="#d6ccb8"/>
+    <text x="118" y="154" text-anchor="middle" font-size="12" fill="#2b261e">社区店定位</text>
+    <text x="118" y="171" text-anchor="middle" font-size="10" fill="#6b6254">FT-02</text>
+    <rect x="196" y="132" width="132" height="52" rx="8" fill="#fff" stroke="#d6ccb8"/>
+    <text x="262" y="154" text-anchor="middle" font-size="12" fill="#2b261e">自助装修</text>
+    <text x="262" y="171" text-anchor="middle" font-size="10" fill="#6b6254">FT-04</text>
+    <rect x="52" y="196" width="276" height="52" rx="8" fill="#fff" stroke="#d6ccb8"/>
+    <text x="190" y="218" text-anchor="middle" font-size="12" fill="#2b261e">堂食与自提 · 不做外卖</text>
+    <text x="190" y="235" text-anchor="middle" font-size="10" fill="#6b6254">FT-13 · D-05 决定</text>
+  </g>
+
+  <rect x="366" y="92" width="318" height="180" rx="14" fill="#f2eee4" stroke="#d6ccb8"/>
+  <text x="386" y="118" font-size="15" font-weight="700" fill="#3f7a4a">核心出品</text>
+  <g font-size="13">
+    <rect x="382" y="132" width="136" height="52" rx="8" fill="#fff" stroke="#d6ccb8"/>
+    <text x="450" y="154" text-anchor="middle" font-size="12" fill="#2b261e">平价快出品</text>
+    <text x="450" y="171" text-anchor="middle" font-size="10" fill="#6b6254">FT-03 美式拿铁</text>
+    <rect x="530" y="132" width="136" height="52" rx="8" fill="#fff" stroke="#d6ccb8"/>
+    <text x="598" y="154" text-anchor="middle" font-size="12" fill="#2b261e">9.9 早餐套餐</text>
+    <text x="598" y="171" text-anchor="middle" font-size="10" fill="#6b6254">FT-07</text>
+    <rect x="382" y="196" width="136" height="52" rx="8" fill="#fff" stroke="#d6ccb8"/>
+    <text x="450" y="218" text-anchor="middle" font-size="12" fill="#2b261e">下午茶组合</text>
+    <rect x="530" y="196" width="136" height="52" rx="8" fill="#fff" stroke="#d6ccb8"/>
+    <text x="598" y="218" text-anchor="middle" font-size="12" fill="#2b261e">早班排班</text>
+  </g>
+
+  <rect x="36" y="288" width="310" height="180" rx="14" fill="#f2eee4" stroke="#d6ccb8"/>
+  <text x="56" y="314" font-size="15" font-weight="700" fill="#b8622a">开业与留存</text>
+  <g font-size="13">
+    <rect x="52" y="328" width="132" height="52" rx="8" fill="#fff" stroke="#d6ccb8"/>
+    <text x="118" y="350" text-anchor="middle" font-size="12" fill="#2b261e">正式开业</text>
+    <rect x="196" y="328" width="132" height="52" rx="8" fill="#fff" stroke="#d6ccb8"/>
+    <text x="262" y="350" text-anchor="middle" font-size="12" fill="#2b261e">买十送一会员卡</text>
+    <rect x="52" y="392" width="276" height="52" rx="8" fill="#fff" stroke="#d6ccb8"/>
+    <text x="190" y="414" text-anchor="middle" font-size="12" fill="#2b261e">常客微信群 · 每日特调</text>
+  </g>
+
+  <rect x="366" y="288" width="318" height="180" rx="14" fill="#f2eee4" stroke="#d6ccb8"/>
+  <text x="386" y="314" font-size="15" font-weight="700" fill="#6b6254">试点与筹划</text>
+  <g font-size="13">
+    <rect x="382" y="328" width="284" height="52" rx="8" fill="#fff" stroke="#d6ccb8"/>
+    <text x="524" y="350" text-anchor="middle" font-size="12" fill="#2b261e">周末手冲体验课 · 试水中</text>
+    <rect x="382" y="392" width="284" height="52" rx="8" fill="#f7eae4" stroke="#a94f34"/>
+    <text x="524" y="414" text-anchor="middle" font-size="12" fill="#a94f34">冬季热饮与关东煮 · 方案未定</text>
+    <text x="524" y="432" text-anchor="middle" font-size="10" fill="#6b6254">FT-14 · D-07 待定</text>
+  </g>
+
+  <text x="360" y="500" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#6b6254">试点与筹划中的功能也照实记录 —— 线头不只记「做成的」，也记「正在试的」</text>
+</g>
+</svg>

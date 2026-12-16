@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": 14,
+  "title": "按反馈加 9.9 元咖啡加面包早餐套餐",
+  "type": "实验",
+  "granularity": "事项",
+  "status": "完成",
+  "time": "2025-05-26T10:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [
+      "S-01"
+    ],
+    "flows": []
+  },
+  "featureIds": [
+    "FT-07"
+  ]
+}

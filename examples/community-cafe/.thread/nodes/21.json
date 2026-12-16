@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": 21,
+  "title": "决定冬天上热饮加关东煮，方案还没定",
+  "type": "决定",
+  "granularity": "事项",
+  "status": "进行中",
+  "time": "2025-07-01T18:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [
+      "D-07"
+    ],
+    "suggestions": [
+      "S-08"
+    ],
+    "flows": []
+  }
+}

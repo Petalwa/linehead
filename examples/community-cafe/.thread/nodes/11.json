@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": 11,
+  "title": "试过自己烘焙豆子，品质不稳太耗时，放弃",
+  "type": "实验",
+  "granularity": "细节",
+  "status": "放弃",
+  "time": "2025-05-12T19:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [],
+    "flows": []
+  },
+  "lane": "branch",
+  "parentId": 5,
+  "restartCondition": "等销量稳定、有专职人手后再考虑自烘焙"
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "F-03",
+  "name": "早餐套餐（9.9 咖啡+面包）",
+  "steps": [
+    {
+      "id": 1,
+      "text": "早 7-9 点到店",
+      "status": "能走通",
+      "asOfNode": 14
+    },
+    {
+      "id": 2,
+      "text": "选套餐，咖啡+面包",
+      "status": "能走通",
+      "asOfNode": 14
+    },
+    {
+      "id": 3,
+      "text": "面包售罄时换成单品咖啡",
+      "status": "能走通",
+      "asOfNode": 14
+    }
+  ]
+}

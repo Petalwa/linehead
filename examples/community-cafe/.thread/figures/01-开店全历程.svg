@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520" role="img" aria-label="社区咖啡店 · 开店全历程">
+<rect width="720" height="520" fill="#f6f2e9"/>
+<text x="360" y="40" text-anchor="middle" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#2b261e">社区咖啡店 · 开店全历程</text>
+<text x="360" y="66" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#6b6254">从「买杯咖啡要跑两公里」到开业、稳定复购，22 个节点的因果脉络</text>
+<g font-family="system-ui,sans-serif">
+  <rect x="40" y="92" width="640" height="86" rx="12" fill="#fff" stroke="#d6ccb8"/>
+  <text x="60" y="118" font-size="14" font-weight="700" fill="#a94f34">起因 · 决定开店</text>
+  <text x="60" y="142" font-size="13" fill="#2b261e">#1 买杯像样的咖啡要跑两公里，决定在小区门口开店</text>
+  <text x="60" y="164" font-size="12" fill="#6b6254">#2 定位街坊日常，不做网红打卡店　#3 盘下 40 平铺子</text>
+
+  <rect x="40" y="192" width="640" height="104" rx="12" fill="#fff" stroke="#d6ccb8"/>
+  <text x="60" y="218" font-size="14" font-weight="700" fill="#b8622a">试错 · 三条放弃的支线</text>
+  <text x="60" y="242" font-size="13" fill="#a94f34">✗ #4 手冲精品：街坊嫌慢嫌贵，两周只卖 9 杯</text>
+  <text x="60" y="264" font-size="13" fill="#a94f34">✗ #11 自烘焙豆子：品质不稳、太耗时</text>
+  <text x="60" y="286" font-size="13" fill="#a94f34">✗ #9 外卖平台：抽成 20%，和堂食定位冲突</text>
+
+  <rect x="40" y="310" width="640" height="86" rx="12" fill="#fff" stroke="#d6ccb8"/>
+  <text x="60" y="336" font-size="14" font-weight="700" fill="#3f7a4a">转向 · 快出品平价</text>
+  <text x="60" y="360" font-size="13" fill="#2b261e">#5 主推美式拿铁　#7 发现早高峰上班族是主力</text>
+  <text x="60" y="382" font-size="12" fill="#6b6254">#13 试营业收反馈 → #14 加 9.9 早餐套餐</text>
+
+  <rect x="40" y="410" width="640" height="86" rx="12" fill="#fff" stroke="#d6ccb8"/>
+  <text x="60" y="436" font-size="14" font-weight="700" fill="#6b6254">开业 · 当前焦点</text>
+  <text x="60" y="460" font-size="13" fill="#2b261e">#15 开业、办会员卡　#19 建常客群　#20 下午茶组合</text>
+  <text x="60" y="482" font-size="12" fill="#a94f34">焦点 #17：老客复购稳、新客涨得慢 —— 正卡在这里</text>
+</g>
+</svg>

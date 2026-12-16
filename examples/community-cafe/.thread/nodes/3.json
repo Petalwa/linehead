@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": 3,
+  "title": "盘下小区门口 40 平的铺子，月租 8000",
+  "type": "决定",
+  "granularity": "事项",
+  "status": "完成",
+  "time": "2025-03-12T11:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [
+      "D-03"
+    ],
+    "suggestions": [],
+    "flows": []
+  }
+}

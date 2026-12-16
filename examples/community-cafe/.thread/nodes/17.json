@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": 17,
+  "title": "发现老客复购稳、新客涨得慢",
+  "type": "发现",
+  "granularity": "事项",
+  "status": "进行中",
+  "time": "2025-06-15T20:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [
+      "S-02",
+      "S-03"
+    ],
+    "flows": []
+  }
+}

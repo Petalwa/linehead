@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "S-06",
+  "nodeId": 9,
+  "claim": "上架外卖平台冲一波订单量",
+  "status": "已拒绝",
+  "proposedAt": 0,
+  "rejectionReason": "抽成 20% 吃掉利润，且和堂食定位冲突"
+}

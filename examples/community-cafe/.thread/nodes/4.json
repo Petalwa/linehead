@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": 4,
+  "title": "试做手冲精品路线，两周后放弃",
+  "type": "实验",
+  "granularity": "事项",
+  "status": "放弃",
+  "time": "2025-03-25T20:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [],
+    "flows": []
+  },
+  "lane": "branch",
+  "parentId": 2,
+  "restartCondition": "若周边客群变成咖啡爱好者、愿意等 5 分钟，可重开这条线"
+}

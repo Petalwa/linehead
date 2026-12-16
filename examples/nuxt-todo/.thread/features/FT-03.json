@@ -1,7 +1,0 @@
-{
-  "schemaVersion": 1,
-  "id": "FT-03",
-  "name": "新增待办",
-  "sinceNode": 5,
-  "parentId": "FT-01"
-}

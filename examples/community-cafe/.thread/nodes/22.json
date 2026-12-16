@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": 22,
+  "title": "考虑做「带宠物进店」主题日拉新，还没拍板",
+  "type": "发现",
+  "granularity": "细节",
+  "status": "进行中",
+  "time": "2025-07-03T17:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [
+      "S-02"
+    ],
+    "flows": []
+  }
+}

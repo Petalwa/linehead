@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "D-06",
+  "nodeId": 14,
+  "want": "试喝反馈里最集中的诉求",
+  "chose": "加 9.9 元早餐套餐",
+  "rejected": "先做会员系统（见 #15 后置）",
+  "restartCondition": "套餐毛利过低时重议",
+  "status": "已定"
+}

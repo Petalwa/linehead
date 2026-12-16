@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "S-09",
+  "nodeId": 20,
+  "claim": "下午茶组合加一份小食，提高客单价",
+  "status": "搁置",
+  "proposedAt": 0,
+  "rejectionReason": "先观察两周下午时段的实际销量"
+}

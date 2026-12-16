@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": 16,
+  "title": "试做周末手冲体验课，小范围试水",
+  "type": "实验",
+  "granularity": "细节",
+  "status": "进行中",
+  "time": "2025-06-10T16:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [],
+    "flows": []
+  },
+  "lane": "branch",
+  "parentId": 15,
+  "restartCondition": "报名满 8 人就固定成每周活动"
+}

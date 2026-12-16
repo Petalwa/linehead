@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": 15,
+  "title": "正式开业，办买十送一会员卡",
+  "type": "发布",
+  "granularity": "里程碑",
+  "status": "完成",
+  "time": "2025-06-01T09:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [],
+    "flows": [
+      "F-02"
+    ]
+  },
+  "featureIds": [
+    "FT-08",
+    "FT-09"
+  ]
+}

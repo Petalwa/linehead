@@ -1,7 +1,0 @@
-{
-  "schemaVersion": 1,
-  "id": "FT-02",
-  "name": "Google 登录",
-  "sinceNode": 4,
-  "parentId": "FT-01"
-}

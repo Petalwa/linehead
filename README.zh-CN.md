@@ -11,7 +11,7 @@
 
 [English](README.md) · [中文](README.zh-CN.md)
 
-**在线阅读：** [使用手册](https://petalwa.github.io/linehead/GUIDE.zh-CN.html) · [User Guide](https://petalwa.github.io/linehead/GUIDE.html) · [在线演示](https://petalwa.github.io/linehead/examples/nuxt-todo/thread-snapshot.html) · [Live demo](https://petalwa.github.io/linehead/examples/nuxt-todo/thread-snapshot-en.html)
+**在线阅读：** [使用手册](https://petalwa.github.io/linehead/GUIDE.zh-CN.html) · [User Guide](https://petalwa.github.io/linehead/GUIDE.html) · [在线演示](https://petalwa.github.io/linehead/examples/community-cafe/thread-snapshot.html) · [Live demo](https://petalwa.github.io/linehead/examples/community-cafe/thread-snapshot-en.html)
 
 </div>
 
@@ -24,9 +24,9 @@ Vibe 编程做得快，脑子却记不住——做过什么、为什么改、哪
 
 | **首屏** — 一眼看清现状 | **地图** — 事件与功能画成关系图 |
 |---|---|
-| ![首屏](examples/nuxt-todo/preview.png) | ![地图](examples/nuxt-todo/preview-map.png) |
+| ![首屏](examples/community-cafe/preview.png) | ![地图](examples/community-cafe/preview-map.png) |
 | **功能树** — 哪些走通、哪些没通 | **流程** — 每条路径，一步步看 |
-| ![功能树](examples/nuxt-todo/preview-features.png) | ![流程](examples/nuxt-todo/preview-flows.png) |
+| ![功能树](examples/community-cafe/preview-features.png) | ![流程](examples/community-cafe/preview-flows.png) |
 
 > 查看器界面可以中英切换（右上角按钮，默认英文）。切换**只影响界面**——你和 AI 写进账本的内容保持原样显示，绝不翻译。
 
@@ -76,9 +76,9 @@ Vibe 编程让「做出来」很快，让「记得住」很难。决定会被推
 
 > 想手动装？命令（`init`、`install`、`brief` 等）见 [`tool/README.md`](tool/README.md)。
 
-`tool/.thread` 是虚构账本，只作自动化测试的夹具，不对外展示。唯一的展示样例是 [`examples/nuxt-todo/`](examples/nuxt-todo)——一个真实项目的账本，提供中英两版快照：中文版界面和内容全中文，英文版界面和内容（含节点、决定、简报）全英文，各自锁死语言、双击即用。英文翻译来自账本里的 `.thread/i18n.en.json`。在浏览器里看不用起服务、不用构建，双击对应语言的快照即可。
+`tool/.thread` 是虚构账本，只作自动化测试的夹具，不对外展示。唯一的展示样例是 [`examples/community-cafe/`](examples/community-cafe)——一份人人能懂的示例账本（开一家社区咖啡店），提供中英两版快照：中文版界面和内容全中文，英文版界面和内容（含节点、决定、简报）全英文，各自锁死语言、双击即用。英文翻译来自账本里的 `.thread/i18n.en.json`。在浏览器里看不用起服务、不用构建，双击对应语言的快照即可。
 
-安装前先试试：在浏览器直接打开[在线演示（中文）](https://petalwa.github.io/linehead/examples/nuxt-todo/thread-snapshot.html)或 [live demo（英文）](https://petalwa.github.io/linehead/examples/nuxt-todo/thread-snapshot-en.html)——九个视图都能点，不用下载。这些在线页面只是手册和示例，你自己的账本永远不会上传。
+安装前先试试：在浏览器直接打开[在线演示（中文）](https://petalwa.github.io/linehead/examples/community-cafe/thread-snapshot.html)或 [live demo（英文）](https://petalwa.github.io/linehead/examples/community-cafe/thread-snapshot-en.html)——九个视图都能点，不用下载。这些在线页面只是手册和示例，你自己的账本永远不会上传。
 
 ## 用在自己的项目上
 
@@ -106,7 +106,7 @@ node "$TOOL/scripts/thread.mjs" export --root "$PROJECT" --out thread-snapshot.h
 
 ## 查看器
 
-查看器**只读**，只绑 `127.0.0.1`、随机端口。常规用法是快照——根本不用起服务：每次 `checkpoint` 都会刷新它，双击永远是最新状态。想先感受一下？[在线演示](https://petalwa.github.io/linehead/examples/nuxt-todo/thread-snapshot.html)在浏览器里跑的就是同一个查看器，不用安装。
+查看器**只读**，只绑 `127.0.0.1`、随机端口。常规用法是快照——根本不用起服务：每次 `checkpoint` 都会刷新它，双击永远是最新状态。想先感受一下？[在线演示](https://petalwa.github.io/linehead/examples/community-cafe/thread-snapshot.html)在浏览器里跑的就是同一个查看器，不用安装。
 
 确实要看磁盘实时内容时才起服务：
 
@@ -153,7 +153,7 @@ node scripts/thread.mjs install --ai workbuddy --scope user --root "<项目>" --
 │   ├── .thread/           虚构账本，仅作测试夹具用（不作对外展示样例）
 │   └── README.md          完整工具手册（中文）
 └── examples/
-    └── nuxt-todo/         一个真实的 vibe 编程项目及其 Linehead 账本
+    └── community-cafe/   一个人人能懂的示例：开一家社区咖啡店，附它的线头账本
         ├── app/、openspec/、配置文件   原项目源码
         ├── .thread/       Linehead 为它记的账本
         ├── thread-snapshot.html     交互快照 · 中文版
@@ -162,9 +162,9 @@ node scripts/thread.mjs install --ai workbuddy --scope user --root "<项目>" --
 
 ## 示例项目
 
-[`examples/nuxt-todo`](examples/nuxt-todo) 是一个真实的 Vibe Coding 练习项目（Nuxt 3 + Supabase），连同构建过程中 Linehead 记的账本一起提供。账本里有 14 个事件、3 个决定、10 个功能、5 条流程和 4 条建议——包括一条废弃分支、一个 OAuth 回调 bug、一条被否的建议和几条未验证的流程。这正是这个工具要装的东西。
+[`examples/community-cafe`](examples/community-cafe) 是一个人人能懂的示例：开一家社区咖啡店。不需要任何技术背景——选址、否掉坏点子、找到稳定复购，这些事谁都见过。账本里有 22 个节点、7 个决定、14 个功能、7 条流程和 9 张建议——包括三条放弃的支线（手冲太慢、自烘焙太折腾、外卖抽成太高）、被拒的建议，还有半成品和未验证的流程。这正是线头要帮你理清的东西，而且全用大白话讲。
 
-> 示例项目版权归 newesp 所有，依 MIT 授权使用，见 `examples/nuxt-todo/LICENSE`。Linehead 与其作者无关联。
+> 这份示例账本和展示页为 Linehead 原创，依 MIT 授权使用。
 
 ## 怎么验证
 

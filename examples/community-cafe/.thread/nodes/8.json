@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": 8,
+  "title": "办营业执照和食品经营许可，卡了三周",
+  "type": "发现",
+  "granularity": "事项",
+  "status": "完成",
+  "time": "2025-04-28T17:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [],
+    "flows": [
+      "F-07"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "F-05",
+  "name": "微信群看每日特调",
+  "steps": [
+    {
+      "id": 1,
+      "text": "每天群里发当日特调图",
+      "status": "能走通",
+      "asOfNode": 19
+    },
+    {
+      "id": 2,
+      "text": "到店报群消息下单",
+      "status": "能走通",
+      "asOfNode": 19
+    }
+  ]
+}

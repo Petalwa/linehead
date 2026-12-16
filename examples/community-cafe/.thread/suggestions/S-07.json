@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "S-07",
+  "nodeId": 18,
+  "claim": "匿名留言墙保留，活跃气氛",
+  "status": "已拒绝",
+  "proposedAt": 0,
+  "rejectionReason": "出现恶意留言，已关闭"
+}

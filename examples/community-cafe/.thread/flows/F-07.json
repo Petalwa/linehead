@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "F-07",
+  "name": "办营业执照和食品许可",
+  "steps": [
+    {
+      "id": 1,
+      "text": "核名、提交材料",
+      "status": "能走通",
+      "asOfNode": 8
+    },
+    {
+      "id": 2,
+      "text": "现场核查",
+      "status": "能走通",
+      "asOfNode": 8
+    },
+    {
+      "id": 3,
+      "text": "等三周拿证（周期长，开业被推迟）",
+      "status": "半成品",
+      "asOfNode": 8
+    }
+  ]
+}

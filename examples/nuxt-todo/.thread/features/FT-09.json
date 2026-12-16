@@ -1,7 +1,0 @@
-{
-  "schemaVersion": 1,
-  "id": "FT-09",
-  "name": "实时同步",
-  "sinceNode": 9,
-  "parentId": "FT-01"
-}

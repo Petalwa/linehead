@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "D-02",
+  "nodeId": 2,
+  "want": "店的主打风格",
+  "chose": "街坊日常咖啡，快而便宜",
+  "rejected": "网红打卡风、精品手冲为主",
+  "restartCondition": "客群转为咖啡爱好者时重议",
+  "status": "已定"
+}

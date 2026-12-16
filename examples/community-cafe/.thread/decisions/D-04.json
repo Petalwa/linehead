@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "D-04",
+  "nodeId": 5,
+  "want": "手冲路线失败后怎么调整",
+  "chose": "快出品平价，主推美式拿铁",
+  "rejected": "坚持手冲精品（见 #4 放弃）",
+  "restartCondition": "见 #16 体验课试点结果",
+  "status": "已定"
+}
