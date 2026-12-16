@@ -8,6 +8,7 @@ dist/
 .DS_Store
 Thumbs.db
 *.log
+*.miora
 
 # Local run state (the sample ledgers under tool/.thread and examples/*/.thread
 # are intentionally tracked so a fresh clone works out of the box)
