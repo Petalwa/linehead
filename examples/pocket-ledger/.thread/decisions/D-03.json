@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "D-03",
+  "nodeId": 5,
+  "want": "记账步骤太多怎么办",
+  "chose": "打开就记，默认带出上次分类和金额",
+  "rejected": "每次从空表单从头选",
+  "status": "已定",
+  "restartCondition": "若记错变多，再加确认步骤"
+}

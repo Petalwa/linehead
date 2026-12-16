@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": 19,
+  "title": "提醒老是不响，手机后台把小程序杀了",
+  "type": "发现",
+  "granularity": "事项",
+  "status": "完成",
+  "time": "2026-04-18T12:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [],
+    "flows": [
+      "F-08"
+    ]
+  },
+  "parentId": 18,
+  "featureIds": [
+    "FT-11"
+  ]
+}

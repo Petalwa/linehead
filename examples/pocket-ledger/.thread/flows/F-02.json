@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "F-02",
+  "name": "看这个月花哪了",
+  "featureId": "FT-05",
+  "steps": [
+    {
+      "id": 1,
+      "text": "切到月视图",
+      "status": "能走通",
+      "asOfNode": 6
+    },
+    {
+      "id": 2,
+      "text": "看饼图各分类占比",
+      "status": "能走通",
+      "asOfNode": 6
+    },
+    {
+      "id": 3,
+      "text": "点分类看明细",
+      "status": "能走通",
+      "asOfNode": 6
+    }
+  ]
+}

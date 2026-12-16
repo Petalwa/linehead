@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "D-02",
+  "nodeId": 2,
+  "want": "第一版做到什么程度",
+  "chose": "只做三件事：记一笔、看懂花销、数据留本地",
+  "rejected": "一上来就做云同步、预算、共享",
+  "status": "已定",
+  "restartCondition": "这三件事用顺手了再加"
+}

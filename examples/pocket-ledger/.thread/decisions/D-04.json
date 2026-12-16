@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "D-04",
+  "nodeId": 13,
+  "want": "数据存本地还是上云",
+  "chose": "只存本地，不上传一分钱",
+  "rejected": "上云换跨设备同步",
+  "status": "已定",
+  "restartCondition": "用户明确要跨设备、且能接受上传时重议"
+}

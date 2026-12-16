@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "id": "S-07",
+  "nodeId": 18,
+  "claim": "快超预算时弹个提醒",
+  "status": "默认采用",
+  "proposedAt": 2
+}

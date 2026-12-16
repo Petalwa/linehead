@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" width="760" height="520" role="img" aria-label="随手记 · 关键决定">
+<rect width="760" height="520" fill="#f4f6fb"/>
+<text x="380" y="40" text-anchor="middle" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#1f2733">随手记 · 关键决定</text>
+<text x="380" y="66" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#5b6675">每个决定都记了「想要什么 → 选了什么 → 否了什么 → 何时重议」</text>
+<g font-family="system-ui,sans-serif">  <rect x="40" y="90" width="680" height="80" rx="12" fill="#fff" stroke="#d7dde8"/>
+  <text x="60" y="116" font-size="14" font-weight="700" fill="#2f6db3">D-01 要不要做</text>
+  <text x="60" y="140" font-size="12.5" fill="#33404f">选：让 AI 做「3 秒记一笔」　否：备忘录 / 广告多的 App</text>
+  <rect x="40" y="182" width="680" height="80" rx="12" fill="#fff" stroke="#d7dde8"/>
+  <text x="60" y="208" font-size="14" font-weight="700" fill="#2e8b57">D-04 数据存哪</text>
+  <text x="60" y="232" font-size="12.5" fill="#33404f">选：只存本地不上云　否：上云换同步　重议：用户明确要跨设备</text>
+  <rect x="40" y="274" width="680" height="90" rx="12" fill="#fff" stroke="#d7dde8"/>
+  <text x="60" y="300" font-size="14" font-weight="700" fill="#b8860b">D-06→D-07 提醒怎么触发（已被取代）</text>
+  <text x="60" y="324" font-size="12.5" fill="#33404f">先选应用内弹窗，否掉要资质的服务通知；</text>
+  <text x="60" y="345" font-size="12.5" fill="#33404f">弹窗老不响后 D-07 改：接受提醒不稳定，暂缓折腾</text>
+  <rect x="40" y="376" width="680" height="96" rx="12" fill="#fff" stroke="#d7dde8"/>
+  <text x="60" y="402" font-size="14" font-weight="700" fill="#7d5ba6">D-05 / D-08 还没定</text>
+  <text x="60" y="426" font-size="12.5" fill="#33404f">D-05 家庭共享同步：本地优先与多人共用冲突（焦点 #17）</text>
+  <text x="60" y="447" font-size="12.5" fill="#33404f">D-08 AI 消费点评：没人要求，搁置观察</text>
+
+</g>
+</svg>

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": 18,
+  "title": "加了预算提醒：快超预算时弹一下",
+  "type": "发布",
+  "granularity": "事项",
+  "status": "完成",
+  "time": "2026-04-10T12:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [
+      "D-06",
+      "D-07"
+    ],
+    "suggestions": [
+      "S-07"
+    ],
+    "flows": [
+      "F-08"
+    ]
+  },
+  "parentId": 17,
+  "featureIds": [
+    "FT-11"
+  ]
+}

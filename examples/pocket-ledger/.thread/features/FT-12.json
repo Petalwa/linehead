@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "id": "FT-12",
+  "name": "家庭共享记账",
+  "sinceNode": 15,
+  "parentId": "FT-18"
+}

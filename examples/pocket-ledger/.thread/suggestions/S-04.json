@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "S-04",
+  "nodeId": 11,
+  "claim": "说一句话就记一笔",
+  "status": "已拒绝",
+  "proposedAt": 0,
+  "rejectionReason": "地铁里说不清、方言认不出"
+}

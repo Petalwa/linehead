@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "F-12",
+  "name": "换手机迁移账本",
+  "featureId": "FT-09",
+  "steps": [
+    {
+      "id": 1,
+      "text": "旧手机导出 CSV",
+      "status": "能走通",
+      "asOfNode": 14
+    },
+    {
+      "id": 2,
+      "text": "新手机导入 CSV",
+      "status": "半成品",
+      "asOfNode": 14
+    }
+  ]
+}

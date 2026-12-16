@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": 17,
+  "title": "同步这块卡住了：本地优先和多人共用天生打架",
+  "type": "发现",
+  "granularity": "事项",
+  "status": "进行中",
+  "time": "2026-04-02T12:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [
+      "D-05"
+    ],
+    "suggestions": [],
+    "flows": [
+      "F-07"
+    ]
+  },
+  "parentId": 16,
+  "featureIds": [
+    "FT-12",
+    "FT-08"
+  ]
+}

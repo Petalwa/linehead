@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "D-01",
+  "nodeId": 1,
+  "want": "要不要做记账小程序、做成什么样",
+  "chose": "让 AI 做一个「3 秒记一笔」的轻量小程序",
+  "rejected": "继续用备忘录 / 下个功能齐全但广告多的记账 App",
+  "status": "已定",
+  "restartCondition": "有真正顺手又免费的现成工具时重议"
+}

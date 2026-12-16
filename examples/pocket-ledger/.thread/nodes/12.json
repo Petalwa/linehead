@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": 12,
+  "title": "地铁里说不清、方言认不出，语音记账也砍掉",
+  "type": "发现",
+  "granularity": "事项",
+  "status": "放弃",
+  "time": "2026-03-01T12:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [],
+    "flows": []
+  },
+  "parentId": 11,
+  "lane": "branch",
+  "restartCondition": "能在嘈杂环境准确识别方言时重启",
+  "featureIds": [
+    "FT-10"
+  ]
+}

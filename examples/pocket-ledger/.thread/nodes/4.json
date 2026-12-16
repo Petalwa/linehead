@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": 4,
+  "title": "记一笔要点五下，太烦，连自己都不想用",
+  "type": "发现",
+  "granularity": "事项",
+  "status": "完成",
+  "time": "2026-01-12T12:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [
+      "S-01"
+    ],
+    "flows": []
+  },
+  "parentId": 3,
+  "featureIds": [
+    "FT-02"
+  ]
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" width="760" height="560" role="img" aria-label="随手记 · 从零到卡住的全历程">
+<rect width="760" height="560" fill="#f4f6fb"/>
+<text x="380" y="40" text-anchor="middle" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#1f2733">随手记 · 一个 vibe 项目的全历程</text>
+<text x="380" y="66" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#5b6675">从「3 秒记一笔」到踩遍识别、语音、同步的坑，22 个节点</text>
+<g font-family="system-ui,sans-serif">  <rect x="40" y="90" width="680" height="92" rx="12" fill="#fff" stroke="#d7dde8"/>
+  <text x="60" y="116" font-size="14" font-weight="700" fill="#2f6db3">起点 · 让 AI 做个记账的</text>
+  <text x="60" y="140" font-size="12.5" fill="#33404f">#1 受够备忘录记账，让 AI 做个小程序　#2 第一版只做三件事</text>
+  <text x="60" y="161" font-size="12.5" fill="#33404f">#3 几分钟出第一版：记金额、选分类、看列表</text>
+  <rect x="40" y="196" width="680" height="92" rx="12" fill="#fff" stroke="#d7dde8"/>
+  <text x="60" y="222" font-size="14" font-weight="700" fill="#2e8b57">顺手 · 用起来才发现问题</text>
+  <text x="60" y="246" font-size="12.5" fill="#33404f">#4 记一笔点五下太烦 → #5 打开就记、带出上次</text>
+  <text x="60" y="267" font-size="12.5" fill="#33404f">#6 加饼图 → #7 看不出涨跌 → #8 加红涨绿跌箭头</text>
+  <rect x="40" y="302" width="680" height="104" rx="12" fill="#fff" stroke="#d7dde8"/>
+  <text x="60" y="328" font-size="14" font-weight="700" fill="#c0392b">试错 · 两条放弃的支线</text>
+  <text x="60" y="352" font-size="12.5" fill="#33404f">✗ #9→#10 拍照识小票：十次三次认错、还慢</text>
+  <text x="60" y="373" font-size="12.5" fill="#33404f">✗ #11→#12 语音记账：地铁说不清、方言认不出</text>
+  <text x="60" y="394" font-size="12.5" fill="#33404f">#13 数据只存本地不上云　#14 导出 CSV 换手机带走</text>
+  <rect x="40" y="420" width="680" height="104" rx="12" fill="#fff" stroke="#d7dde8"/>
+  <text x="60" y="446" font-size="14" font-weight="700" fill="#b8860b">卡住 · 当前焦点与半成品</text>
+  <text x="60" y="470" font-size="12.5" fill="#33404f">#15→#16→#17 家庭共享：两人同时记会互相覆盖（焦点）</text>
+  <text x="60" y="491" font-size="12.5" fill="#33404f">#18→#19→#20 预算提醒：后台杀进程、推送卡资质</text>
+  <text x="60" y="512" font-size="12.5" fill="#33404f">#21 深色模式+打卡日历　#22 AI 自己加的点评，搁置</text>
+
+</g>
+</svg>

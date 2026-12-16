@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": 8,
+  "title": "加了和上个月对比的箭头，涨标红跌标绿",
+  "type": "发布",
+  "granularity": "事项",
+  "status": "完成",
+  "time": "2026-02-10T12:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [],
+    "flows": [
+      "F-03"
+    ]
+  },
+  "parentId": 7,
+  "featureIds": [
+    "FT-06"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "F-13",
+  "name": "看分类排行榜",
+  "featureId": "FT-07",
+  "steps": [
+    {
+      "id": 1,
+      "text": "打开统计",
+      "status": "能走通",
+      "asOfNode": 21
+    },
+    {
+      "id": 2,
+      "text": "看哪类花最多",
+      "status": "能走通",
+      "asOfNode": 21
+    }
+  ]
+}

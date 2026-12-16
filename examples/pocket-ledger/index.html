@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>随手记 · Pocket Ledger</title>
+<style>
+  :root{--ink:#1f2733;--mut:#5b6675;--blue:#2f6db3;--green:#2e8b57;--red:#c0392b;--line:#d7dde8;--bg:#f4f6fb}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.6}
+  .wrap{max-width:860px;margin:32px auto;padding:0 20px}
+  .top{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:12px}
+  h1{font-size:30px;margin:0 0 6px}
+  .sub{margin:0;color:var(--mut);font-size:14px}
+  .tag{display:inline-block;background:#e7effa;color:var(--blue);border-radius:20px;padding:4px 12px;font-size:12px;margin:2px}
+  h2{font-size:17px;margin:30px 0 12px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+  .card b{font-size:15px}
+  .note{font-size:12.5px;color:var(--mut);margin-top:4px}
+  .phone{background:#fff;border:1px solid var(--line);border-radius:22px;padding:20px;max-width:340px;box-shadow:0 8px 24px rgba(31,39,51,.06)}
+  .amt{font-size:36px;font-weight:800;letter-spacing:-1px}
+  .keys{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+  .key{background:var(--bg);border:1px solid var(--line);border-radius:10px;text-align:center;padding:10px 0;font-size:15px;font-weight:600}
+  .cats{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .cat{background:#e7effa;color:var(--blue);border-radius:16px;padding:5px 12px;font-size:12.5px}
+  .cat.on{background:var(--blue);color:#fff}
+  .stat{display:flex;gap:10px;margin-top:14px}
+  .stat>div{flex:1;background:var(--bg);border-radius:10px;padding:10px 12px;font-size:12px;color:var(--mut)}
+  .stat b{font-size:18px;color:var(--ink);display:block}
+  .up{color:var(--red)}.down{color:var(--green)}
+  .bar{height:10px;background:var(--bg);border-radius:6px;overflow:hidden;margin-top:6px}
+  .bar>i{display:block;height:100%;background:var(--blue)}
+  .cut{opacity:.5;text-decoration:line-through}
+  .warn{color:var(--red)}
+  .foot{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:var(--mut);font-size:13px;line-height:1.9}
+  code{background:var(--bg);padding:1px 5px;border-radius:4px;font-size:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div>
+      <h1>随手记 · Pocket Ledger</h1>
+      <p class="sub">一个普通人让 AI 做的记账小程序 · 打开就记 · 数据只留自己手机</p>
+    </div>
+    <span class="tag">示例项目 · 配套线头账本</span>
+  </div>
+
+  <h2>记一笔（3 秒）</h2>
+  <div class="phone">
+    <div style="text-align:center;color:var(--mut);font-size:12px">今天花了</div>
+    <div style="text-align:center" class="amt">¥ 28.00</div>
+    <div class="keys">
+      <div class="key">1</div><div class="key">2</div><div class="key">3</div>
+      <div class="key">4</div><div class="key">5</div><div class="key">6</div>
+      <div class="key">7</div><div class="key">8</div><div class="key">9</div>
+    </div>
+    <div class="cats">
+      <span class="cat on">餐饮</span><span class="cat">交通</span><span class="cat">购物</span><span class="cat">居家</span>
+    </div>
+    <div style="text-align:center;margin-top:16px;background:var(--blue);color:#fff;border-radius:10px;padding:10px;font-weight:600">记住这一笔</div>
+    <div class="stat">
+      <div>本月<b>¥ 2,360</b></div>
+      <div>比上月<b class="up">↑ 8%</b></div>
+      <div>预算<b>¥ 3,000</b></div>
+    </div>
+    <div class="bar"><i style="width:79%"></i></div>
+  </div>
+
+  <h2>功能一览</h2>
+  <div class="grid">
+    <div class="card"><b>打开就记</b><div class="note">带出上次分类和金额，点两下完成</div></div>
+    <div class="card"><b>月度饼图</b><div class="note">一眼看清钱花在哪一类</div></div>
+    <div class="card"><b>涨跌箭头</b><div class="note">和上月比，涨红跌绿</div></div>
+    <div class="card"><b>只存本地</b><div class="note">不上传一分钱，数据在自己手机</div></div>
+    <div class="card"><b>导出 CSV</b><div class="note">换手机也能带走账本</div></div>
+    <div class="card"><b>深色模式 + 打卡日历</b><div class="note">记一笔打个卡，看连续天数</div></div>
+    <div class="card cut"><b>拍照识小票</b><div class="note">十次三次认错、还慢 —— 已砍</div></div>
+    <div class="card cut"><b>语音记账</b><div class="note">地铁说不清、方言认不出 —— 已砍</div></div>
+    <div class="card"><b>家庭共享</b><div class="warn note">两人同时记会互相覆盖 —— 卡住</div></div>
+  </div>
+
+  <div class="foot">
+    这是一个演示项目——它真正的看点是旁边的 <code>.thread/</code> 账本：一个普通人让 AI 做记账小程序的全过程，22 个节点记下了每次技术取舍、踩坑、放弃和卡壳。<br>
+    双击 <code>thread-snapshot.html</code>（中文）或 <code>thread-snapshot-en.html</code>（英文）可以看到线头把这份账本整理成的九个视图——尤其看它怎么把「拍照、语音、同步」这几个坑标成断点和放弃支线。
+  </div>
+</div>
+</body>
+</html>

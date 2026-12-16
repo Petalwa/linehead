@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "F-14",
+  "name": "只存本地",
+  "featureId": "FT-08",
+  "steps": [
+    {
+      "id": 1,
+      "text": "记一笔",
+      "status": "能走通",
+      "asOfNode": 13
+    },
+    {
+      "id": 2,
+      "text": "只写进本机，不联网",
+      "status": "能走通",
+      "asOfNode": 13
+    }
+  ]
+}

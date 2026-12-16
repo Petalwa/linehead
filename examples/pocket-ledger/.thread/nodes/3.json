@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": 3,
+  "title": "第一版上线：能记金额、选分类、看列表，AI 几分钟就写好",
+  "type": "发布",
+  "granularity": "事项",
+  "status": "完成",
+  "time": "2026-01-08T12:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [],
+    "flows": [
+      "F-01"
+    ]
+  },
+  "parentId": 2,
+  "featureIds": [
+    "FT-02"
+  ]
+}

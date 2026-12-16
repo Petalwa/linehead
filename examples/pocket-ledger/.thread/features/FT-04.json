@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "id": "FT-04",
+  "name": "小票拍照识别（已砍）",
+  "sinceNode": 9,
+  "parentId": "FT-15"
+}

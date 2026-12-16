@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "D-07",
+  "nodeId": 20,
+  "want": "提醒不响、推送又卡资质，怎么办",
+  "chose": "先接受提醒不稳定，暂缓折腾",
+  "rejected": "继续死磕服务通知",
+  "status": "已定",
+  "restartCondition": "找到免资质、可靠的提醒方式时重议"
+}

@@ -76,7 +76,7 @@ Vibe 编程让「做出来」很快，让「记得住」很难。决定会被推
 
 > 想手动装？命令（`init`、`install`、`brief` 等）见 [`tool/README.md`](tool/README.md)。
 
-`tool/.thread` 是虚构账本，只作自动化测试的夹具，不对外展示。唯一的展示样例是 [`examples/community-cafe/`](examples/community-cafe)——一份人人能懂的示例账本（开一家社区咖啡店），提供中英两版快照：中文版界面和内容全中文，英文版界面和内容（含节点、决定、简报）全英文，各自锁死语言、双击即用。英文翻译来自账本里的 `.thread/i18n.en.json`。在浏览器里看不用起服务、不用构建，双击对应语言的快照即可。
+`tool/.thread` 是虚构账本，只作自动化测试的夹具，不对外展示。展示样例有两个：[`examples/community-cafe/`](examples/community-cafe)（人人能懂：开社区咖啡店）和 [`examples/pocket-ledger/`](examples/pocket-ledger)（真·vibe 场景：让 AI 做记账小程序），各提供中英两版快照：中文版界面和内容全中文，英文版界面和内容（含节点、决定、简报）全英文，各自锁死语言、双击即用。英文翻译来自账本里的 `.thread/i18n.en.json`。在浏览器里看不用起服务、不用构建，双击对应语言的快照即可。
 
 安装前先试试：在浏览器直接打开[在线演示（中文）](https://petalwa.github.io/linehead/examples/community-cafe/thread-snapshot.html)或 [live demo（英文）](https://petalwa.github.io/linehead/examples/community-cafe/thread-snapshot-en.html)——九个视图都能点，不用下载。这些在线页面只是手册和示例，你自己的账本永远不会上传。
 
@@ -153,18 +153,22 @@ node scripts/thread.mjs install --ai workbuddy --scope user --root "<项目>" --
 │   ├── .thread/           虚构账本，仅作测试夹具用（不作对外展示样例）
 │   └── README.md          完整工具手册（中文）
 └── examples/
-    └── community-cafe/   一个人人能懂的示例：开一家社区咖啡店，附它的线头账本
-        ├── app/、openspec/、配置文件   原项目源码
-        ├── .thread/       Linehead 为它记的账本
+    ├── community-cafe/   人人能懂的示例：开一家社区咖啡店
+    └── pocket-ledger/    真·vibe 场景：让 AI 做记账小程序
+        ├── index.html               配套展示页（双击打开）
+        ├── .thread/                 Linehead 为它记的账本
         ├── thread-snapshot.html     交互快照 · 中文版
         └── thread-snapshot-en.html  交互快照 · 英文版
 ```
 
 ## 示例项目
 
-[`examples/community-cafe`](examples/community-cafe) 是一个人人能懂的示例：开一家社区咖啡店。不需要任何技术背景——选址、否掉坏点子、找到稳定复购，这些事谁都见过。账本里有 22 个节点、7 个决定、按四个业务阶段分层的 20 个功能、15 条流程和 9 张建议——每条流程都挂在对应功能下，故意留了半成品、未验证和一处断了；还有三条放弃的支线（手冲太慢、自烘焙太折腾、外卖抽成太高）和被拒的建议。这正是线头要帮你理清的东西，而且全用大白话讲。
+两个示例，一中一外，各附中英两版快照（双击即开、不用构建）：
 
-> 这份示例账本和展示页为 Linehead 原创，依 MIT 授权使用。
+- [`examples/community-cafe`](examples/community-cafe) —— **人人能懂**：开一家社区咖啡店。不需要技术背景——选址、否掉坏点子、找到稳定复购，谁都见过。22 个节点、20 个功能、15 条流程、9 张建议，含三条放弃的支线和断点。
+- [`examples/pocket-ledger`](examples/pocket-ledger) —— **真·vibe 场景**：一个普通人让 AI 做记账小程序，记下做软件本身的全过程——技术怎么选、方案怎么被推翻、拍照识别和语音为什么砍掉、多人同步和预算提醒卡在哪。22 个节点、8 个决定（含一条被取代）、19 个功能、15 条流程、9 张建议，四处断点、两条放弃支线。全程大白话，外行也看得懂。
+
+> 两份示例账本和展示页为 Linehead 原创，依 MIT 授权使用。
 
 ## 怎么验证
 

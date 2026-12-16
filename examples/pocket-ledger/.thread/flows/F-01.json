@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "F-01",
+  "name": "记一笔",
+  "featureId": "FT-02",
+  "steps": [
+    {
+      "id": 1,
+      "text": "打开随手记",
+      "status": "能走通",
+      "asOfNode": 3
+    },
+    {
+      "id": 2,
+      "text": "输入金额、点分类",
+      "status": "能走通",
+      "asOfNode": 3
+    },
+    {
+      "id": 3,
+      "text": "保存，回到列表",
+      "status": "能走通",
+      "asOfNode": 3
+    }
+  ]
+}

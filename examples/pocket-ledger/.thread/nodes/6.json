@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": 6,
+  "title": "加了月度饼图，终于看清钱花在哪",
+  "type": "发布",
+  "granularity": "事项",
+  "status": "完成",
+  "time": "2026-01-25T12:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [],
+    "flows": [
+      "F-02"
+    ]
+  },
+  "parentId": 5,
+  "featureIds": [
+    "FT-05"
+  ]
+}

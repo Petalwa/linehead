@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": 14,
+  "title": "加了导出 CSV，换手机也能把账本带走",
+  "type": "发布",
+  "granularity": "事项",
+  "status": "完成",
+  "time": "2026-03-12T12:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [
+      "S-05"
+    ],
+    "flows": [
+      "F-04",
+      "F-12"
+    ]
+  },
+  "parentId": 13,
+  "featureIds": [
+    "FT-09"
+  ]
+}

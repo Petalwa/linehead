@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "F-09",
+  "name": "切换深色模式",
+  "featureId": "FT-13",
+  "steps": [
+    {
+      "id": 1,
+      "text": "进设置点深色",
+      "status": "能走通",
+      "asOfNode": 21
+    },
+    {
+      "id": 2,
+      "text": "全页面变深色",
+      "status": "能走通",
+      "asOfNode": 21
+    }
+  ]
+}

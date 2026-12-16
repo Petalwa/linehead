@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "D-06",
+  "nodeId": 18,
+  "want": "预算提醒靠什么触发",
+  "chose": "应用内弹窗提醒",
+  "rejected": "申请服务通知推送（要资质）",
+  "status": "已被取代",
+  "supersededBy": "D-07",
+  "restartCondition": "拿到推送资质时重开"
+}

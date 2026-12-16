@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "D-08",
+  "nodeId": 22,
+  "want": "要不要留 AI 自己加的消费点评",
+  "chose": "搁置观察，不删也不推",
+  "rejected": "直接删掉",
+  "status": "待定",
+  "restartCondition": "有人真的用、且点评靠谱时再定"
+}

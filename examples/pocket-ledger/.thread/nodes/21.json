@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": 21,
+  "title": "补了深色模式和打卡日历，用着顺手多了",
+  "type": "发布",
+  "granularity": "事项",
+  "status": "完成",
+  "time": "2026-05-10T12:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [
+      "S-08"
+    ],
+    "flows": [
+      "F-09",
+      "F-10"
+    ]
+  },
+  "parentId": 20,
+  "featureIds": [
+    "FT-13",
+    "FT-14"
+  ]
+}

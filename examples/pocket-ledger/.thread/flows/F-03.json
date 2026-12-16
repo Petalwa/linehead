@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "F-03",
+  "name": "和上月比一比",
+  "featureId": "FT-06",
+  "steps": [
+    {
+      "id": 1,
+      "text": "打开本月统计",
+      "status": "能走通",
+      "asOfNode": 8
+    },
+    {
+      "id": 2,
+      "text": "看涨跌箭头，红涨绿跌",
+      "status": "能走通",
+      "asOfNode": 8
+    }
+  ]
+}

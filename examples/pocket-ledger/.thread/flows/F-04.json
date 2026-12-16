@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "F-04",
+  "name": "导出账本",
+  "featureId": "FT-09",
+  "steps": [
+    {
+      "id": 1,
+      "text": "进设置点导出",
+      "status": "能走通",
+      "asOfNode": 14
+    },
+    {
+      "id": 2,
+      "text": "生成 CSV 存到手机",
+      "status": "能走通",
+      "asOfNode": 14
+    }
+  ]
+}

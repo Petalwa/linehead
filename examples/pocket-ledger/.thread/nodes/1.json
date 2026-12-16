@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": 1,
+  "title": "受够了用备忘录记账，让 AI 帮我做个记账小程序",
+  "type": "决定",
+  "granularity": "里程碑",
+  "status": "完成",
+  "time": "2026-01-05T12:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [
+      "D-01"
+    ],
+    "suggestions": [],
+    "flows": []
+  },
+  "featureIds": [
+    "FT-01"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": 16,
+  "title": "AI 写出的多人同步：两人同时记会互相覆盖",
+  "type": "实验",
+  "granularity": "事项",
+  "status": "进行中",
+  "time": "2026-03-28T12:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [],
+    "flows": [
+      "F-07"
+    ]
+  },
+  "parentId": 15,
+  "featureIds": [
+    "FT-12"
+  ]
+}

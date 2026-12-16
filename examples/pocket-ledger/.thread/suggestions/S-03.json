@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "S-03",
+  "nodeId": 9,
+  "claim": "拍照识别小票自动记账",
+  "status": "已拒绝",
+  "proposedAt": 0,
+  "rejectionReason": "十次有三次认错、还慢，不如手输"
+}

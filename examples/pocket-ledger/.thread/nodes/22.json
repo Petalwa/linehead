@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": 22,
+  "title": "AI 自己加了个「消费点评」，没人要求，先搁着看",
+  "type": "发现",
+  "granularity": "细节",
+  "status": "进行中",
+  "time": "2026-05-18T12:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [
+      "D-08"
+    ],
+    "suggestions": [
+      "S-09"
+    ],
+    "flows": [
+      "F-11"
+    ]
+  },
+  "parentId": 21,
+  "featureIds": [
+    "FT-19"
+  ]
+}

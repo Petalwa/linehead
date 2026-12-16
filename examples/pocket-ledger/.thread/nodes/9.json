@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": 9,
+  "title": "试着让 AI 做「拍照识别小票自动记账」",
+  "type": "实验",
+  "granularity": "事项",
+  "status": "完成",
+  "time": "2026-02-14T12:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [
+      "S-03"
+    ],
+    "flows": [
+      "F-05"
+    ]
+  },
+  "parentId": 8,
+  "lane": "branch",
+  "featureIds": [
+    "FT-04"
+  ]
+}

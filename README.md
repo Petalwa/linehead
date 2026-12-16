@@ -76,7 +76,7 @@ Your AI needs Node.js 18+ (very common). Nothing is uploaded — your ledger sta
 
 > Prefer to install by hand? See [`tool/README.md`](tool/README.md) for the commands (`init`, `install`, `brief`, …).
 
-`tool/.thread` is a fictional ledger used only as a test fixture, not a showcase. The one showcase example is [`examples/community-cafe/`](examples/community-cafe) — an easy-to-follow example ledger (opening a neighborhood cafe), shipped as two language-locked snapshots: the Chinese file has a fully Chinese UI and content, the English file a fully English UI and content (events, decisions and briefing included). Double-click the one you want; no server or build needed. English text comes from the ledger's `.thread/i18n.en.json`.
+`tool/.thread` is a fictional ledger used only as a test fixture, not a showcase. There are two showcase examples: [`examples/community-cafe/`](examples/community-cafe) (for everyone: opening a neighborhood cafe) and [`examples/pocket-ledger/`](examples/pocket-ledger) (a real vibe-coding case: having AI build a bookkeeping app). Each ships two language-locked snapshots: the Chinese file has a fully Chinese UI and content, the English file a fully English UI and content (events, decisions and briefing included). Double-click the one you want; no server or build needed. English text comes from the ledger's `.thread/i18n.en.json`.
 
 Try it before installing: open the [live demo (English)](https://petalwa.github.io/linehead/examples/community-cafe/thread-snapshot-en.html) or [在线演示（中文）](https://petalwa.github.io/linehead/examples/community-cafe/thread-snapshot.html) right in your browser — all nine views, no download. These online pages are only the guide and a sample; your own ledger is never uploaded.
 
@@ -153,19 +153,23 @@ The skill references the tool directory through a `<THREAD_HOME>` placeholder th
 │   ├── .thread/           fictional ledger used only as a test fixture (not a showcase)
 │   └── README.md          full tool manual (Chinese)
 └── examples/
-    └── community-cafe/    an easy-to-follow example: opening a neighborhood cafe, with its Linehead ledger
-        ├── app/, openspec/, config files  original project source
-        ├── .thread/       the ledger Linehead kept for this project
-        ├── preview*.png         viewer screenshots (overview/map/features/flows, ×2 languages)
+    ├── community-cafe/    an easy-to-follow example: opening a neighborhood cafe
+    └── pocket-ledger/     a real vibe-coding case: having AI build a bookkeeping app
+        ├── index.html                companion demo page (double-click)
+        ├── .thread/                 the ledger Linehead kept for this project
+        ├── preview*.png             viewer screenshots (overview/map/features/flows, ×2 languages)
         ├── thread-snapshot.html     interactive snapshot · Chinese
         └── thread-snapshot-en.html  interactive snapshot · English
 ```
 
-## Example project
+## Examples
 
-[`examples/community-cafe`](examples/community-cafe) is an example everyone can follow: opening a neighborhood cafe. No technical background needed — the story of choosing a location, abandoning bad ideas and finding repeat customers is familiar to anyone. Its ledger has 22 events, 7 decisions, 20 features organized in four business stages, 15 flows and 9 suggestions — every flow is linked to its feature, with partial, unverified and broken steps left in on purpose. Three abandoned branches (pour-over too slow, self-roasting too messy, delivery commission too high) and a rejected suggestion show the kind of mess the tool is meant to hold, told in plain language.
+Two examples, each shipped with Chinese and English snapshots (double-click to open, no build):
 
-> This example ledger and demo page are original to Linehead, used under MIT.
+- [`examples/community-cafe`](examples/community-cafe) — **for everyone**: opening a neighborhood cafe. No technical background needed — choosing a location, abandoning bad ideas and finding repeat customers are familiar to anyone. 22 events, 7 decisions, 20 features, 15 flows and 9 suggestions, with three abandoned branches and broken steps.
+- [`examples/pocket-ledger`](examples/pocket-ledger) — **a real vibe-coding case**: one person has AI build a bookkeeping mini-app, recording the software-making process itself — how tech choices were made and overturned, why receipt scanning and voice input were cut, where shared sync and budget alerts got stuck. 22 events, 8 decisions (one superseded), 19 features, 15 flows, 9 suggestions, four breakpoints and two abandoned branches. Plain language throughout.
+
+> Both example ledgers and demo pages are original to Linehead, used under MIT.
 
 ## Tests
 

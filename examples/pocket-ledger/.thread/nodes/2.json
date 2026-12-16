@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": 2,
+  "title": "第一版只做三件事：3 秒记一笔、看懂花销、数据留在自己手机",
+  "type": "决定",
+  "granularity": "事项",
+  "status": "完成",
+  "time": "2026-01-06T12:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [
+      "D-02"
+    ],
+    "suggestions": [],
+    "flows": []
+  },
+  "parentId": 1,
+  "featureIds": [
+    "FT-15",
+    "FT-16",
+    "FT-17"
+  ]
+}

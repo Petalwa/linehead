@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "F-08",
+  "name": "预算提醒",
+  "featureId": "FT-11",
+  "steps": [
+    {
+      "id": 1,
+      "text": "设一个月预算",
+      "status": "能走通",
+      "asOfNode": 18
+    },
+    {
+      "id": 2,
+      "text": "快超预算弹提醒",
+      "status": "断了",
+      "asOfNode": 20
+    },
+    {
+      "id": 3,
+      "text": "改用服务通知推送",
+      "status": "未验证",
+      "asOfNode": 20
+    }
+  ]
+}

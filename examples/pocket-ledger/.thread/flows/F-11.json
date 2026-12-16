@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "F-11",
+  "name": "AI 消费点评",
+  "featureId": "FT-19",
+  "steps": [
+    {
+      "id": 1,
+      "text": "月底生成一句点评",
+      "status": "未验证",
+      "asOfNode": 22
+    }
+  ]
+}

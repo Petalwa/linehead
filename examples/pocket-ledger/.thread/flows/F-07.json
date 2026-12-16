@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "F-07",
+  "name": "家庭共享记账",
+  "featureId": "FT-12",
+  "steps": [
+    {
+      "id": 1,
+      "text": "建一个家庭",
+      "status": "能走通",
+      "asOfNode": 15
+    },
+    {
+      "id": 2,
+      "text": "邀请家人加入",
+      "status": "能走通",
+      "asOfNode": 15
+    },
+    {
+      "id": 3,
+      "text": "两人同时记、自动合并",
+      "status": "断了",
+      "asOfNode": 17
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": 10,
+  "title": "小票十次有三次认错、还慢，这条支线砍掉",
+  "type": "发现",
+  "granularity": "事项",
+  "status": "放弃",
+  "time": "2026-02-20T12:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [],
+    "flows": []
+  },
+  "parentId": 9,
+  "lane": "branch",
+  "restartCondition": "识别准到九成以上、且能一秒出结果时重启",
+  "featureIds": [
+    "FT-04"
+  ]
+}

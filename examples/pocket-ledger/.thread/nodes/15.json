@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": 15,
+  "title": "有人想两个人记同一本账，开始做家庭共享",
+  "type": "发现",
+  "granularity": "事项",
+  "status": "完成",
+  "time": "2026-03-20T12:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [
+      "D-05"
+    ],
+    "suggestions": [
+      "S-06"
+    ],
+    "flows": [
+      "F-07"
+    ]
+  },
+  "parentId": 14,
+  "featureIds": [
+    "FT-12",
+    "FT-18"
+  ]
+}

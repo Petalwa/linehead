@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "id": "FT-08",
+  "name": "只存本地不上云",
+  "sinceNode": 13,
+  "parentId": "FT-17"
+}

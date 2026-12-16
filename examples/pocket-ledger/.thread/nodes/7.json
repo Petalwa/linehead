@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": 7,
+  "title": "饼图好看，但看不出这个月比上个月多花了多少",
+  "type": "发现",
+  "granularity": "事项",
+  "status": "完成",
+  "time": "2026-02-02T12:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [],
+    "suggestions": [
+      "S-02"
+    ],
+    "flows": []
+  },
+  "parentId": 6,
+  "featureIds": [
+    "FT-05"
+  ]
+}

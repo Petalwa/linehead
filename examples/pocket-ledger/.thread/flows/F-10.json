@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "F-10",
+  "name": "记账打卡",
+  "featureId": "FT-14",
+  "steps": [
+    {
+      "id": 1,
+      "text": "记一笔",
+      "status": "能走通",
+      "asOfNode": 21
+    },
+    {
+      "id": 2,
+      "text": "当天自动打卡",
+      "status": "能走通",
+      "asOfNode": 21
+    },
+    {
+      "id": 3,
+      "text": "看连续天数",
+      "status": "能走通",
+      "asOfNode": 21
+    }
+  ]
+}

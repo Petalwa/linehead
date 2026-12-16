@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "id": "FT-05",
+  "name": "月度饼图",
+  "sinceNode": 6,
+  "parentId": "FT-16"
+}

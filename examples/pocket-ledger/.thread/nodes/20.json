@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": 20,
+  "title": "改用服务通知推提醒，卡在资质申请上",
+  "type": "实验",
+  "granularity": "事项",
+  "status": "进行中",
+  "time": "2026-04-25T12:00:00+08:00",
+  "provenance": {
+    "files": []
+  },
+  "links": {
+    "decisions": [
+      "D-07"
+    ],
+    "suggestions": [],
+    "flows": [
+      "F-08"
+    ]
+  },
+  "parentId": 19,
+  "featureIds": [
+    "FT-11"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "F-15",
+  "name": "打开就记（带出上次）",
+  "featureId": "FT-03",
+  "steps": [
+    {
+      "id": 1,
+      "text": "点开小程序",
+      "status": "能走通",
+      "asOfNode": 5
+    },
+    {
+      "id": 2,
+      "text": "自动带出上次的分类和金额",
+      "status": "能走通",
+      "asOfNode": 5
+    },
+    {
+      "id": 3,
+      "text": "改金额后保存",
+      "status": "能走通",
+      "asOfNode": 5
+    }
+  ]
+}

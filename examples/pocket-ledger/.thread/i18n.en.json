@@ -1,0 +1,338 @@
+{
+  "schemaVersion": 1,
+  "config": {
+    "pitch": "Pocket Ledger: a bookkeeping mini-app one person had AI build — from \"log in 3 seconds\" to every pitfall of receipt scanning, voice input and shared sync. A real vibe-coding project, every trade-off recorded."
+  },
+  "nodes": {
+    "1": {
+      "title": "Fed up with keeping accounts in notes, had AI build me a bookkeeping mini-app"
+    },
+    "2": {
+      "title": "V1 does just three things: log in 3 seconds, see where money goes, keep data on my phone"
+    },
+    "3": {
+      "title": "V1 is live: log amounts, pick categories, see a list — AI wrote it in minutes"
+    },
+    "4": {
+      "title": "Logging one entry takes five taps — too annoying, I do not even want to use it"
+    },
+    "5": {
+      "title": "Changed to log-on-open, pre-filling last time's category and amount"
+    },
+    "6": {
+      "title": "Added a monthly pie chart — finally see where the money went"
+    },
+    "7": {
+      "title": "The pie chart looks nice, but I cannot tell if I spent more than last month"
+    },
+    "8": {
+      "title": "Added an up/down arrow vs last month — red for up, green for down"
+    },
+    "9": {
+      "title": "Tried having AI build \"scan a receipt to auto-log\""
+    },
+    "10": {
+      "title": "Receipts misread 3 in 10 times and slow — cut this branch",
+      "restartCondition": "Restart when accuracy passes 90% and results come within a second"
+    },
+    "11": {
+      "title": "Tried \"say a sentence to log an entry\""
+    },
+    "12": {
+      "title": "Unclear on the subway, dialects not recognized — cut voice logging too",
+      "restartCondition": "Restart when noisy-environment and dialect recognition are accurate"
+    },
+    "13": {
+      "title": "Data stays on-device only, never uploaded — accounts are the most private thing"
+    },
+    "14": {
+      "title": "Added CSV export, so I can take the ledger with me when I change phones"
+    },
+    "15": {
+      "title": "Someone wanted two people logging one shared book — started family sharing"
+    },
+    "16": {
+      "title": "AI wrote multi-user sync, but two people logging at once overwrite each other"
+    },
+    "17": {
+      "title": "Sync is stuck: local-first and shared-use are inherently at odds"
+    },
+    "18": {
+      "title": "Added budget alerts: a nudge when you are about to overspend"
+    },
+    "19": {
+      "title": "Alerts often do not fire — the phone kills the mini-app in the background"
+    },
+    "20": {
+      "title": "Switched to service notifications, stuck waiting on qualification approval"
+    },
+    "21": {
+      "title": "Added dark mode and a logging streak calendar — much nicer to use"
+    },
+    "22": {
+      "title": "AI added a \"spending commentary\" nobody asked for — parking it for now"
+    }
+  },
+  "decisions": {
+    "D-01": {
+      "want": "Whether to build a bookkeeping app, and what kind",
+      "chose": "Have AI build a lightweight \"log in 3 seconds\" mini-app",
+      "rejected": "Keep using notes / install a full-featured but ad-heavy bookkeeping app",
+      "restartCondition": "Revisit if a genuinely good, free tool appears"
+    },
+    "D-02": {
+      "want": "How much to build in V1",
+      "chose": "Only three things: log, see spending, keep data local",
+      "rejected": "Cloud sync, budgets and sharing all at once",
+      "restartCondition": "Add more once these three feel good to use"
+    },
+    "D-03": {
+      "want": "Too many steps to log an entry",
+      "chose": "Log on open, pre-fill last category and amount",
+      "rejected": "Start from an empty form every time",
+      "restartCondition": "Add a confirm step if mistakes increase"
+    },
+    "D-04": {
+      "want": "Store data locally or in the cloud",
+      "chose": "Local only, not a cent uploaded",
+      "rejected": "Cloud for cross-device sync",
+      "restartCondition": "Revisit if users clearly want cross-device and accept uploading"
+    },
+    "D-05": {
+      "want": "How to solve shared sync for family use",
+      "chose": "(Undecided) local-first conflicts with shared use — stuck"
+    },
+    "D-06": {
+      "want": "What should trigger budget alerts",
+      "chose": "In-app popup alerts",
+      "rejected": "Service notification push (needs official qualification)",
+      "restartCondition": "Reopen if push qualification is obtained",
+      "status": "superseded"
+    },
+    "D-07": {
+      "want": "Alerts do not fire and push is stuck — what now",
+      "chose": "Accept unstable alerts for now, stop over-engineering",
+      "rejected": "Keep grinding on service notifications",
+      "restartCondition": "Revisit when a reliable, no-qualification alert method exists"
+    },
+    "D-08": {
+      "want": "Whether to keep the AI-added spending commentary",
+      "chose": "Park it — neither delete nor promote",
+      "rejected": "Delete it outright",
+      "restartCondition": "Decide when someone actually uses it and it is accurate"
+    }
+  },
+  "suggestions": {
+    "S-01": {
+      "claim": "Log on open, remember last category"
+    },
+    "S-02": {
+      "claim": "Add an up/down arrow comparing with last month"
+    },
+    "S-03": {
+      "claim": "Scan receipts to auto-log entries",
+      "rejectionReason": "Misreads 3 in 10 times and slow — manual entry is better"
+    },
+    "S-04": {
+      "claim": "Say one sentence to log an entry",
+      "rejectionReason": "Unclear on the subway, dialects not recognized"
+    },
+    "S-05": {
+      "claim": "Export CSV to take the ledger along when changing phones"
+    },
+    "S-06": {
+      "claim": "Build family sharing so two people log one book"
+    },
+    "S-07": {
+      "claim": "Nudge me when I am about to overspend"
+    },
+    "S-08": {
+      "claim": "Add dark mode and a logging streak calendar"
+    },
+    "S-09": {
+      "claim": "AI writes a line of spending commentary automatically"
+    }
+  },
+  "flows": {
+    "F-01": {
+      "name": "Log an entry",
+      "steps": {
+        "1": "Open Pocket Ledger",
+        "2": "Enter the amount, tap a category",
+        "3": "Save, back to the list"
+      }
+    },
+    "F-02": {
+      "name": "See where this month went",
+      "steps": {
+        "1": "Switch to month view",
+        "2": "See each category share in the pie chart",
+        "3": "Tap a category for details"
+      }
+    },
+    "F-03": {
+      "name": "Compare with last month",
+      "steps": {
+        "1": "Open this month's stats",
+        "2": "See the arrow, red for up and green for down"
+      }
+    },
+    "F-04": {
+      "name": "Export the ledger",
+      "steps": {
+        "1": "Open settings, tap export",
+        "2": "Generate a CSV and save to phone"
+      }
+    },
+    "F-05": {
+      "name": "Scan a receipt to log",
+      "steps": {
+        "1": "Take a photo of the receipt",
+        "2": "Auto-read amount and shop name",
+        "3": "Verify and log"
+      }
+    },
+    "F-06": {
+      "name": "Log by voice",
+      "steps": {
+        "1": "Press and speak",
+        "2": "Convert to amount and category"
+      }
+    },
+    "F-07": {
+      "name": "Family sharing",
+      "steps": {
+        "1": "Create a family",
+        "2": "Invite a member",
+        "3": "Two people log at once, auto-merge"
+      }
+    },
+    "F-08": {
+      "name": "Budget alerts",
+      "steps": {
+        "1": "Set a monthly budget",
+        "2": "Popup when about to overspend",
+        "3": "Switch to service notification push"
+      }
+    },
+    "F-09": {
+      "name": "Toggle dark mode",
+      "steps": {
+        "1": "Open settings, tap dark",
+        "2": "Whole app turns dark"
+      }
+    },
+    "F-10": {
+      "name": "Logging streak",
+      "steps": {
+        "1": "Log an entry",
+        "2": "Auto check in for the day",
+        "3": "See the streak of days"
+      }
+    },
+    "F-11": {
+      "name": "AI spending commentary",
+      "steps": {
+        "1": "Generate one line of commentary at month end"
+      }
+    },
+    "F-12": {
+      "name": "Migrate ledger to a new phone",
+      "steps": {
+        "1": "Export CSV from old phone",
+        "2": "Import CSV on new phone"
+      }
+    },
+    "F-13": {
+      "name": "Category ranking",
+      "steps": {
+        "1": "Open stats",
+        "2": "See which category costs most"
+      }
+    },
+    "F-14": {
+      "name": "Local only",
+      "steps": {
+        "1": "Log an entry",
+        "2": "Write to this device only, no network"
+      }
+    },
+    "F-15": {
+      "name": "Log on open",
+      "steps": {
+        "1": "Open the app",
+        "2": "Last category and amount pre-filled",
+        "3": "Adjust and save"
+      }
+    }
+  },
+  "features": {
+    "FT-01": {
+      "name": "Pocket Ledger (the project)"
+    },
+    "FT-15": {
+      "name": "Log an entry"
+    },
+    "FT-02": {
+      "name": "Amount & category"
+    },
+    "FT-03": {
+      "name": "Log on open (pre-filled)"
+    },
+    "FT-04": {
+      "name": "Receipt scanning (cut)"
+    },
+    "FT-16": {
+      "name": "Understand spending"
+    },
+    "FT-05": {
+      "name": "Monthly pie chart"
+    },
+    "FT-06": {
+      "name": "Vs last month"
+    },
+    "FT-07": {
+      "name": "Category ranking"
+    },
+    "FT-17": {
+      "name": "Your data, your hands"
+    },
+    "FT-08": {
+      "name": "Local only, no cloud"
+    },
+    "FT-09": {
+      "name": "Export & migrate"
+    },
+    "FT-10": {
+      "name": "Voice logging (cut)"
+    },
+    "FT-18": {
+      "name": "Nice to use"
+    },
+    "FT-11": {
+      "name": "Budget & alerts"
+    },
+    "FT-12": {
+      "name": "Family sharing"
+    },
+    "FT-13": {
+      "name": "Dark mode"
+    },
+    "FT-14": {
+      "name": "Streak calendar"
+    },
+    "FT-19": {
+      "name": "AI commentary (parked)"
+    }
+  },
+  "figures": {
+    "01-开发全历程.svg": "01 - The whole journey",
+    "02-功能地图.svg": "02 - Feature map",
+    "03-关键决定.svg": "03 - Key decisions"
+  },
+  "figuresSvg": {
+    "01-开发全历程.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 560\" width=\"760\" height=\"560\" role=\"img\" aria-label=\"Pocket Ledger - the whole journey\">\n<rect width=\"760\" height=\"560\" fill=\"#f4f6fb\"/>\n<text x=\"380\" y=\"40\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#1f2733\">Pocket Ledger - a vibe project from zero to stuck</text>\n<text x=\"380\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#5b6675\">From \"log in 3 seconds\" to every pitfall of scanning, voice and sync — 22 nodes</text>\n<g font-family=\"system-ui,sans-serif\">  <rect x=\"40\" y=\"90\" width=\"680\" height=\"92\" rx=\"12\" fill=\"#fff\" stroke=\"#d7dde8\"/>\n  <text x=\"60\" y=\"116\" font-size=\"14\" font-weight=\"700\" fill=\"#2f6db3\">Start - have AI build a bookkeeping app</text>\n  <text x=\"60\" y=\"140\" font-size=\"12.5\" fill=\"#33404f\">#1 Fed up with notes, had AI build a mini-app   #2 V1 does three things</text>\n  <text x=\"60\" y=\"161\" font-size=\"12.5\" fill=\"#33404f\">#3 Minutes later: log amount, pick category, see list</text>\n  <rect x=\"40\" y=\"196\" width=\"680\" height=\"92\" rx=\"12\" fill=\"#fff\" stroke=\"#d7dde8\"/>\n  <text x=\"60\" y=\"222\" font-size=\"14\" font-weight=\"700\" fill=\"#2e8b57\">Usable - real problems show up</text>\n  <text x=\"60\" y=\"246\" font-size=\"12.5\" fill=\"#33404f\">#4 Five taps to log, too annoying -> #5 log on open, pre-fill last</text>\n  <text x=\"60\" y=\"267\" font-size=\"12.5\" fill=\"#33404f\">#6 Pie chart -> #7 cannot see the change -> #8 red up / green down</text>\n  <rect x=\"40\" y=\"302\" width=\"680\" height=\"104\" rx=\"12\" fill=\"#fff\" stroke=\"#d7dde8\"/>\n  <text x=\"60\" y=\"328\" font-size=\"14\" font-weight=\"700\" fill=\"#c0392b\">Trials - two abandoned branches</text>\n  <text x=\"60\" y=\"352\" font-size=\"12.5\" fill=\"#33404f\">x #9->#10 Receipt scan: misreads 3 in 10, slow</text>\n  <text x=\"60\" y=\"373\" font-size=\"12.5\" fill=\"#33404f\">x #11->#12 Voice logging: unclear on subway, dialects fail</text>\n  <text x=\"60\" y=\"394\" font-size=\"12.5\" fill=\"#33404f\">#13 Local only, no cloud   #14 CSV export for phone change</text>\n  <rect x=\"40\" y=\"420\" width=\"680\" height=\"104\" rx=\"12\" fill=\"#fff\" stroke=\"#d7dde8\"/>\n  <text x=\"60\" y=\"446\" font-size=\"14\" font-weight=\"700\" fill=\"#b8860b\">Stuck - focus and half-done work</text>\n  <text x=\"60\" y=\"470\" font-size=\"12.5\" fill=\"#33404f\">#15->#16->#17 Family sync: two writers overwrite each other (focus)</text>\n  <text x=\"60\" y=\"491\" font-size=\"12.5\" fill=\"#33404f\">#18->#19->#20 Budget alerts: background kills app, push stuck on qualification</text>\n  <text x=\"60\" y=\"512\" font-size=\"12.5\" fill=\"#33404f\">#21 Dark mode + streak calendar   #22 AI commentary nobody asked for</text>\n\n</g>\n</svg>\n",
+    "02-功能地图.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 920 650\" width=\"920\" height=\"650\" role=\"img\" aria-label=\"Pocket Ledger - feature map\">\n<rect width=\"920\" height=\"650\" fill=\"#f4f6fb\"/>\n<text x=\"460\" y=\"40\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#1f2733\">Pocket Ledger - feature map</text>\n<text x=\"460\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#5b6675\">Four groups, each feature with flows and health (F-xx · n/m working)</text>\n<g font-family=\"system-ui,sans-serif\">  <rect x=\"30\" y=\"92\" width=\"420\" height=\"190\" rx=\"12\" fill=\"#fff\" stroke=\"#d7dde8\"/>\n  <rect x=\"30\" y=\"92\" width=\"420\" height=\"30\" rx=\"12\" fill=\"#2f6db3\"/>\n  <text x=\"44\" y=\"112\" font-size=\"14\" font-weight=\"700\" fill=\"#fff\">Log an entry</text>\n  <text x=\"44\" y=\"144\" font-size=\"12.5\" fill=\"#33404f\">FT-02 Amount & category   F-01 · 3/3 ok</text>\n  <text x=\"44\" y=\"168\" font-size=\"12.5\" fill=\"#33404f\">FT-03 Log on open         F-15 · 3/3 ok</text>\n  <text x=\"44\" y=\"192\" font-size=\"12.5\" fill=\"#33404f\">FT-04 Receipt scan (cut)  F-05 · 1/3 broken</text>\n  <rect x=\"470\" y=\"92\" width=\"420\" height=\"190\" rx=\"12\" fill=\"#fff\" stroke=\"#d7dde8\"/>\n  <rect x=\"470\" y=\"92\" width=\"420\" height=\"30\" rx=\"12\" fill=\"#2e8b57\"/>\n  <text x=\"484\" y=\"112\" font-size=\"14\" font-weight=\"700\" fill=\"#fff\">Understand spending</text>\n  <text x=\"484\" y=\"144\" font-size=\"12.5\" fill=\"#33404f\">FT-05 Pie chart          F-02 · 3/3 ok</text>\n  <text x=\"484\" y=\"168\" font-size=\"12.5\" fill=\"#33404f\">FT-06 Vs last month      F-03 · 2/2 ok</text>\n  <text x=\"484\" y=\"192\" font-size=\"12.5\" fill=\"#33404f\">FT-07 Category ranking   F-13 · 2/2 ok</text>\n  <rect x=\"30\" y=\"296\" width=\"420\" height=\"190\" rx=\"12\" fill=\"#fff\" stroke=\"#d7dde8\"/>\n  <rect x=\"30\" y=\"296\" width=\"420\" height=\"30\" rx=\"12\" fill=\"#7d5ba6\"/>\n  <text x=\"44\" y=\"316\" font-size=\"14\" font-weight=\"700\" fill=\"#fff\">Your data, your hands</text>\n  <text x=\"44\" y=\"348\" font-size=\"12.5\" fill=\"#33404f\">FT-08 Local only         F-14 · 2/2 ok</text>\n  <text x=\"44\" y=\"372\" font-size=\"12.5\" fill=\"#33404f\">FT-09 Export & migrate   F-04 ok / F-12 partial</text>\n  <text x=\"44\" y=\"396\" font-size=\"12.5\" fill=\"#33404f\">FT-10 Voice (cut)        F-06 · 1/2 broken</text>\n  <rect x=\"470\" y=\"296\" width=\"420\" height=\"190\" rx=\"12\" fill=\"#fff\" stroke=\"#d7dde8\"/>\n  <rect x=\"470\" y=\"296\" width=\"420\" height=\"30\" rx=\"12\" fill=\"#b8860b\"/>\n  <text x=\"484\" y=\"316\" font-size=\"14\" font-weight=\"700\" fill=\"#fff\">Nice to use</text>\n  <text x=\"484\" y=\"348\" font-size=\"12.5\" fill=\"#33404f\">FT-11 Budget alerts      F-08 · 1/3 broken</text>\n  <text x=\"484\" y=\"372\" font-size=\"12.5\" fill=\"#33404f\">FT-12 Family sharing     F-07 · 2/3 broken</text>\n  <text x=\"484\" y=\"396\" font-size=\"12.5\" fill=\"#33404f\">FT-13 Dark / FT-14 streak F-09/F-10 ok</text>\n  <text x=\"484\" y=\"420\" font-size=\"12.5\" fill=\"#33404f\">FT-19 AI commentary      F-11 · unverified</text>\n  <text x=\"30\" y=\"524\" font-size=\"12\" fill=\"#5b6675\">Green = all working   Orange = partial/unverified   Red = broken   Gray = cut/parked. 19 features, 15 flows; breaks in scan, voice, shared sync and budget alerts.</text>\n\n</g>\n</svg>\n",
+    "03-关键决定.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 520\" width=\"760\" height=\"520\" role=\"img\" aria-label=\"Pocket Ledger - key decisions\">\n<rect width=\"760\" height=\"520\" fill=\"#f4f6fb\"/>\n<text x=\"380\" y=\"40\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#1f2733\">Pocket Ledger - key decisions</text>\n<text x=\"380\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#5b6675\">Each decision records want -> chose -> rejected -> when to reopen</text>\n<g font-family=\"system-ui,sans-serif\">  <rect x=\"40\" y=\"90\" width=\"680\" height=\"80\" rx=\"12\" fill=\"#fff\" stroke=\"#d7dde8\"/>\n  <text x=\"60\" y=\"116\" font-size=\"14\" font-weight=\"700\" fill=\"#2f6db3\">D-01 Whether to build</text>\n  <text x=\"60\" y=\"140\" font-size=\"12.5\" fill=\"#33404f\">Chose: AI-built \"log in 3 seconds\"   Rejected: notes / ad-heavy app</text>\n  <rect x=\"40\" y=\"182\" width=\"680\" height=\"80\" rx=\"12\" fill=\"#fff\" stroke=\"#d7dde8\"/>\n  <text x=\"60\" y=\"208\" font-size=\"14\" font-weight=\"700\" fill=\"#2e8b57\">D-04 Where data lives</text>\n  <text x=\"60\" y=\"232\" font-size=\"12.5\" fill=\"#33404f\">Chose: local only, no upload   Rejected: cloud sync   Reopen: user wants cross-device</text>\n  <rect x=\"40\" y=\"274\" width=\"680\" height=\"90\" rx=\"12\" fill=\"#fff\" stroke=\"#d7dde8\"/>\n  <text x=\"60\" y=\"300\" font-size=\"14\" font-weight=\"700\" fill=\"#b8860b\">D-06->D-07 Alert trigger (superseded)</text>\n  <text x=\"60\" y=\"324\" font-size=\"12.5\" fill=\"#33404f\">First in-app popup, rejected push needing qualification;</text>\n  <text x=\"60\" y=\"345\" font-size=\"12.5\" fill=\"#33404f\">when popups failed, D-07 chose to accept unstable alerts, stop tinkering</text>\n  <rect x=\"40\" y=\"376\" width=\"680\" height=\"96\" rx=\"12\" fill=\"#fff\" stroke=\"#d7dde8\"/>\n  <text x=\"60\" y=\"402\" font-size=\"14\" font-weight=\"700\" fill=\"#7d5ba6\">D-05 / D-08 Undecided</text>\n  <text x=\"60\" y=\"426\" font-size=\"12.5\" fill=\"#33404f\">D-05 Family sync: local-first vs shared-use conflict (focus #17)</text>\n  <text x=\"60\" y=\"447\" font-size=\"12.5\" fill=\"#33404f\">D-08 AI commentary: nobody asked for it, parked</text>\n\n</g>\n</svg>\n"
+  }
+}

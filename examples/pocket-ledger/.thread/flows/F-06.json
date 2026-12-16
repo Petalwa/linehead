@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "F-06",
+  "name": "说一句话记账",
+  "featureId": "FT-10",
+  "steps": [
+    {
+      "id": 1,
+      "text": "按住说话",
+      "status": "能走通",
+      "asOfNode": 11
+    },
+    {
+      "id": 2,
+      "text": "转成金额和分类",
+      "status": "断了",
+      "asOfNode": 12
+    }
+  ]
+}
