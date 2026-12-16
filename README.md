@@ -187,6 +187,8 @@ The CLI-only tests (`t1`, `t2`, `t5`) and `t4` need no build and pass on a fresh
 
 The interface and the "Linehead" wordmark use **system fonts only** (Georgia / Times New Roman for the wordmark; the platform's native UI fonts for everything else). No font files are bundled or embedded in snapshots — the viewer references font names that are already installed on the reader's machine. This is the standard `font-family` approach used by web pages generally and does not distribute any font. The yarn-ball logo is an original SVG path.
 
+So sharing interface screenshots on social platforms involves no font distribution — safe to use. If you **design a separate cover image** in an online tool such as Canva, check that the font there is marked "commercial use"; that is the design platform's font license, unrelated to this project.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
