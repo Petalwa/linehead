@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "F-04",
   "name": "周末手冲体验课",
+  "featureId": "FT-12",
   "steps": [
     {
       "id": 1,

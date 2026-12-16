@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "F-14",
+  "name": "冬季热饮试卖",
+  "featureId": "FT-14",
+  "steps": [
+    {
+      "id": 1,
+      "text": "决定冬天上热饮加关东煮",
+      "status": "未验证",
+      "asOfNode": 21
+    },
+    {
+      "id": 2,
+      "text": "先小批量试卖（S-08 待表态）",
+      "status": "未验证",
+      "asOfNode": 21
+    },
+    {
+      "id": 3,
+      "text": "看两周数据再定长期上不上",
+      "status": "未验证",
+      "asOfNode": 21
+    }
+  ]
+}

@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "F-06",
   "name": "宠物主题日（设想）",
+  "featureId": "FT-20",
   "steps": [
     {
       "id": 1,

@@ -12,9 +12,12 @@
   "links": {
     "decisions": [],
     "suggestions": [],
-    "flows": []
+    "flows": [
+      "F-11"
+    ]
   },
   "lane": "branch",
   "parentId": 15,
-  "restartCondition": "接入实名或审核后再考虑恢复"
+  "restartCondition": "接入实名或审核后再考虑恢复",
+  "featureIds": []
 }

@@ -163,7 +163,7 @@ The skill references the tool directory through a `<THREAD_HOME>` placeholder th
 
 ## Example project
 
-[`examples/community-cafe`](examples/community-cafe) is an example everyone can follow: opening a neighborhood cafe. No technical background needed — the story of choosing a location, abandoning bad ideas and finding repeat customers is familiar to anyone. Its ledger has 22 events, 7 decisions, 14 features, 7 flows and 9 suggestions — including three abandoned branches (pour-over too slow, self-roasting too messy, delivery commission too high), a rejected suggestion, and flows left half-done or unverified. That is the kind of mess the tool is meant to hold, told in plain language.
+[`examples/community-cafe`](examples/community-cafe) is an example everyone can follow: opening a neighborhood cafe. No technical background needed — the story of choosing a location, abandoning bad ideas and finding repeat customers is familiar to anyone. Its ledger has 22 events, 7 decisions, 20 features organized in four business stages, 15 flows and 9 suggestions — every flow is linked to its feature, with partial, unverified and broken steps left in on purpose. Three abandoned branches (pour-over too slow, self-roasting too messy, delivery commission too high) and a rejected suggestion show the kind of mess the tool is meant to hold, told in plain language.
 
 > This example ledger and demo page are original to Linehead, used under MIT.
 

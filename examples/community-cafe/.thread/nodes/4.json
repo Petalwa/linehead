@@ -12,9 +12,12 @@
   "links": {
     "decisions": [],
     "suggestions": [],
-    "flows": []
+    "flows": [
+      "F-08"
+    ]
   },
   "lane": "branch",
   "parentId": 2,
-  "restartCondition": "若周边客群变成咖啡爱好者、愿意等 5 分钟，可重开这条线"
+  "restartCondition": "若周边客群变成咖啡爱好者、愿意等 5 分钟，可重开这条线",
+  "featureIds": []
 }

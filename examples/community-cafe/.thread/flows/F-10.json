@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "F-10",
+  "name": "早班兼职排班出杯",
+  "featureId": "FT-05",
+  "steps": [
+    {
+      "id": 1,
+      "text": "排早班，兼职 7 点到店",
+      "status": "能走通",
+      "asOfNode": 12
+    },
+    {
+      "id": 2,
+      "text": "开机预热、备好面包",
+      "status": "能走通",
+      "asOfNode": 12
+    },
+    {
+      "id": 3,
+      "text": "高峰过后交接记录（靠口头，容易漏）",
+      "status": "未验证",
+      "asOfNode": 12
+    }
+  ]
+}

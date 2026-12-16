@@ -16,5 +16,6 @@
   },
   "lane": "branch",
   "parentId": 5,
-  "restartCondition": "等销量稳定、有专职人手后再考虑自烘焙"
+  "restartCondition": "等销量稳定、有专职人手后再考虑自烘焙",
+  "featureIds": []
 }

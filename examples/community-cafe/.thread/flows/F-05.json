@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "F-05",
   "name": "微信群看每日特调",
+  "featureId": "FT-10",
   "steps": [
     {
       "id": 1,

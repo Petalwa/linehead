@@ -12,9 +12,14 @@
   "links": {
     "decisions": [],
     "suggestions": [],
-    "flows": []
+    "flows": [
+      "F-04"
+    ]
   },
   "lane": "branch",
   "parentId": 15,
-  "restartCondition": "报名满 8 人就固定成每周活动"
+  "restartCondition": "报名满 8 人就固定成每周活动",
+  "featureIds": [
+    "FT-12"
+  ]
 }

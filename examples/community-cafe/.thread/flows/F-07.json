@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "F-07",
   "name": "办营业执照和食品许可",
+  "featureId": "FT-19",
   "steps": [
     {
       "id": 1,

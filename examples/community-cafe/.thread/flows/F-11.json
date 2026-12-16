@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "F-11",
+  "name": "试营业收反馈",
+  "featureId": "FT-06",
+  "steps": [
+    {
+      "id": 1,
+      "text": "请街坊免费试喝",
+      "status": "能走通",
+      "asOfNode": 13
+    },
+    {
+      "id": 2,
+      "text": "记下最常提的一条：想要便宜早餐",
+      "status": "能走通",
+      "asOfNode": 13
+    },
+    {
+      "id": 3,
+      "text": "开放匿名留言墙，出现恶意留言后关闭",
+      "status": "断了",
+      "asOfNode": 18
+    },
+    {
+      "id": 4,
+      "text": "反馈写在便签上，没归类",
+      "status": "半成品",
+      "asOfNode": 13
+    }
+  ]
+}

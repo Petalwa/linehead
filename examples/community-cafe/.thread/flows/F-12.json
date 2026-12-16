@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "F-12",
+  "name": "下午茶组合下单",
+  "featureId": "FT-11",
+  "steps": [
+    {
+      "id": 1,
+      "text": "下午看到空座，推出组合",
+      "status": "能走通",
+      "asOfNode": 20
+    },
+    {
+      "id": 2,
+      "text": "到店点一杯咖啡加小点心",
+      "status": "能走通",
+      "asOfNode": 20
+    },
+    {
+      "id": 3,
+      "text": "加一份小食提客单价（S-09 搁置，先观察两周）",
+      "status": "未验证",
+      "asOfNode": 20
+    }
+  ]
+}

@@ -130,23 +130,23 @@
     },
     "S-05": {
       "claim": "Keep trying self-roasting to build a signature",
-      "reason": "Inconsistent quality, too time-consuming, not enough staff"
+      "rejectionReason": "Inconsistent quality, too time-consuming, not enough staff"
     },
     "S-06": {
       "claim": "Join a delivery platform to boost order volume",
-      "reason": "20% commission eats profit and conflicts with the dine-in positioning"
+      "rejectionReason": "20% commission eats profit and conflicts with the dine-in positioning"
     },
     "S-07": {
       "claim": "Keep the anonymous message wall to liven things up",
-      "reason": "Abusive posts appeared, it was closed"
+      "rejectionReason": "Abusive posts appeared, it was closed"
     },
     "S-08": {
       "claim": "Trial a small batch of winter items before committing",
-      "reason": ""
+      "rejectionReason": ""
     },
     "S-09": {
       "claim": "Add a snack to the afternoon-tea combo to raise the average ticket",
-      "reason": "Watch two weeks of afternoon sales first"
+      "rejectionReason": "Watch two weeks of afternoon sales first"
     }
   },
   "flows": {
@@ -204,6 +204,71 @@
         "2": "On-site inspection",
         "3": "Wait three weeks for the permit"
       }
+    },
+    "F-08": {
+      "name": "How the neighborhood positioning was settled",
+      "steps": {
+        "1": "Spotted foot traffic by the gate, decided to open here",
+        "2": "Dropped the Instagram look for an everyday local cafe",
+        "3": "Tried pour-over for two weeks; locals found it slow and pricey, so it was dropped"
+      }
+    },
+    "F-09": {
+      "name": "Renovating the shop myself",
+      "steps": {
+        "1": "Sketched the layout and measured the space",
+        "2": "Hired a friend to build it, painted on weekends",
+        "3": "Finishing touches still depend on spare hands"
+      }
+    },
+    "F-10": {
+      "name": "Morning part-time shift",
+      "steps": {
+        "1": "The part-timer arrives at 7am for the morning shift",
+        "2": "Warm up the machine and prep the bread",
+        "3": "Shift handover is verbal only, easy to miss things"
+      }
+    },
+    "F-11": {
+      "name": "Collecting feedback at the soft opening",
+      "steps": {
+        "1": "Offered free tasting to locals",
+        "2": "Top request: an affordable breakfast set",
+        "3": "Opened an anonymous message wall, closed it after abusive posts",
+        "4": "Feedback still on sticky notes, not sorted"
+      }
+    },
+    "F-12": {
+      "name": "Ordering the afternoon-tea combo",
+      "steps": {
+        "1": "Noticed empty afternoon seats, launched the combo",
+        "2": "Order a coffee plus a small snack in the afternoon",
+        "3": "Add a snack to raise the ticket (S-09 parked, watching two weeks first)"
+      }
+    },
+    "F-13": {
+      "name": "Dine-in and pickup",
+      "steps": {
+        "1": "Decided against delivery platforms",
+        "2": "Eat in or take away",
+        "3": "Peak-hour orders are called out by staff, easy to mix up"
+      }
+    },
+    "F-14": {
+      "name": "Trialing winter hot drinks",
+      "steps": {
+        "1": "Leaning toward hot drinks and oden for winter",
+        "2": "Small-batch trial first (S-08 awaiting response)",
+        "3": "Check two weeks of data before deciding"
+      }
+    },
+    "F-15": {
+      "name": "Opening day",
+      "steps": {
+        "1": "Posters at the door, first 50 cups half price",
+        "2": "Signed up 12 loyalty cards that day",
+        "3": "No written opening retrospective"
+      }
     }
   },
   "features": {
@@ -248,8 +313,34 @@
     },
     "FT-14": {
       "name": "Winter drinks and oden (planning)"
+    },
+    "FT-15": {
+      "name": "Positioning & space"
+    },
+    "FT-16": {
+      "name": "Core menu"
+    },
+    "FT-17": {
+      "name": "Opening & retention"
+    },
+    "FT-18": {
+      "name": "Trials & planning"
+    },
+    "FT-19": {
+      "name": "Site & permits"
+    },
+    "FT-20": {
+      "name": "Pet-friendly day (idea)"
     }
   },
-  "figures": {},
-  "figuresSvg": {}
+  "figures": {
+    "01-开店全历程": "01 - The whole journey",
+    "02-功能地图": "02 - Feature map",
+    "03-关键决定": "03 - Key decisions"
+  },
+  "figuresSvg": {
+    "01-开店全历程.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 520\" width=\"760\" height=\"520\" role=\"img\" aria-label=\"Community cafe - the whole journey\">\n<rect width=\"760\" height=\"520\" fill=\"#f6f2e9\"/>\n<text x=\"380\" y=\"40\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#2b261e\">Community Cafe - The Whole Journey</text>\n<text x=\"380\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#6b6254\">From walking two kilometers for coffee to opening day and steady repeat customers - 22 events</text>\n<g font-family=\"system-ui,sans-serif\">\n  <rect x=\"40\" y=\"92\" width=\"680\" height=\"86\" rx=\"12\" fill=\"#fff\" stroke=\"#d6ccb8\"/>\n  <text x=\"60\" y=\"118\" font-size=\"14\" font-weight=\"700\" fill=\"#a94f34\">Origin - the decision to open</text>\n  <text x=\"60\" y=\"142\" font-size=\"13\" fill=\"#2b261e\">#1 A decent coffee meant a two-kilometer walk, so open a shop by the neighborhood</text>\n  <text x=\"60\" y=\"164\" font-size=\"12\" fill=\"#6b6254\">#2 Everyday cafe for locals, not an Instagram spot　#3 Rented a 40 m2 shop</text>\n\n  <rect x=\"40\" y=\"192\" width=\"680\" height=\"104\" rx=\"12\" fill=\"#fff\" stroke=\"#d6ccb8\"/>\n  <text x=\"60\" y=\"218\" font-size=\"14\" font-weight=\"700\" fill=\"#b8622a\">Trial and error - three abandoned routes</text>\n  <text x=\"60\" y=\"242\" font-size=\"13\" fill=\"#a94f34\">X #4 Pour-over specialty: too slow and pricey, only 9 cups in two weeks</text>\n  <text x=\"60\" y=\"264\" font-size=\"13\" fill=\"#a94f34\">X #11 Roasting my own beans: inconsistent quality, too time-consuming</text>\n  <text x=\"60\" y=\"286\" font-size=\"13\" fill=\"#a94f34\">X #9 Delivery platforms: 20% commission, conflicts with the dine-in positioning</text>\n\n  <rect x=\"40\" y=\"310\" width=\"680\" height=\"86\" rx=\"12\" fill=\"#fff\" stroke=\"#d6ccb8\"/>\n  <text x=\"60\" y=\"336\" font-size=\"14\" font-weight=\"700\" fill=\"#3f7a4a\">Pivot - fast, affordable coffee</text>\n  <text x=\"60\" y=\"360\" font-size=\"13\" fill=\"#2b261e\">#5 Americano and latte as the core　#7 The 7-9am office crowd is the main crowd</text>\n  <text x=\"60\" y=\"382\" font-size=\"12\" fill=\"#6b6254\">#13 Soft opening and feedback -> #14 Added the 9.9 breakfast set</text>\n\n  <rect x=\"40\" y=\"410\" width=\"680\" height=\"86\" rx=\"12\" fill=\"#fff\" stroke=\"#d6ccb8\"/>\n  <text x=\"60\" y=\"436\" font-size=\"14\" font-weight=\"700\" fill=\"#6b6254\">Open - current focus</text>\n  <text x=\"60\" y=\"460\" font-size=\"13\" fill=\"#2b261e\">#15 Opening day and loyalty card　#19 Regulars group　#20 Afternoon-tea combo</text>\n  <text x=\"60\" y=\"482\" font-size=\"12\" fill=\"#a94f34\">Focus #17: regulars keep coming back, new customers barely grow - stuck here</text>\n</g>\n</svg>",
+    "02-功能地图.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 960 630\" width=\"960\" height=\"630\" role=\"img\" aria-label=\"Community cafe - feature map\">\n<rect width=\"960\" height=\"630\" fill=\"#f6f2e9\"/>\n<text x=\"480\" y=\"40\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"23\" font-weight=\"700\" fill=\"#2b261e\">Community Cafe - Feature Map</text>\n<text x=\"480\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#6b6254\">1 project - 4 business stages - 16 features, each with a flow and its health at a glance</text>\n<g font-family=\"system-ui,sans-serif\">\n  <rect x=\"28\" y=\"88\" width=\"440\" height=\"236\" rx=\"14\" fill=\"#f2eee4\" stroke=\"#d6ccb8\"/>\n  <text x=\"46\" y=\"116\" font-size=\"15\" font-weight=\"700\" fill=\"#a94f34\">Positioning &amp; space</text>\n  <text x=\"180\" y=\"116\" font-size=\"11\" fill=\"#6b6254\">FT-15 · since #2</text>\n  <g font-size=\"12\">\n    <rect x=\"42\" y=\"132\" width=\"412\" height=\"42\" rx=\"8\" fill=\"#fff\" stroke=\"#d6ccb8\"/><rect x=\"42\" y=\"132\" width=\"5\" height=\"42\" rx=\"2\" fill=\"#b8622a\"/>\n    <text x=\"56\" y=\"159\" font-size=\"10\" font-family=\"monospace\" fill=\"#6b6254\">FT-02</text><text x=\"100\" y=\"159\" fill=\"#2b261e\">Everyday positioning for locals</text><text x=\"448\" y=\"159\" text-anchor=\"end\" font-size=\"10\" fill=\"#b8622a\">F-08 · 2/3 working</text>\n    <rect x=\"42\" y=\"178\" width=\"412\" height=\"42\" rx=\"8\" fill=\"#fff\" stroke=\"#d6ccb8\"/><rect x=\"42\" y=\"178\" width=\"5\" height=\"42\" rx=\"2\" fill=\"#b8622a\"/>\n    <text x=\"56\" y=\"205\" font-size=\"10\" font-family=\"monospace\" fill=\"#6b6254\">FT-04</text><text x=\"100\" y=\"205\" fill=\"#2b261e\">DIY interior and space</text><text x=\"448\" y=\"205\" text-anchor=\"end\" font-size=\"10\" fill=\"#b8622a\">F-09 · 2/3 working</text>\n    <rect x=\"42\" y=\"224\" width=\"412\" height=\"42\" rx=\"8\" fill=\"#fff\" stroke=\"#d6ccb8\"/><rect x=\"42\" y=\"224\" width=\"5\" height=\"42\" rx=\"2\" fill=\"#b8622a\"/>\n    <text x=\"56\" y=\"251\" font-size=\"10\" font-family=\"monospace\" fill=\"#6b6254\">FT-13</text><text x=\"100\" y=\"251\" fill=\"#2b261e\">Dine-in and pickup (no delivery)</text><text x=\"448\" y=\"251\" text-anchor=\"end\" font-size=\"10\" fill=\"#b8622a\">F-13 · 2/3 working</text>\n    <rect x=\"42\" y=\"270\" width=\"412\" height=\"42\" rx=\"8\" fill=\"#fff\" stroke=\"#d6ccb8\"/><rect x=\"42\" y=\"270\" width=\"5\" height=\"42\" rx=\"2\" fill=\"#b8622a\"/>\n    <text x=\"56\" y=\"297\" font-size=\"10\" font-family=\"monospace\" fill=\"#6b6254\">FT-19</text><text x=\"100\" y=\"297\" fill=\"#2b261e\">Site &amp; permits</text><text x=\"448\" y=\"297\" text-anchor=\"end\" font-size=\"10\" fill=\"#b8622a\">F-07 · 2/3 working</text>\n  </g>\n\n  <rect x=\"492\" y=\"88\" width=\"440\" height=\"236\" rx=\"14\" fill=\"#f2eee4\" stroke=\"#d6ccb8\"/>\n  <text x=\"510\" y=\"116\" font-size=\"15\" font-weight=\"700\" fill=\"#3f7a4a\">Core menu</text>\n  <text x=\"600\" y=\"116\" font-size=\"11\" fill=\"#6b6254\">FT-16 · since #5</text>\n  <g font-size=\"12\">\n    <rect x=\"506\" y=\"132\" width=\"412\" height=\"42\" rx=\"8\" fill=\"#fff\" stroke=\"#d6ccb8\"/><rect x=\"506\" y=\"132\" width=\"5\" height=\"42\" rx=\"2\" fill=\"#3f7a4a\"/>\n    <text x=\"520\" y=\"159\" font-size=\"10\" font-family=\"monospace\" fill=\"#6b6254\">FT-03</text><text x=\"564\" y=\"159\" fill=\"#2b261e\">Affordable fast coffee (americano/latte)</text><text x=\"912\" y=\"159\" text-anchor=\"end\" font-size=\"10\" fill=\"#3f7a4a\">F-01 · 4/4 working</text>\n    <rect x=\"506\" y=\"178\" width=\"412\" height=\"42\" rx=\"8\" fill=\"#fff\" stroke=\"#d6ccb8\"/><rect x=\"506\" y=\"178\" width=\"5\" height=\"42\" rx=\"2\" fill=\"#b8622a\"/>\n    <text x=\"520\" y=\"205\" font-size=\"10\" font-family=\"monospace\" fill=\"#6b6254\">FT-05</text><text x=\"564\" y=\"205\" fill=\"#2b261e\">Morning part-time shift</text><text x=\"912\" y=\"205\" text-anchor=\"end\" font-size=\"10\" fill=\"#b8622a\">F-10 · 2/3 working</text>\n    <rect x=\"506\" y=\"224\" width=\"412\" height=\"42\" rx=\"8\" fill=\"#fff\" stroke=\"#d6ccb8\"/><rect x=\"506\" y=\"224\" width=\"5\" height=\"42\" rx=\"2\" fill=\"#3f7a4a\"/>\n    <text x=\"520\" y=\"251\" font-size=\"10\" font-family=\"monospace\" fill=\"#6b6254\">FT-07</text><text x=\"564\" y=\"251\" fill=\"#2b261e\">9.9 breakfast set</text><text x=\"912\" y=\"251\" text-anchor=\"end\" font-size=\"10\" fill=\"#3f7a4a\">F-03 · 3/3 working</text>\n    <rect x=\"506\" y=\"270\" width=\"412\" height=\"42\" rx=\"8\" fill=\"#fff\" stroke=\"#d6ccb8\"/><rect x=\"506\" y=\"270\" width=\"5\" height=\"42\" rx=\"2\" fill=\"#b8622a\"/>\n    <text x=\"520\" y=\"297\" font-size=\"10\" font-family=\"monospace\" fill=\"#6b6254\">FT-11</text><text x=\"564\" y=\"297\" fill=\"#2b261e\">Afternoon-tea combo</text><text x=\"912\" y=\"297\" text-anchor=\"end\" font-size=\"10\" fill=\"#b8622a\">F-12 · 2/3 working</text>\n  </g>\n\n  <rect x=\"28\" y=\"340\" width=\"440\" height=\"236\" rx=\"14\" fill=\"#f2eee4\" stroke=\"#d6ccb8\"/>\n  <text x=\"46\" y=\"368\" font-size=\"15\" font-weight=\"700\" fill=\"#b8622a\">Opening &amp; retention</text>\n  <text x=\"180\" y=\"368\" font-size=\"11\" fill=\"#6b6254\">FT-17 · since #13</text>\n  <g font-size=\"12\">\n    <rect x=\"42\" y=\"384\" width=\"412\" height=\"42\" rx=\"8\" fill=\"#fff\" stroke=\"#d6ccb8\"/><rect x=\"42\" y=\"384\" width=\"5\" height=\"42\" rx=\"2\" fill=\"#a94f34\"/>\n    <text x=\"56\" y=\"411\" font-size=\"10\" font-family=\"monospace\" fill=\"#6b6254\">FT-06</text><text x=\"100\" y=\"411\" fill=\"#2b261e\">Tasting and feedback collection</text><text x=\"448\" y=\"411\" text-anchor=\"end\" font-size=\"10\" fill=\"#a94f34\">F-11 · 1 broken step</text>\n    <rect x=\"42\" y=\"430\" width=\"412\" height=\"42\" rx=\"8\" fill=\"#fff\" stroke=\"#d6ccb8\"/><rect x=\"42\" y=\"430\" width=\"5\" height=\"42\" rx=\"2\" fill=\"#b8622a\"/>\n    <text x=\"56\" y=\"457\" font-size=\"10\" font-family=\"monospace\" fill=\"#6b6254\">FT-08</text><text x=\"100\" y=\"457\" fill=\"#2b261e\">Grand opening</text><text x=\"448\" y=\"457\" text-anchor=\"end\" font-size=\"10\" fill=\"#b8622a\">F-15 · 2/3 working</text>\n    <rect x=\"42\" y=\"476\" width=\"412\" height=\"42\" rx=\"8\" fill=\"#fff\" stroke=\"#d6ccb8\"/><rect x=\"42\" y=\"476\" width=\"5\" height=\"42\" rx=\"2\" fill=\"#b8622a\"/>\n    <text x=\"56\" y=\"503\" font-size=\"10\" font-family=\"monospace\" fill=\"#6b6254\">FT-09</text><text x=\"100\" y=\"503\" fill=\"#2b261e\">Buy-10-get-1 loyalty card</text><text x=\"448\" y=\"503\" text-anchor=\"end\" font-size=\"10\" fill=\"#b8622a\">F-02 · 2/3 working</text>\n    <rect x=\"42\" y=\"522\" width=\"412\" height=\"42\" rx=\"8\" fill=\"#fff\" stroke=\"#d6ccb8\"/><rect x=\"42\" y=\"522\" width=\"5\" height=\"42\" rx=\"2\" fill=\"#3f7a4a\"/>\n    <text x=\"56\" y=\"549\" font-size=\"10\" font-family=\"monospace\" fill=\"#6b6254\">FT-10</text><text x=\"100\" y=\"549\" fill=\"#2b261e\">Regulars group and daily special</text><text x=\"448\" y=\"549\" text-anchor=\"end\" font-size=\"10\" fill=\"#3f7a4a\">F-05 · 2/2 working</text>\n  </g>\n\n  <rect x=\"492\" y=\"340\" width=\"440\" height=\"236\" rx=\"14\" fill=\"#f2eee4\" stroke=\"#d6ccb8\"/>\n  <text x=\"510\" y=\"368\" font-size=\"15\" font-weight=\"700\" fill=\"#6b6254\">Trials &amp; planning</text>\n  <text x=\"640\" y=\"368\" font-size=\"11\" fill=\"#6b6254\">FT-18 · since #16</text>\n  <g font-size=\"12\">\n    <rect x=\"506\" y=\"384\" width=\"412\" height=\"42\" rx=\"8\" fill=\"#fff\" stroke=\"#d6ccb8\"/><rect x=\"506\" y=\"384\" width=\"5\" height=\"42\" rx=\"2\" fill=\"#a94f34\"/>\n    <text x=\"520\" y=\"411\" font-size=\"10\" font-family=\"monospace\" fill=\"#6b6254\">FT-12</text><text x=\"564\" y=\"411\" fill=\"#2b261e\">Weekend pour-over workshop (trial)</text><text x=\"912\" y=\"411\" text-anchor=\"end\" font-size=\"10\" fill=\"#a94f34\">F-04 · 1/3 working</text>\n    <rect x=\"506\" y=\"430\" width=\"412\" height=\"42\" rx=\"8\" fill=\"#fff\" stroke=\"#d6ccb8\"/><rect x=\"506\" y=\"430\" width=\"5\" height=\"42\" rx=\"2\" fill=\"#a94f34\"/>\n    <text x=\"520\" y=\"457\" font-size=\"10\" font-family=\"monospace\" fill=\"#6b6254\">FT-14</text><text x=\"564\" y=\"457\" fill=\"#2b261e\">Winter drinks and oden (planning)</text><text x=\"912\" y=\"457\" text-anchor=\"end\" font-size=\"10\" fill=\"#a94f34\">F-14 · unverified</text>\n    <rect x=\"506\" y=\"476\" width=\"412\" height=\"42\" rx=\"8\" fill=\"#fff\" stroke=\"#d6ccb8\"/><rect x=\"506\" y=\"476\" width=\"5\" height=\"42\" rx=\"2\" fill=\"#a94f34\"/>\n    <text x=\"520\" y=\"503\" font-size=\"10\" font-family=\"monospace\" fill=\"#6b6254\">FT-20</text><text x=\"564\" y=\"503\" fill=\"#2b261e\">Pet-friendly theme day (idea)</text><text x=\"912\" y=\"503\" text-anchor=\"end\" font-size=\"10\" fill=\"#a94f34\">F-06 · unverified</text>\n    <text x=\"506\" y=\"548\" font-size=\"11\" fill=\"#6b6254\">Trialing, planning, undecided - recorded as-is, not dressed up as done</text>\n  </g>\n</g>\n<text x=\"480\" y=\"605\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#6b6254\">\n  <tspan fill=\"#3f7a4a\">[] all working</tspan><tspan>　</tspan><tspan fill=\"#b8622a\">[] has partial steps</tspan><tspan>　</tspan><tspan fill=\"#a94f34\">[] broken or unverified</tspan><tspan>　-　linehead records the trying and the stuck, not just the done</tspan>\n</text>\n</svg>",
+    "03-关键决定.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 780 560\" width=\"780\" height=\"560\" role=\"img\" aria-label=\"Community cafe - key decisions\">\n<rect width=\"780\" height=\"560\" fill=\"#f6f2e9\"/>\n<text x=\"390\" y=\"40\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#2b261e\">Community Cafe - Key Decisions</text>\n<text x=\"390\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#6b6254\">Each decision records what was wanted, what was chosen, what was rejected, and why</text>\n<g font-family=\"system-ui,sans-serif\">\n  <rect x=\"40\" y=\"88\" width=\"700\" height=\"68\" rx=\"12\" fill=\"#fff\" stroke=\"#d6ccb8\"/><rect x=\"40\" y=\"88\" width=\"6\" height=\"68\" rx=\"3\" fill=\"#3f7a4a\"/>\n  <text x=\"62\" y=\"110\" font-size=\"13\" font-weight=\"700\" fill=\"#3f7a4a\">D-01　Whether to open, and what kind</text>\n  <text x=\"62\" y=\"131\" font-size=\"12\" fill=\"#2b261e\">v Chose: a community cafe by the neighborhood gate</text>\n  <text x=\"62\" y=\"148\" font-size=\"11\" fill=\"#6b6254\">X Rejected: keep commuting for coffee / business district - save the commute, stay close to locals</text>\n  <rect x=\"40\" y=\"164\" width=\"700\" height=\"68\" rx=\"12\" fill=\"#fff\" stroke=\"#d6ccb8\"/><rect x=\"40\" y=\"164\" width=\"6\" height=\"68\" rx=\"3\" fill=\"#3f7a4a\"/>\n  <text x=\"62\" y=\"186\" font-size=\"13\" font-weight=\"700\" fill=\"#3f7a4a\">D-02　The shop's main style</text>\n  <text x=\"62\" y=\"207\" font-size=\"12\" fill=\"#2b261e\">v Chose: everyday cafe for locals, fast and cheap</text>\n  <text x=\"62\" y=\"224\" font-size=\"11\" fill=\"#6b6254\">X Rejected: Instagram-style or pour-over-focused - quick turnover is the everyday business</text>\n  <rect x=\"40\" y=\"240\" width=\"700\" height=\"68\" rx=\"12\" fill=\"#fff\" stroke=\"#d6ccb8\"/><rect x=\"40\" y=\"240\" width=\"6\" height=\"68\" rx=\"3\" fill=\"#3f7a4a\"/>\n  <text x=\"62\" y=\"262\" font-size=\"13\" font-weight=\"700\" fill=\"#3f7a4a\">D-03　How to pick the shop space</text>\n  <text x=\"62\" y=\"283\" font-size=\"12\" fill=\"#2b261e\">v Chose: 40 m2 by the gate, 8k/month</text>\n  <text x=\"62\" y=\"300\" font-size=\"11\" fill=\"#6b6254\">X Rejected: mall space at 20k+/month - keep fixed costs low</text>\n  <rect x=\"40\" y=\"316\" width=\"700\" height=\"68\" rx=\"12\" fill=\"#fff\" stroke=\"#d6ccb8\"/><rect x=\"40\" y=\"316\" width=\"6\" height=\"68\" rx=\"3\" fill=\"#3f7a4a\"/>\n  <text x=\"62\" y=\"338\" font-size=\"13\" font-weight=\"700\" fill=\"#3f7a4a\">D-04　How to adjust after pour-over failed</text>\n  <text x=\"62\" y=\"359\" font-size=\"12\" fill=\"#2b261e\">v Chose: fast and affordable, americano and latte</text>\n  <text x=\"62\" y=\"376\" font-size=\"11\" fill=\"#6b6254\">X Rejected: stick to pour-over specialty - fast cups, friendly prices</text>\n  <rect x=\"40\" y=\"392\" width=\"700\" height=\"68\" rx=\"12\" fill=\"#fff\" stroke=\"#d6ccb8\"/><rect x=\"40\" y=\"392\" width=\"6\" height=\"68\" rx=\"3\" fill=\"#3f7a4a\"/>\n  <text x=\"62\" y=\"414\" font-size=\"13\" font-weight=\"700\" fill=\"#3f7a4a\">D-05　Whether to join delivery platforms</text>\n  <text x=\"62\" y=\"435\" font-size=\"12\" fill=\"#2b261e\">v Chose: dine-in and pickup only</text>\n  <text x=\"62\" y=\"452\" font-size=\"11\" fill=\"#6b6254\">X Rejected: 20% delivery commission - protect margin and positioning</text>\n  <rect x=\"40\" y=\"468\" width=\"700\" height=\"68\" rx=\"12\" fill=\"#fff\" stroke=\"#d6ccb8\"/><rect x=\"40\" y=\"468\" width=\"6\" height=\"68\" rx=\"3\" fill=\"#3f7a4a\"/>\n  <text x=\"62\" y=\"490\" font-size=\"13\" font-weight=\"700\" fill=\"#3f7a4a\">D-06　The most common tasting-feedback request</text>\n  <text x=\"62\" y=\"511\" font-size=\"12\" fill=\"#2b261e\">v Chose: add a 9.9 yuan breakfast set</text>\n  <text x=\"62\" y=\"528\" font-size=\"11\" fill=\"#6b6254\">X Rejected: build a membership system first - answer real feedback</text>\n</g>\n</svg>"
+  }
 }

@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "F-03",
   "name": "早餐套餐（9.9 咖啡+面包）",
+  "featureId": "FT-07",
   "steps": [
     {
       "id": 1,

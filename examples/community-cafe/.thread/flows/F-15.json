@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "F-15",
+  "name": "正式开业那天",
+  "featureId": "FT-08",
+  "steps": [
+    {
+      "id": 1,
+      "text": "门口贴海报，前 50 杯半价",
+      "status": "能走通",
+      "asOfNode": 15
+    },
+    {
+      "id": 2,
+      "text": "当天办出 12 张会员卡",
+      "status": "能走通",
+      "asOfNode": 15
+    },
+    {
+      "id": 3,
+      "text": "开业复盘没写下来",
+      "status": "半成品",
+      "asOfNode": 15
+    }
+  ]
+}

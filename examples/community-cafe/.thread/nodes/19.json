@@ -14,7 +14,9 @@
     "suggestions": [
       "S-04"
     ],
-    "flows": []
+    "flows": [
+      "F-05"
+    ]
   },
   "featureIds": [
     "FT-10"

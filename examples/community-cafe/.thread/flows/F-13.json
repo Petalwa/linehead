@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "F-13",
+  "name": "堂食与自提",
+  "featureId": "FT-13",
+  "steps": [
+    {
+      "id": 1,
+      "text": "决定不做外卖平台",
+      "status": "能走通",
+      "asOfNode": 9
+    },
+    {
+      "id": 2,
+      "text": "店内落座或打包带走",
+      "status": "能走通",
+      "asOfNode": 9
+    },
+    {
+      "id": 3,
+      "text": "高峰期叫号，靠店员喊",
+      "status": "半成品",
+      "asOfNode": 15
+    }
+  ]
+}

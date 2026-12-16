@@ -12,7 +12,9 @@
   "links": {
     "decisions": [],
     "suggestions": [],
-    "flows": []
+    "flows": [
+      "F-12"
+    ]
   },
   "featureIds": [
     "FT-11"

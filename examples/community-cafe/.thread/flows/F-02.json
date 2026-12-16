@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "F-02",
   "name": "新客办会员卡",
+  "featureId": "FT-09",
   "steps": [
     {
       "id": 1,

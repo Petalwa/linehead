@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "F-09",
+  "name": "自己装修小店",
+  "featureId": "FT-04",
+  "steps": [
+    {
+      "id": 1,
+      "text": "自己画布局，量尺寸",
+      "status": "能走通",
+      "asOfNode": 6
+    },
+    {
+      "id": 2,
+      "text": "找熟人施工，周末自己刷墙",
+      "status": "能走通",
+      "asOfNode": 6
+    },
+    {
+      "id": 3,
+      "text": "软装慢慢添，进度看人手",
+      "status": "半成品",
+      "asOfNode": 6
+    }
+  ]
+}
