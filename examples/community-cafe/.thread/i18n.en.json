@@ -272,9 +272,6 @@
     }
   },
   "features": {
-    "FT-01": {
-      "name": "Community cafe (the project)"
-    },
     "FT-02": {
       "name": "Everyday positioning for locals"
     },

@@ -166,8 +166,8 @@ The skill references the tool directory through a `<THREAD_HOME>` placeholder th
 
 Two examples, each shipped with Chinese and English snapshots (double-click to open, no build):
 
-- [`examples/community-cafe`](examples/community-cafe) — **for everyone**: opening a neighborhood cafe. No technical background needed — choosing a location, abandoning bad ideas and finding repeat customers are familiar to anyone. 22 events, 7 decisions, 20 features, 15 flows and 9 suggestions, with three abandoned branches and broken steps.
-- [`examples/pocket-ledger`](examples/pocket-ledger) — **a real vibe-coding case**: one person has AI build a bookkeeping mini-app, recording the software-making process itself — how tech choices were made and overturned, why receipt scanning and voice input were cut, where shared sync and budget alerts got stuck. 22 events, 8 decisions (one superseded), 19 features, 15 flows, 9 suggestions, four breakpoints and two abandoned branches. Plain language throughout.
+- [`examples/community-cafe`](examples/community-cafe) — **for everyone**: opening a neighborhood cafe. No technical background needed — choosing a location, abandoning bad ideas and finding repeat customers are familiar to anyone. 22 events, 7 decisions, 19 features, 15 flows and 9 suggestions, with three abandoned branches and broken steps.
+- [`examples/pocket-ledger`](examples/pocket-ledger) — **a real vibe-coding case**: one person has AI build a bookkeeping mini-app, recording the software-making process itself — how tech choices were made and overturned, why receipt scanning and voice input were cut, where shared sync and budget alerts got stuck. 22 events, 8 decisions (one superseded), 18 features, 15 flows, 9 suggestions, four breakpoints and two abandoned branches. Plain language throughout.
 
 > Both example ledgers and demo pages are original to Linehead, used under MIT.
 

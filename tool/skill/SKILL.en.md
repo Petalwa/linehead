@@ -90,7 +90,7 @@ JSON
 node "<THREAD_HOME>/scripts/thread.mjs" add decision   --root "<project root>"   # {"nodeId":15,"want":"…","chose":"…","rejected":"…","restartCondition":"…"}
 node "<THREAD_HOME>/scripts/thread.mjs" add suggestion --root "<project root>"   # {"nodeId":15,"claim":"…"}
 node "<THREAD_HOME>/scripts/thread.mjs" add flow       --root "<project root>"   # {"name":"…","featureId":"FT-02","steps":[{"text":"…","status":"能走通","asOfNode":15}]}
-node "<THREAD_HOME>/scripts/thread.mjs" add feature    --root "<project root>"   # {"name":"…","parentId":"FT-01","sinceNode":5}
+node "<THREAD_HOME>/scripts/thread.mjs" add feature    --root "<project root>"   # {"name":"Log an entry","sinceNode":5}  add "parentId":"FT-02" only for sub-features
 
 # Attach an existing event / flow to a feature
 node "<THREAD_HOME>/scripts/thread.mjs" set node 12 --features FT-02 --root "<project root>"
@@ -223,12 +223,12 @@ Features are the first layer shown to humans: opening one tells you "since which
   "schemaVersion": 1,
   "id": "FT-02",
   "name": "record an entry",
-  "parentId": "FT-01",
   "sinceNode": 5
 }
 ```
 
-- `parentId` is optional; at most two levels, cannot hang under another sub-feature.
+- `parentId` is optional: leave it out for the first feature to make a top-level one (e.g. "Log an entry", "Your data"), and only fill in a parent ID for sub-features when grouping is needed. Do not create a catch-all "the project" root — the viewer already shows multiple top-level features side by side.
+- At most three levels (top → child → grandchild); nothing hangs at a fourth.
 - `sinceNode` points to a release or milestone event, no separate version number.
 - Flows attach to features via `featureId`, events via `featureIds`; not every flow/event must be attached.
 - A feature's "current status" is not filled in by hand, the viewer derives it from flows.

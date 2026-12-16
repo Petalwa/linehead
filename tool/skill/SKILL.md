@@ -86,7 +86,7 @@ JSON
 node "<THREAD_HOME>/scripts/thread.mjs" add decision   --root "<项目根>"   # {"nodeId":15,"want":"…","chose":"…","rejected":"…","restartCondition":"…"}
 node "<THREAD_HOME>/scripts/thread.mjs" add suggestion --root "<项目根>"   # {"nodeId":15,"claim":"…"}
 node "<THREAD_HOME>/scripts/thread.mjs" add flow       --root "<项目根>"   # {"name":"…","featureId":"FT-02","steps":[{"text":"…","status":"能走通","asOfNode":15}]}
-node "<THREAD_HOME>/scripts/thread.mjs" add feature    --root "<项目根>"   # {"name":"…","parentId":"FT-01","sinceNode":5}
+node "<THREAD_HOME>/scripts/thread.mjs" add feature    --root "<项目根>"   # {"name":"记一笔","sinceNode":5}  子功能再加 "parentId":"FT-02"
 
 # 把已有的事件/流程挂到功能上
 node "<THREAD_HOME>/scripts/thread.mjs" set node 12 --features FT-02 --root "<项目根>"
@@ -219,12 +219,12 @@ node "<THREAD_HOME>/scripts/thread.mjs" flow F-01 --name "改个名字" --root "
   "schemaVersion": 1,
   "id": "FT-02",
   "name": "记一笔",
-  "parentId": "FT-01",
   "sinceNode": 5
 }
 ```
 
-- `parentId` 可选；最多两层，不能挂在另一个子功能下面。
+- `parentId` 可选：第一个功能不填，直接做一个顶层功能（比如「记一笔」「数据在你手里」）；需要分组时，子功能才填父功能的编号。不需要先造一个「项目本身」之类的总根节点——查看器本来就能平铺多个顶层功能。
+- 最多三层（顶层 → 子层 → 孙层），不能挂到第四层。
 - `sinceNode` 指向发布或里程碑事件，不另造版本号。
 - 流程用 `featureId` 挂到功能上，事件用 `featureIds` 挂到功能上；不强制每条流程/事件都挂。
 - 功能的「现在什么状态」不手填，查看器按流程推导。
